@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { Menu, X, Sun, Moon } from 'lucide-react';
+import { Menu, X, Sun, Moon, Download } from 'lucide-react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { useTheme } from '../contexts/ThemeContext';
 import { scrollToSection } from '../utils/scrollToSection';
@@ -7,13 +7,12 @@ import { scrollToSection } from '../utils/scrollToSection';
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
-  const [activeSection, setActiveSection] = useState('home');
+  const [activeSection, setActiveSection] = useState('about');
   const { isDark, toggleTheme } = useTheme();
   const location = useLocation();
   const navigate = useNavigate();
 
   const navItems = [
-    { href: '/', label: 'Home', isRoute: true },
     { href: '#about', label: 'About', isRoute: false },
     { href: '#certifications', label: 'Certifications', isRoute: false },
     { href: '#skills', label: 'Skills', isRoute: false },
@@ -28,7 +27,7 @@ const Header = () => {
       
       // Update active section only on home page
       if (location.pathname === '/') {
-        const sections = ['home', 'about', 'certifications', 'skills', 'experience'];
+        const sections = ['about', 'certifications', 'skills', 'experience'];
         const current = sections.find(section => {
           const element = document.getElementById(section);
           if (element) {
@@ -65,9 +64,7 @@ const Header = () => {
   };
 
   const isActiveLink = (item: { href: string; isRoute: boolean }) => {
-    if (item.href === '/') {
-      return location.pathname === '/' && activeSection === 'home';
-    } else if (item.isRoute) {
+    if (item.isRoute) {
       return location.pathname === item.href;
     } else {
       return location.pathname === '/' && activeSection === item.href.substring(1);
@@ -89,7 +86,10 @@ const Header = () => {
               alt="Profile"
               className="w-8 h-8 rounded-full object-cover border border-gray-300 dark:border-gray-700"
             />
-          <Link to="/" className="text-xl font-bold text-gray-900 dark:text-white">
+          <Link
+            to="/"
+            onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+            className="text-xl font-bold text-gray-900 dark:text-white">
             Saurabh Jain
           </Link>
         </div>
@@ -128,7 +128,23 @@ const Header = () => {
           </div>
 
           {/* Theme Toggle & Mobile Menu Button */}
-          <div className="flex items-center space-x-4">
+          <div className="flex items-center space-x-2 sm:space-x-4">
+            <div className="relative group">
+              <a
+                href="/Saurabh_Jain_Resume.pdf"
+                download
+                aria-label="Download CV"
+                className="block p-2 rounded-lg bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors duration-200"
+              >
+                <Download size={20} />
+              </a>
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute right-0 top-full mt-2 whitespace-nowrap rounded-md bg-gray-900 dark:bg-gray-100 px-2 py-1 text-xs font-medium text-white dark:text-gray-900 opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 transition-opacity"
+              >
+                Download CV
+              </span>
+            </div>
             <button
               onClick={toggleTheme}
               className="p-2 rounded-lg bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors duration-200"
