@@ -42,7 +42,8 @@ const CountUp = ({
 
     const animate = (currentTime: number) => {
       if (!startTime) startTime = currentTime;
-      const progress = Math.min((currentTime - startTime) / duration, 1);
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const progress = reduced ? 1 : Math.min((currentTime - startTime) / duration, 1);
       
       const easeOutQuart = 1 - Math.pow(1 - progress, 4);
       const currentCount = Math.floor(easeOutQuart * (end - startCount) + startCount);

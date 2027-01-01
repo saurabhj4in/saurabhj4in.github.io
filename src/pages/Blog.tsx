@@ -9,7 +9,7 @@ const Blog = () => {
       date: '2026-05-05',
       readTime: '6 min read',
       category: 'Cloud Security',
-      image: 'https://miro.medium.com/v2/resize:fit:1400/format:webp/1*OqaoatIVKME7GHoLVCC6dw.png',
+      image: 'https://miro.medium.com/v2/resize:fit:800/format:webp/1*OqaoatIVKME7GHoLVCC6dw.png',
       url: 'https://saurabh-jain.medium.com/unauthenticated-access-to-aws-via-cognito-identity-pool-credentials-dc7fd5e01ec7',
       featured: true
     },
@@ -19,7 +19,7 @@ const Blog = () => {
       date: '2025-11-18',
       readTime: '7 min read',
       category: 'Bug Bounty',
-      image: 'https://miro.medium.com/v2/resize:fit:1400/format:webp/1*jJ5-6zmfCDldKx5g1gj-Jg.png',
+      image: 'https://miro.medium.com/v2/resize:fit:800/format:webp/1*jJ5-6zmfCDldKx5g1gj-Jg.png',
       url: 'https://saurabh-jain.medium.com/20-vulnerabilities-in-a-static-website-2f32a4902377'
     },
     {
@@ -28,7 +28,7 @@ const Blog = () => {
       date: '2025-09-22',
       readTime: '5 min read',
       category: 'Secure Development',
-      image: 'https://miro.medium.com/v2/resize:fit:1400/format:webp/1*a7JuQQDQyEc7klaR-11byA.png',
+      image: 'https://miro.medium.com/v2/resize:fit:800/format:webp/1*a7JuQQDQyEc7klaR-11byA.png',
       url: 'https://saurabh-jain.medium.com/built-a-python-tool-to-automate-email-security-audits-c639d2affe88'
     },
     {
@@ -37,7 +37,7 @@ const Blog = () => {
       date: '2025-09-11',
       readTime: '6 min read',
       category: 'Secure Development',
-      image: 'https://miro.medium.com/v2/resize:fit:1400/format:webp/1*_lSj8t4cB6Nko0_3eyic6A.png',
+      image: 'https://miro.medium.com/v2/resize:fit:800/format:webp/1*_lSj8t4cB6Nko0_3eyic6A.png',
       url: 'https://saurabh-jain.medium.com/security-fundamentals-for-beginners-8a673e6bfe8b'
     },
     {
@@ -46,7 +46,7 @@ const Blog = () => {
       date: '2025-09-01',
       readTime: '4 min read',
       category: 'Bug Bounty',
-      image: 'https://miro.medium.com/v2/resize:fit:1400/format:webp/1*BEcWVBu_Zb-HGnDm01YM-w.png',
+      image: 'https://miro.medium.com/v2/resize:fit:800/format:webp/1*BEcWVBu_Zb-HGnDm01YM-w.png',
       url: 'https://saurabh-jain.medium.com/recon-to-responsible-disclosure-ee3d308a3b69'
     },
     {
@@ -55,7 +55,7 @@ const Blog = () => {
       date: '2025-08-18',
       readTime: '5 min read',
       category: 'Secure Development',
-      image: 'https://miro.medium.com/v2/resize:fit:1400/format:webp/1*BbypzEZUlcOgPdyhBlfbaQ.jpeg',
+      image: 'https://miro.medium.com/v2/resize:fit:800/format:webp/1*BbypzEZUlcOgPdyhBlfbaQ.jpeg',
       url: 'https://saurabh-jain.medium.com/prompting-cheat-sheet-for-security-engineers-794985160b8c'
     },
     {
@@ -64,7 +64,7 @@ const Blog = () => {
       date: '2025-07-25',
       readTime: '4 min read',
       category: 'Compliance',
-      image: 'https://miro.medium.com/v2/resize:fit:1400/format:webp/1*K3kjSErsnIK2ubtn6DAwmQ.png',
+      image: 'https://miro.medium.com/v2/resize:fit:800/format:webp/1*K3kjSErsnIK2ubtn6DAwmQ.png',
       url: 'https://saurabh-jain.medium.com/the-last-time-youll-ever-use-a-password-fd36ef314883'
     },
     {
@@ -73,7 +73,7 @@ const Blog = () => {
       date: '2025-07-10',
       readTime: '5 min read',
       category: 'Cloud Security',
-      image: 'https://miro.medium.com/v2/resize:fit:1400/format:webp/1*Oi277idbrjkDAOGg8JPqLQ.png',
+      image: 'https://miro.medium.com/v2/resize:fit:800/format:webp/1*Oi277idbrjkDAOGg8JPqLQ.png',
       url: 'https://saurabh-jain.medium.com/cracked-aws-cloud-practitioner-in-2-weeks-7ec79dbf4934'
     },
     {
@@ -82,7 +82,7 @@ const Blog = () => {
       date: '2024-10-23',
       readTime: '4 min read',
       category: 'Secure Development',
-      image: 'https://miro.medium.com/v2/resize:fit:1400/format:webp/1*Rp9syw1u93lI7TzX3Vvo_g.png',
+      image: 'https://miro.medium.com/v2/resize:fit:800/format:webp/1*Rp9syw1u93lI7TzX3Vvo_g.png',
       url: 'https://saurabh-jain.medium.com/security-engineer-interview-questions-part-6-582ff4c747ef'
     },
     {
@@ -91,7 +91,7 @@ const Blog = () => {
       date: '2024-10-23',
       readTime: '4 min read',
       category: 'Secure Development',
-      image: 'https://miro.medium.com/v2/resize:fit:1400/format:webp/1*Rp9syw1u93lI7TzX3Vvo_g.png',
+      image: 'https://miro.medium.com/v2/resize:fit:800/format:webp/1*Rp9syw1u93lI7TzX3Vvo_g.png',
       url: 'https://saurabh-jain.medium.com/security-engineer-interview-questions-part-5-20a4cbd97258'
     },
     {
@@ -100,7 +100,7 @@ const Blog = () => {
       date: '2024-10-16',
       readTime: '5 min read',
       category: 'Secure Development',
-      image: 'https://miro.medium.com/v2/resize:fit:1400/format:webp/1*Rp9syw1u93lI7TzX3Vvo_g.png',
+      image: 'https://miro.medium.com/v2/resize:fit:800/format:webp/1*Rp9syw1u93lI7TzX3Vvo_g.png',
       url: 'https://saurabh-jain.medium.com/security-engineer-interview-questions-part-4-b7b03fcc52bd'
     },
     {
@@ -109,7 +109,7 @@ const Blog = () => {
       date: '2024-10-09',
       readTime: '5 min read',
       category: 'Secure Development',
-      image: 'https://miro.medium.com/v2/resize:fit:1400/format:webp/1*Rp9syw1u93lI7TzX3Vvo_g.png',
+      image: 'https://miro.medium.com/v2/resize:fit:800/format:webp/1*Rp9syw1u93lI7TzX3Vvo_g.png',
       url: 'https://saurabh-jain.medium.com/security-engineer-interview-questions-part-3-457ed78ee43a'
     },
     {
@@ -118,7 +118,7 @@ const Blog = () => {
       date: '2024-09-27',
       readTime: '4 min read',
       category: 'Secure Development',
-      image: 'https://miro.medium.com/v2/resize:fit:1400/format:webp/1*Rp9syw1u93lI7TzX3Vvo_g.png',
+      image: 'https://miro.medium.com/v2/resize:fit:800/format:webp/1*Rp9syw1u93lI7TzX3Vvo_g.png',
       url: 'https://saurabh-jain.medium.com/security-engineer-interview-questions-part-2-0bdd5fbf3a52'
     },
     {
@@ -127,7 +127,7 @@ const Blog = () => {
       date: '2024-09-17',
       readTime: '5 min read',
       category: 'Secure Development',
-      image: 'https://miro.medium.com/v2/resize:fit:1400/format:webp/1*Rp9syw1u93lI7TzX3Vvo_g.png',
+      image: 'https://miro.medium.com/v2/resize:fit:800/format:webp/1*Rp9syw1u93lI7TzX3Vvo_g.png',
       url: 'https://saurabh-jain.medium.com/security-engineer-interview-questions-part-1-c5c9a5267468'
     },
     {
@@ -136,7 +136,7 @@ const Blog = () => {
       date: '2024-08-23',
       readTime: '4 min read',
       category: 'Bug Bounty',
-      image: 'https://miro.medium.com/v2/resize:fit:1400/format:webp/1*KwYpkZWjMuBjN_bXnbEFMA.png',
+      image: 'https://miro.medium.com/v2/resize:fit:800/format:webp/1*KwYpkZWjMuBjN_bXnbEFMA.png',
       url: 'https://saurabh-jain.medium.com/integrating-shodan-and-censys-api-keys-into-subfinder-c28452af2efb'
     },
     {
@@ -145,7 +145,7 @@ const Blog = () => {
       date: '2023-11-03',
       readTime: '8 min read',
       category: 'Penetration Testing',
-      image: 'https://miro.medium.com/v2/resize:fit:4800/format:webp/0*j5MBBCZQFut9cmFL',
+      image: 'https://miro.medium.com/v2/resize:fit:800/format:webp/0*j5MBBCZQFut9cmFL',
       url: 'https://saurabh-jain.medium.com/security-beyond-browsers-why-cors-doesnt-apply-to-mobile-applications-99e6ab3e8fe7'
     },
     {
@@ -154,7 +154,7 @@ const Blog = () => {
       date: '2020-09-27',
       readTime: '10 min read',
       category: 'Red Teaming',
-      image: 'https://miro.medium.com/v2/resize:fit:1342/format:webp/1*a1G9X4PzwYfZuOTaaL2T1w.png',
+      image: 'https://miro.medium.com/v2/resize:fit:800/format:webp/1*a1G9X4PzwYfZuOTaaL2T1w.png',
       url: 'https://medium.com/swlh/morty-sherlocked-android-application-ctf-challenge-walkthrough-ab1ec2161cb4'
     },
   ];
@@ -213,6 +213,7 @@ const Blog = () => {
                     <img
                       src={post.image}
                       alt={post.title}
+                      loading="lazy"
                       className="w-full h-64 md:h-full object-cover"
                     />
                   </div>
@@ -268,6 +269,7 @@ const Blog = () => {
                 <img
                   src={post.image}
                   alt={post.title}
+                  loading="lazy"
                   className="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-300"
                 />
                 <div className="absolute top-4 left-4">

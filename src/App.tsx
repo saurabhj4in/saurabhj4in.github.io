@@ -6,7 +6,6 @@ import Home from './pages/Home';
 import Blog from './pages/Blog';
 import Contact from './pages/Contact';
 import Footer from './components/Footer';
-import ParticleBackground from './components/ParticleBackground';
 
 const ScrollToTop = () => {
   const { pathname } = useLocation();
@@ -22,7 +21,6 @@ function App() {
       <Router>
         <ScrollToTop />
         <div className="min-h-screen bg-white dark:bg-gray-900 transition-colors duration-300">
-          <ParticleBackground />
           <button
             type="button"
             onClick={() => document.getElementById('main')?.focus()}

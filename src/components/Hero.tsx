@@ -1,5 +1,4 @@
 import { ArrowDown, Download } from 'lucide-react';
-import AnimatedText from './AnimatedText';
 
 const Hero = () => {
   const scrollToSection = (href: string) => {
@@ -28,14 +27,7 @@ const Hero = () => {
               </span>
             </h1>
             <div className="text-xl md:text-2xl text-gray-600 dark:text-gray-300 mb-6">
-              <AnimatedText 
-                texts={[
-                  'Security Engineer',
-                  'Penetration Tester',
-                  'Red Teamer',
-                  'Cloud Security'
-                ]}
-              />
+              Security Engineer · Penetration Tester · Red Teamer · Cloud Security
             </div>
           </div>
 
@@ -61,13 +53,6 @@ const Hero = () => {
             </a>
           </div>
 
-          <div className="mt-12 flex justify-center">
-            <div className="animate-bounce">
-              <div className="w-6 h-10 border-2 border-gray-400 dark:border-gray-600 rounded-full flex justify-center">
-                <div className="w-1 h-3 bg-gray-400 dark:bg-gray-600 rounded-full mt-2 animate-pulse"></div>
-              </div>
-            </div>
-          </div>
         </div>
       </div>
     </section>
