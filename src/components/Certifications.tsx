@@ -36,13 +36,6 @@ const Certifications = () => {
       description: 'Offensive Security Certified Professional'
     },
     {
-      name: 'Information Disclosure',
-      id: 'YWH-PGM10866-510',
-      image: 'https://images.credly.com/images/a29fb5c5-0875-497f-97f7-ec444ce289f3/image.png',
-      url: 'https://www.credly.com/badges/528217a3-b2f4-4523-8132-aca87c704f19',
-      description: 'GovTech Singapore'
-    },
-    {
       name: 'Certified AppSec Practitioner',
       id: 'ID-6886377',
       image: 'https://pentestingexams.com/wp-content/uploads/2023/01/cert-stamp-2.png',
@@ -102,6 +95,18 @@ const Certifications = () => {
           })}
         </ul>
       </div>
+
+      <p className="mt-8 px-4 text-center text-sm text-gray-600 dark:text-gray-300">
+        Recognition:{' '}
+        <a
+          href="https://www.credly.com/badges/528217a3-b2f4-4523-8132-aca87c704f19"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-blue-700 dark:text-blue-300 underline"
+        >
+          Information Disclosure badge, GovTech Singapore bug bounty
+        </a>
+      </p>
     </section>
   );
 };

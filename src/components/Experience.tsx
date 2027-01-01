@@ -7,7 +7,6 @@ import {
   Github,
   GitBranch,
   MailCheck,
-  BookOpen,
 } from 'lucide-react';
 
 const Experience = () => {
@@ -109,14 +108,15 @@ responsibilities: [
       link: 'https://github.com/saurabhj4in/DockProber',
       icon: Package,
       category: 'Container Security',
-      tech: ['Python', 'Docker'],
-      description: 'Probes Docker environments to surface container misconfigurations, exposed ports, and insecure defaults before attackers find them.',
+      tech: ['Python', 'Dockerfile', 'GitHub CLI'],
+      description: 'Static security scanner for Dockerfiles: pulls every Dockerfile across your GitHub organisations and runs 54 checks in 10 attack categories.',
       terminal: {
-        cmd: 'dockprober --target localhost',
+        cmd: 'python3 dockprober.py',
         lines: [
-          '[+] scanning 12 running containers…',
-          '[!] 2 containers running as root',
-          '[✓] report → dockprober-report.json',
+          '# finds your GitHub organisations',
+          '# pulls every Dockerfile',
+          '# 54 checks, 10 attack categories',
+          '# Excel export',
         ],
       },
     },
@@ -125,14 +125,15 @@ responsibilities: [
       link: 'https://github.com/saurabhj4in/Git-Recon',
       icon: Github,
       category: 'Recon',
-      tech: ['Python', 'GitHub API'],
-      description: 'Single-command CLI that connects to GitHub, auto-discovers every org you belong to, and runs 9 security checks across members, repos, and stale branches in one run.',
+      tech: ['Python', 'GitHub CLI'],
+      description: 'Enumerates organisation members, maps repositories, detects stale branches and runs a security audit, with terminal, Excel and JSON output.',
       terminal: {
-        cmd: 'gitrecon --org acme',
+        cmd: 'python gitrecon.py',
         lines: [
-          '[+] fetching public repos… 128',
-          '[!] 3 configs · 1 .env exposed',
-          '[✓] report → gitrecon-acme.md',
+          '# enumerates members',
+          '# maps repositories',
+          '# detects stale branches',
+          '# Excel and JSON export',
         ],
       },
     },
@@ -140,15 +141,16 @@ responsibilities: [
       title: 'commit-analyser',
       link: 'https://github.com/saurabhj4in/commit-analyser',
       icon: GitBranch,
-      category: 'Secrets Scanning',
-      tech: ['Python', 'Git'],
-      description: 'Scans a repo\'s full commit history for accidentally committed secrets, credentials, and sensitive strings across every revision.',
+      category: 'Repository Hygiene',
+      tech: ['Python', 'GitHub CLI'],
+      description: 'Finds stale and archived repositories across your GitHub organisations by last commit date, and exports the results to Excel.',
       terminal: {
-        cmd: 'commit-analyser ./repo',
+        cmd: 'python commit_analyser.py',
         lines: [
-          '[+] walking 1,204 commits…',
-          '[!] aws_key @ a3f9c2 · token @ 7b1e0d',
-          '[✓] 2 secrets flagged',
+          '# fetches latest commit per repository',
+          '# flags repos inactive over 180 days',
+          '# identifies archived repos',
+          '# Excel export',
         ],
       },
     },
@@ -158,30 +160,14 @@ responsibilities: [
       icon: MailCheck,
       category: 'Email Security',
       tech: ['Python', 'DNS'],
-      description: 'One-shot SPF/DKIM/DMARC auditor that flags spoofing- and phishing-exploitable misconfigurations across a domain in seconds.',
+      description: 'Audits SPF, DKIM and DMARC for a domain, with a risk score, prioritised recommendations and JSON or Markdown output.',
       terminal: {
-        cmd: 'email-auditor -d example.com',
+        cmd: 'python3 email-auth-auditor.py -d example.com',
         lines: [
-          '[✓] SPF   ok   -all',
-          '[!] DMARC p=none · spoofable',
-          '[!] DKIM  no selector found',
-        ],
-      },
-    },
-    {
-      title: 'AWS SAA-C03 Prep',
-      link: 'https://github.com/saurabhj4in/AWS-SAA-C03-Prep',
-      siteLink: 'https://saurabhj4in.github.io/AWS-SAA-C03-Prep/',
-      icon: BookOpen,
-      category: 'Certification Prep',
-      tech: ['AWS', 'Cloud Security', 'SAA-C03'],
-      description: 'Structured study notes, service cheat-sheets, and practice scenarios for the AWS Solutions Architect Associate (SAA-C03) exam — organised by domain and hosted as a searchable site.',
-      terminal: {
-        cmd: 'open aws-saa-c03-prep/README.md',
-        lines: [
-          '[+] domains: IAM · EC2 · S3 · VPC · RDS',
-          '[+] 200+ notes · practice questions',
-          '[✓] site → saurabhj4in.github.io/AWS-SAA-C03-Prep',
+          '# grades the SPF policy',
+          '# flags weak DMARC policies',
+          '# tries common DKIM selectors',
+          '# risk score and recommendations',
         ],
       },
     },
@@ -190,9 +176,8 @@ responsibilities: [
   const categoryStyles: Record<string, string> = {
     'Container Security': 'bg-sky-100 text-sky-700 dark:bg-sky-900/30 dark:text-sky-300',
     'Recon': 'bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-300',
-    'Secrets Scanning': 'bg-amber-100 text-amber-700 dark:bg-amber-900/30 dark:text-amber-300',
+    'Repository Hygiene': 'bg-amber-100 text-amber-700 dark:bg-amber-900/30 dark:text-amber-300',
     'Email Security': 'bg-emerald-100 text-emerald-700 dark:bg-emerald-900/30 dark:text-emerald-300',
-    'Certification Prep': 'bg-orange-100 text-orange-700 dark:bg-orange-900/30 dark:text-orange-300',
   };
 
 
@@ -303,7 +288,7 @@ responsibilities: [
                   ? 'text-green-400'
                   : line.startsWith('[!]')
                   ? 'text-amber-400'
-                  : 'text-sky-400';
+                  : 'text-gray-400';
               return (
                 <a
                   key={index}
@@ -375,19 +360,6 @@ responsibilities: [
                       View on GitHub
                       <ExternalLink className="h-3.5 w-3.5 ml-1.5 group-hover:translate-x-0.5 transition-transform duration-200" />
                     </div>
-                    {project.siteLink && (
-                      <a
-                        href={project.siteLink}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        onClick={(e) => e.stopPropagation()}
-                        className="flex items-center text-sm font-medium text-orange-600 dark:text-orange-400 hover:text-orange-700 dark:hover:text-orange-300 transition-colors duration-200"
-                      >
-                        <BookOpen className="h-4 w-4 mr-1.5" />
-                        View Site
-                        <ExternalLink className="h-3.5 w-3.5 ml-1.5" />
-                      </a>
-                    )}
                   </div>
                 </a>
               );
