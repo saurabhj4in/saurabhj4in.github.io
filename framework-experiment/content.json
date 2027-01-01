@@ -1,0 +1,2268 @@
+[
+ {
+  "id": "me",
+  "parentId": null,
+  "title": "Saurabh Jain",
+  "type": "category",
+  "order": 1,
+  "tags": [],
+  "links": [],
+  "related": [],
+  "subtitle": "Security Engineer",
+  "description": "A security engineer who thrives on finding flaws before attackers do, turning risk into resilience. I love designing defenses from the ground up and transforming vulnerabilities into hardened systems."
+ },
+ {
+  "id": "about",
+  "parentId": "me",
+  "title": "About",
+  "type": "category",
+  "order": 1,
+  "tags": [],
+  "links": [],
+  "related": []
+ },
+ {
+  "id": "about/summary",
+  "parentId": "about",
+  "title": "Summary",
+  "type": "info",
+  "order": 1,
+  "tags": [],
+  "links": [],
+  "related": [],
+  "description": "A security engineer who thrives on finding flaws before attackers do, turning risk into resilience. I love designing defenses from the ground up and transforming vulnerabilities into hardened systems.",
+  "body": [
+   "Security has always been about curiosity first, and over 7+ years that curiosity has taken me across VAPT on web, mobile, network, infrastructure, and cloud, red team exercises, and automating recon and attack simulation with Python and Shell scripting."
+  ]
+ },
+ {
+  "id": "about/focus-today",
+  "parentId": "about",
+  "title": "Focus today",
+  "type": "info",
+  "order": 2,
+  "tags": [],
+  "links": [],
+  "related": [
+   "offensive-appsec/testing/agentic-ai-sec",
+   "grc-compliance/programme/vendor-management"
+  ],
+  "body": [
+   "My work spans AppSec, cloud security, compliance, and vendor management, turning offensive findings into controls that actually shift posture. I've also been deep in agentic AI security lately, which is one of the more interesting problems in the space right now."
+  ]
+ },
+ {
+  "id": "about/community-work",
+  "parentId": "about",
+  "title": "Community work",
+  "type": "info",
+  "order": 3,
+  "tags": [],
+  "links": [],
+  "related": [],
+  "body": [
+   "On the side, I've built a suite of open-source security tools — including DockProber, Git-Recon, commit-analyser, and email-auth-auditor — that I use in the field and share with the community. I hunt bugs through responsible disclosure and write regularly about what I learn. OSCP certified, and always in the middle of something new."
+  ]
+ },
+ {
+  "id": "about/education",
+  "parentId": "about",
+  "title": "Education",
+  "type": "category",
+  "order": 4,
+  "tags": [],
+  "links": [],
+  "related": []
+ },
+ {
+  "id": "about/education/m-sc-informatics",
+  "parentId": "about/education",
+  "title": "M.Sc Informatics",
+  "type": "info",
+  "order": 1,
+  "tags": [],
+  "links": [],
+  "related": [
+   "languages-systems/java",
+   "languages-systems/c-cpp"
+  ],
+  "description": "Focused on algorithms, computer networks, database systems, and software engineering. Built the programming foundation in C, C++, and Java that directly underpins my scripting and tool-building work in security today.",
+  "meta": [
+   "Institute of Informatics & Communication, University of Delhi",
+   "2017 – 2019",
+   "Delhi, India",
+   "7.8 CGPA · Distinction"
+  ],
+  "body": [
+   "Graduated with Distinction",
+   "Core coursework: Networks, OS, DBMS, Software Engineering",
+   "Developed early automation scripts and tooling projects"
+  ]
+ },
+ {
+  "id": "about/education/b-sc-hons-electronics",
+  "parentId": "about/education",
+  "title": "B.Sc (Hons) Electronics",
+  "type": "info",
+  "order": 2,
+  "tags": [],
+  "links": [],
+  "related": [],
+  "description": "Electronics grounded me in how systems fail at the hardware and signal level — a mental model that sharpens how I think about low-level vulnerabilities, firmware attack surfaces, and embedded system risks.",
+  "meta": [
+   "Sri Venkateswara College, University of Delhi",
+   "2014 – 2017",
+   "Delhi, India",
+   "87.97% · Distinction"
+  ],
+  "body": [
+   "Silver Medalist — 2nd rank across the department",
+   "Graduated with Distinction · 87.97%",
+   "Foundation in circuits, signals, and embedded systems"
+  ]
+ },
+ {
+  "id": "experience",
+  "parentId": "me",
+  "title": "Experience",
+  "type": "category",
+  "order": 2,
+  "tags": [],
+  "links": [],
+  "related": []
+ },
+ {
+  "id": "experience/shyftlabs",
+  "parentId": "experience",
+  "title": "ShyftLabs",
+  "type": "category",
+  "order": 1,
+  "tags": [],
+  "links": [],
+  "related": [],
+  "meta": [
+   "Security Engineer",
+   "March 2025 - Present",
+   "Noida, India"
+  ]
+ },
+ {
+  "id": "experience/shyftlabs/pentesting-code-review",
+  "parentId": "experience/shyftlabs",
+  "title": "Pentesting & code review",
+  "type": "info",
+  "order": 1,
+  "tags": [],
+  "links": [],
+  "related": [
+   "offensive-appsec/testing/vapt",
+   "offensive-appsec/testing/llm-ai-testing",
+   "offensive-appsec/code-design/source-code-review",
+   "offensive-appsec/app-architecture/rest-soap"
+  ],
+  "body": [
+   "Conducting pentests across web applications, APIs, AI platforms and LLMs, performing secure code reviews and driving remediation with Engineering and DevOps teams."
+  ],
+  "meta": [
+   "Security Engineer, ShyftLabs",
+   "March 2025 - Present",
+   "Noida, India"
+  ]
+ },
+ {
+  "id": "experience/shyftlabs/cloud-security",
+  "parentId": "experience/shyftlabs",
+  "title": "Cloud security",
+  "type": "info",
+  "order": 2,
+  "tags": [],
+  "links": [],
+  "related": [
+   "cloud-devsecops/cloud-platforms/aws",
+   "cloud-devsecops/cloud-platforms/gcp",
+   "cloud-devsecops/containers/docker",
+   "cloud-devsecops/containers/kubernetes"
+  ],
+  "body": [
+   "Managing cloud security across AWS, GCP, Kubernetes and containers, ensuring SLA compliance, scan optimisation and security tooling cost reduction."
+  ],
+  "meta": [
+   "Security Engineer, ShyftLabs",
+   "March 2025 - Present",
+   "Noida, India"
+  ]
+ },
+ {
+  "id": "experience/shyftlabs/ci-cd-security",
+  "parentId": "experience/shyftlabs",
+  "title": "CI/CD security",
+  "type": "info",
+  "order": 3,
+  "tags": [],
+  "links": [],
+  "related": [
+   "cloud-devsecops/pipeline/ci-cd",
+   "cloud-devsecops/pipeline/github-actions",
+   "cloud-devsecops/pipeline/trivy",
+   "cloud-devsecops/pipeline/trufflehog",
+   "languages-systems/git"
+  ],
+  "body": [
+   "Strengthening CI/CD security through custom GitHub Actions workflows, integrating Trivy, TruffleHog, PR governance and self-merge protection for every pull request."
+  ],
+  "meta": [
+   "Security Engineer, ShyftLabs",
+   "March 2025 - Present",
+   "Noida, India"
+  ]
+ },
+ {
+  "id": "experience/shyftlabs/supply-chain-security",
+  "parentId": "experience/shyftlabs",
+  "title": "Supply chain security",
+  "type": "info",
+  "order": 4,
+  "tags": [],
+  "links": [],
+  "related": [],
+  "body": [
+   "Driving DevSecOps and software supply chain security through EOL dependency remediation, resource tagging and ownership governance."
+  ],
+  "meta": [
+   "Security Engineer, ShyftLabs",
+   "March 2025 - Present",
+   "Noida, India"
+  ]
+ },
+ {
+  "id": "experience/shyftlabs/soc-2-iso-27001",
+  "parentId": "experience/shyftlabs",
+  "title": "SOC 2 & ISO 27001",
+  "type": "info",
+  "order": 5,
+  "tags": [],
+  "links": [],
+  "related": [
+   "grc-compliance/frameworks/soc-2",
+   "grc-compliance/frameworks/iso-27001",
+   "grc-compliance/programme/security-awareness",
+   "grc-compliance/programme/grc-automation"
+  ],
+  "body": [
+   "Leading enterprise-wide SOC 2 and ISO 27001 compliance, overseeing policies, controls, audits, security awareness and Trust Centres, while building an in-house GRC automation platform (coming soon)."
+  ],
+  "meta": [
+   "Security Engineer, ShyftLabs",
+   "March 2025 - Present",
+   "Noida, India"
+  ]
+ },
+ {
+  "id": "experience/webengage",
+  "parentId": "experience",
+  "title": "WebEngage",
+  "type": "category",
+  "order": 2,
+  "tags": [],
+  "links": [],
+  "related": [],
+  "meta": [
+   "Security Engineer",
+   "April 2024 - March 2025",
+   "Gurugram, India"
+  ]
+ },
+ {
+  "id": "experience/webengage/vapt-red-teaming",
+  "parentId": "experience/webengage",
+  "title": "VAPT & red teaming",
+  "type": "info",
+  "order": 1,
+  "tags": [],
+  "links": [],
+  "related": [
+   "offensive-appsec/testing/vapt",
+   "offensive-appsec/testing/red-teaming",
+   "offensive-appsec/code-design/source-code-review"
+  ],
+  "body": [
+   "Conducted VAPT, Red Teaming, and Code Review for various platforms."
+  ],
+  "meta": [
+   "Security Engineer, WebEngage",
+   "April 2024 - March 2025",
+   "Gurugram, India"
+  ]
+ },
+ {
+  "id": "experience/webengage/bug-bounty-vendors",
+  "parentId": "experience/webengage",
+  "title": "Bug bounty & vendors",
+  "type": "info",
+  "order": 2,
+  "tags": [],
+  "links": [],
+  "related": [
+   "offensive-appsec/testing/bug-bounty",
+   "grc-compliance/programme/vendor-management"
+  ],
+  "body": [
+   "Handled internal bug bounty and external vendor management."
+  ],
+  "meta": [
+   "Security Engineer, WebEngage",
+   "April 2024 - March 2025",
+   "Gurugram, India"
+  ]
+ },
+ {
+  "id": "experience/webengage/iso-27001-capa",
+  "parentId": "experience/webengage",
+  "title": "ISO 27001 & CAPA",
+  "type": "info",
+  "order": 3,
+  "tags": [],
+  "links": [],
+  "related": [
+   "grc-compliance/frameworks/iso-27001"
+  ],
+  "body": [
+   "Led ISO 27001 compliance and CAPA point resolutions."
+  ],
+  "meta": [
+   "Security Engineer, WebEngage",
+   "April 2024 - March 2025",
+   "Gurugram, India"
+  ]
+ },
+ {
+  "id": "experience/grab",
+  "parentId": "experience",
+  "title": "Grab",
+  "type": "category",
+  "order": 3,
+  "tags": [],
+  "links": [],
+  "related": [],
+  "meta": [
+   "Security Engineer",
+   "Feb 2022 - April 2024",
+   "Bangalore, India"
+  ]
+ },
+ {
+  "id": "experience/grab/vapt-threat-modelling",
+  "parentId": "experience/grab",
+  "title": "VAPT & threat modelling",
+  "type": "info",
+  "order": 1,
+  "tags": [],
+  "links": [],
+  "related": [
+   "offensive-appsec/testing/vapt",
+   "offensive-appsec/code-design/source-code-review",
+   "offensive-appsec/code-design/sast",
+   "offensive-appsec/code-design/threat-modelling",
+   "offensive-appsec/app-architecture/rest-soap"
+  ],
+  "body": [
+   "Partnered with multiple tech-families for VAPT, SCR, SAST, Threat Modelling for Mobile and Web Applications, APIs, providing code level remedies to mitigate the identified vulnerabilities."
+  ],
+  "meta": [
+   "Security Engineer, Grab",
+   "Feb 2022 - April 2024",
+   "Bangalore, India"
+  ]
+ },
+ {
+  "id": "experience/grab/bug-bounty-programme",
+  "parentId": "experience/grab",
+  "title": "Bug bounty programme",
+  "type": "info",
+  "order": 2,
+  "tags": [],
+  "links": [],
+  "related": [
+   "offensive-appsec/testing/bug-bounty"
+  ],
+  "body": [
+   "Managed Bug Bounty Program and performed ticket handling, saving 1000+ man hours with delivering Annual Report to higher management for identified vulnerabilities & their closures."
+  ],
+  "meta": [
+   "Security Engineer, Grab",
+   "Feb 2022 - April 2024",
+   "Bangalore, India"
+  ]
+ },
+ {
+  "id": "experience/grab/certificate-management",
+  "parentId": "experience/grab",
+  "title": "Certificate management",
+  "type": "info",
+  "order": 3,
+  "tags": [],
+  "links": [],
+  "related": [],
+  "body": [
+   "Handling Certificate Management via Mastercard Portal for timely renewal of certificates."
+  ],
+  "meta": [
+   "Security Engineer, Grab",
+   "Feb 2022 - April 2024",
+   "Bangalore, India"
+  ]
+ },
+ {
+  "id": "experience/zeta",
+  "parentId": "experience",
+  "title": "Zeta",
+  "type": "category",
+  "order": 4,
+  "tags": [],
+  "links": [],
+  "related": [],
+  "meta": [
+   "Information Security Engineer",
+   "June 2021 - Feb 2022",
+   "Bangalore, India"
+  ]
+ },
+ {
+  "id": "experience/zeta/cross-team-security",
+  "parentId": "experience/zeta",
+  "title": "Cross-team security",
+  "type": "info",
+  "order": 1,
+  "tags": [],
+  "links": [],
+  "related": [],
+  "body": [
+   "Cross Functional Team engagement to address security requirements."
+  ],
+  "meta": [
+   "Information Security Engineer, Zeta",
+   "June 2021 - Feb 2022",
+   "Bangalore, India"
+  ]
+ },
+ {
+  "id": "experience/zeta/vapt-workflows",
+  "parentId": "experience/zeta",
+  "title": "VAPT workflows",
+  "type": "info",
+  "order": 2,
+  "tags": [],
+  "links": [],
+  "related": [
+   "offensive-appsec/testing/vapt"
+  ],
+  "body": [
+   "Developed workflows, articulated confluence pages, enhanced checklists to streamline VAPT processes."
+  ],
+  "meta": [
+   "Information Security Engineer, Zeta",
+   "June 2021 - Feb 2022",
+   "Bangalore, India"
+  ]
+ },
+ {
+  "id": "experience/zeta/iso-27001-third-party-risk",
+  "parentId": "experience/zeta",
+  "title": "ISO 27001 & third-party risk",
+  "type": "info",
+  "order": 3,
+  "tags": [],
+  "links": [],
+  "related": [
+   "grc-compliance/frameworks/iso-27001",
+   "grc-compliance/programme/third-party-risk"
+  ],
+  "body": [
+   "Collaborated with the compliance team to uphold ISO 27001 standards and conducted third-party risk assessments."
+  ],
+  "meta": [
+   "Information Security Engineer, Zeta",
+   "June 2021 - Feb 2022",
+   "Bangalore, India"
+  ]
+ },
+ {
+  "id": "experience/safe-security",
+  "parentId": "experience",
+  "title": "Safe Security",
+  "type": "category",
+  "order": 5,
+  "tags": [],
+  "links": [],
+  "related": [],
+  "meta": [
+   "Security Analyst",
+   "Jan 2019 - June 2021",
+   "Delhi, India"
+  ]
+ },
+ {
+  "id": "experience/safe-security/testing-red-teaming",
+  "parentId": "experience/safe-security",
+  "title": "Testing & red teaming",
+  "type": "info",
+  "order": 1,
+  "tags": [],
+  "links": [],
+  "related": [
+   "offensive-appsec/testing/vapt",
+   "offensive-appsec/testing/red-teaming",
+   "offensive-appsec/code-design/sast",
+   "offensive-appsec/code-design/dast",
+   "offensive-appsec/app-architecture/rest-soap"
+  ],
+  "body": [
+   "Conducted VAPT, DAST, SAST and Red Teaming activities testing on Mobile & Web Apps, APIs, Networks, and Servers"
+  ],
+  "meta": [
+   "Security Analyst, Safe Security",
+   "Jan 2019 - June 2021",
+   "Delhi, India"
+  ]
+ },
+ {
+  "id": "experience/safe-security/pentest-control-list",
+  "parentId": "experience/safe-security",
+  "title": "Pentest control list",
+  "type": "info",
+  "order": 2,
+  "tags": [],
+  "links": [],
+  "related": [
+   "offensive-appsec/testing/vapt"
+  ],
+  "body": [
+   "Enhanced the Unified Control List (Pentest Checklist) by integrating & updating pentest controls, leveraging the MITRE ATT&CK framework."
+  ],
+  "meta": [
+   "Security Analyst, Safe Security",
+   "Jan 2019 - June 2021",
+   "Delhi, India"
+  ]
+ },
+ {
+  "id": "experience/safe-security/automation",
+  "parentId": "experience/safe-security",
+  "title": "Automation",
+  "type": "info",
+  "order": 3,
+  "tags": [],
+  "links": [],
+  "related": [
+   "languages-systems/python",
+   "languages-systems/bash"
+  ],
+  "body": [
+   "Automated redundant tasks and simulating attack scenarios using Python & Shell scripting."
+  ],
+  "meta": [
+   "Security Analyst, Safe Security",
+   "Jan 2019 - June 2021",
+   "Delhi, India"
+  ]
+ },
+ {
+  "id": "experience/safe-security/training-dashboards",
+  "parentId": "experience/safe-security",
+  "title": "Training dashboards",
+  "type": "info",
+  "order": 4,
+  "tags": [],
+  "links": [],
+  "related": [
+   "grc-compliance/programme/security-awareness"
+  ],
+  "body": [
+   "Designed Trello Dashboards for technical training for new joinees."
+  ],
+  "meta": [
+   "Security Analyst, Safe Security",
+   "Jan 2019 - June 2021",
+   "Delhi, India"
+  ]
+ },
+ {
+  "id": "offensive-appsec",
+  "parentId": "me",
+  "title": "Offensive & AppSec",
+  "type": "category",
+  "order": 3,
+  "tags": [],
+  "links": [],
+  "related": []
+ },
+ {
+  "id": "offensive-appsec/testing",
+  "parentId": "offensive-appsec",
+  "title": "Testing",
+  "type": "category",
+  "order": 1,
+  "tags": [],
+  "links": [],
+  "related": []
+ },
+ {
+  "id": "offensive-appsec/testing/vapt",
+  "parentId": "offensive-appsec/testing",
+  "title": "VAPT",
+  "type": "info",
+  "order": 1,
+  "tags": [],
+  "links": [],
+  "related": [
+   "experience/shyftlabs/pentesting-code-review",
+   "experience/webengage/vapt-red-teaming",
+   "experience/grab/vapt-threat-modelling",
+   "experience/zeta/vapt-workflows",
+   "experience/safe-security/testing-red-teaming",
+   "experience/safe-security/pentest-control-list"
+  ],
+  "level": "expert",
+  "skill": true
+ },
+ {
+  "id": "offensive-appsec/testing/red-teaming",
+  "parentId": "offensive-appsec/testing",
+  "title": "Red Teaming",
+  "type": "info",
+  "order": 2,
+  "tags": [],
+  "links": [],
+  "related": [
+   "experience/webengage/vapt-red-teaming",
+   "experience/safe-security/testing-red-teaming",
+   "writing/red-teaming/morty-sherlocked-android-application-based-ctf-challenge-walkthrough"
+  ],
+  "level": "expert",
+  "skill": true
+ },
+ {
+  "id": "offensive-appsec/testing/bug-bounty",
+  "parentId": "offensive-appsec/testing",
+  "title": "Bug Bounty",
+  "type": "info",
+  "order": 3,
+  "tags": [],
+  "links": [],
+  "related": [
+   "experience/webengage/bug-bounty-vendors",
+   "experience/grab/bug-bounty-programme",
+   "writing/bug-bounty/20-vulnerabilities-in-a-static-website",
+   "writing/bug-bounty/recon-to-responsible-disclosure-my-first-accepted-bug",
+   "writing/bug-bounty/boost-subdomain-discovery-with-subfinder-and-api-integrations"
+  ],
+  "level": "expert",
+  "skill": true
+ },
+ {
+  "id": "offensive-appsec/testing/osint",
+  "parentId": "offensive-appsec/testing",
+  "title": "OSINT",
+  "type": "info",
+  "order": 4,
+  "tags": [],
+  "links": [],
+  "related": [
+   "projects/git-recon",
+   "writing/bug-bounty/recon-to-responsible-disclosure-my-first-accepted-bug",
+   "writing/bug-bounty/boost-subdomain-discovery-with-subfinder-and-api-integrations"
+  ],
+  "level": "proficient",
+  "skill": true
+ },
+ {
+  "id": "offensive-appsec/testing/llm-ai-testing",
+  "parentId": "offensive-appsec/testing",
+  "title": "LLM & AI testing",
+  "type": "info",
+  "order": 5,
+  "tags": [],
+  "links": [],
+  "related": [
+   "experience/shyftlabs/pentesting-code-review",
+   "writing/secure-development/prompting-cheat-sheet-for-security-engineers"
+  ],
+  "level": null,
+  "skill": true
+ },
+ {
+  "id": "offensive-appsec/testing/agentic-ai-sec",
+  "parentId": "offensive-appsec/testing",
+  "title": "Agentic AI Sec",
+  "type": "info",
+  "order": 6,
+  "tags": [],
+  "links": [],
+  "related": [
+   "about/focus-today"
+  ],
+  "level": "familiar",
+  "skill": true
+ },
+ {
+  "id": "offensive-appsec/code-design",
+  "parentId": "offensive-appsec",
+  "title": "Code & design",
+  "type": "category",
+  "order": 2,
+  "tags": [],
+  "links": [],
+  "related": []
+ },
+ {
+  "id": "offensive-appsec/code-design/source-code-review",
+  "parentId": "offensive-appsec/code-design",
+  "title": "Source Code Review",
+  "type": "info",
+  "order": 1,
+  "tags": [],
+  "links": [],
+  "related": [
+   "experience/shyftlabs/pentesting-code-review",
+   "experience/webengage/vapt-red-teaming",
+   "experience/grab/vapt-threat-modelling",
+   "writing/secure-development/interview-questions-series/security-engineer-interview-questions-part-5"
+  ],
+  "level": "expert",
+  "skill": true
+ },
+ {
+  "id": "offensive-appsec/code-design/sast",
+  "parentId": "offensive-appsec/code-design",
+  "title": "SAST",
+  "type": "info",
+  "order": 2,
+  "tags": [],
+  "links": [],
+  "related": [
+   "experience/grab/vapt-threat-modelling",
+   "experience/safe-security/testing-red-teaming"
+  ],
+  "level": "proficient",
+  "skill": true
+ },
+ {
+  "id": "offensive-appsec/code-design/dast",
+  "parentId": "offensive-appsec/code-design",
+  "title": "DAST",
+  "type": "info",
+  "order": 3,
+  "tags": [],
+  "links": [],
+  "related": [
+   "experience/safe-security/testing-red-teaming"
+  ],
+  "level": "proficient",
+  "skill": true
+ },
+ {
+  "id": "offensive-appsec/code-design/threat-modelling",
+  "parentId": "offensive-appsec/code-design",
+  "title": "Threat Modelling",
+  "type": "info",
+  "order": 4,
+  "tags": [],
+  "links": [],
+  "related": [
+   "experience/grab/vapt-threat-modelling"
+  ],
+  "level": "proficient",
+  "skill": true
+ },
+ {
+  "id": "offensive-appsec/code-design/design-reviews",
+  "parentId": "offensive-appsec/code-design",
+  "title": "Design Reviews",
+  "type": "info",
+  "order": 5,
+  "tags": [],
+  "links": [],
+  "related": [],
+  "level": "proficient",
+  "skill": true
+ },
+ {
+  "id": "offensive-appsec/app-architecture",
+  "parentId": "offensive-appsec",
+  "title": "App architecture",
+  "type": "category",
+  "order": 3,
+  "tags": [],
+  "links": [],
+  "related": []
+ },
+ {
+  "id": "offensive-appsec/app-architecture/rest-soap",
+  "parentId": "offensive-appsec/app-architecture",
+  "title": "REST / SOAP",
+  "type": "info",
+  "order": 1,
+  "tags": [],
+  "links": [],
+  "related": [
+   "experience/shyftlabs/pentesting-code-review",
+   "experience/grab/vapt-threat-modelling",
+   "experience/safe-security/testing-red-teaming",
+   "writing/bug-bounty/boost-subdomain-discovery-with-subfinder-and-api-integrations",
+   "writing/penetration-testing/security-beyond-browsers-why-cors-doesn-t-apply-to-mobile-applications"
+  ],
+  "level": "expert",
+  "skill": true
+ },
+ {
+  "id": "offensive-appsec/app-architecture/oauth-sso",
+  "parentId": "offensive-appsec/app-architecture",
+  "title": "OAuth / SSO",
+  "type": "info",
+  "order": 2,
+  "tags": [],
+  "links": [],
+  "related": [],
+  "level": "expert",
+  "skill": true
+ },
+ {
+  "id": "offensive-appsec/app-architecture/graphql",
+  "parentId": "offensive-appsec/app-architecture",
+  "title": "GraphQL",
+  "type": "info",
+  "order": 3,
+  "tags": [],
+  "links": [],
+  "related": [],
+  "level": "proficient",
+  "skill": true
+ },
+ {
+  "id": "offensive-appsec/app-architecture/microservices",
+  "parentId": "offensive-appsec/app-architecture",
+  "title": "Microservices",
+  "type": "info",
+  "order": 4,
+  "tags": [],
+  "links": [],
+  "related": [
+   "writing/secure-development/interview-questions-series/security-engineer-interview-questions-part-2"
+  ],
+  "level": "proficient",
+  "skill": true
+ },
+ {
+  "id": "cloud-devsecops",
+  "parentId": "me",
+  "title": "Cloud & DevSecOps",
+  "type": "category",
+  "order": 4,
+  "tags": [],
+  "links": [],
+  "related": []
+ },
+ {
+  "id": "cloud-devsecops/cloud-platforms",
+  "parentId": "cloud-devsecops",
+  "title": "Cloud platforms",
+  "type": "category",
+  "order": 1,
+  "tags": [],
+  "links": [],
+  "related": []
+ },
+ {
+  "id": "cloud-devsecops/cloud-platforms/aws",
+  "parentId": "cloud-devsecops/cloud-platforms",
+  "title": "AWS",
+  "type": "info",
+  "order": 1,
+  "tags": [],
+  "links": [],
+  "related": [
+   "experience/shyftlabs/cloud-security",
+   "credentials/certifications/aws-saa",
+   "credentials/certifications/aws-ccp",
+   "writing/cloud-security/unauthenticated-access-to-aws-via-cognito-identity-pool-id",
+   "writing/cloud-security/cracked-aws-cloud-practitioner-in-2-weeks",
+   "writing/secure-development/interview-questions-series/security-engineer-interview-questions-part-6",
+   "writing/secure-development/interview-questions-series/security-engineer-interview-questions-part-3"
+  ],
+  "level": "proficient",
+  "skill": true
+ },
+ {
+  "id": "cloud-devsecops/cloud-platforms/gcp",
+  "parentId": "cloud-devsecops/cloud-platforms",
+  "title": "GCP",
+  "type": "info",
+  "order": 2,
+  "tags": [],
+  "links": [],
+  "related": [
+   "experience/shyftlabs/cloud-security"
+  ],
+  "level": null,
+  "skill": true
+ },
+ {
+  "id": "cloud-devsecops/cloud-platforms/azure",
+  "parentId": "cloud-devsecops/cloud-platforms",
+  "title": "Azure",
+  "type": "info",
+  "order": 3,
+  "tags": [],
+  "links": [],
+  "related": [
+   "credentials/certifications/az-900"
+  ],
+  "level": "familiar",
+  "skill": true
+ },
+ {
+  "id": "cloud-devsecops/containers",
+  "parentId": "cloud-devsecops",
+  "title": "Containers",
+  "type": "category",
+  "order": 2,
+  "tags": [],
+  "links": [],
+  "related": []
+ },
+ {
+  "id": "cloud-devsecops/containers/docker",
+  "parentId": "cloud-devsecops/containers",
+  "title": "Docker",
+  "type": "info",
+  "order": 1,
+  "tags": [],
+  "links": [],
+  "related": [
+   "experience/shyftlabs/cloud-security",
+   "projects/dockprober"
+  ],
+  "level": "proficient",
+  "skill": true
+ },
+ {
+  "id": "cloud-devsecops/containers/kubernetes",
+  "parentId": "cloud-devsecops/containers",
+  "title": "Kubernetes",
+  "type": "info",
+  "order": 2,
+  "tags": [],
+  "links": [],
+  "related": [
+   "experience/shyftlabs/cloud-security"
+  ],
+  "level": "familiar",
+  "skill": true
+ },
+ {
+  "id": "cloud-devsecops/pipeline",
+  "parentId": "cloud-devsecops",
+  "title": "Pipeline",
+  "type": "category",
+  "order": 3,
+  "tags": [],
+  "links": [],
+  "related": []
+ },
+ {
+  "id": "cloud-devsecops/pipeline/ci-cd",
+  "parentId": "cloud-devsecops/pipeline",
+  "title": "CI/CD",
+  "type": "info",
+  "order": 1,
+  "tags": [],
+  "links": [],
+  "related": [
+   "experience/shyftlabs/ci-cd-security"
+  ],
+  "level": "proficient",
+  "skill": true
+ },
+ {
+  "id": "cloud-devsecops/pipeline/github-actions",
+  "parentId": "cloud-devsecops/pipeline",
+  "title": "GitHub Actions",
+  "type": "info",
+  "order": 2,
+  "tags": [],
+  "links": [],
+  "related": [
+   "experience/shyftlabs/ci-cd-security"
+  ],
+  "level": null,
+  "skill": true
+ },
+ {
+  "id": "cloud-devsecops/pipeline/trivy",
+  "parentId": "cloud-devsecops/pipeline",
+  "title": "Trivy",
+  "type": "info",
+  "order": 3,
+  "tags": [],
+  "links": [],
+  "related": [
+   "experience/shyftlabs/ci-cd-security"
+  ],
+  "level": null,
+  "skill": true
+ },
+ {
+  "id": "cloud-devsecops/pipeline/trufflehog",
+  "parentId": "cloud-devsecops/pipeline",
+  "title": "TruffleHog",
+  "type": "info",
+  "order": 4,
+  "tags": [],
+  "links": [],
+  "related": [
+   "experience/shyftlabs/ci-cd-security"
+  ],
+  "level": null,
+  "skill": true
+ },
+ {
+  "id": "grc-compliance",
+  "parentId": "me",
+  "title": "GRC & Compliance",
+  "type": "category",
+  "order": 5,
+  "tags": [],
+  "links": [],
+  "related": []
+ },
+ {
+  "id": "grc-compliance/frameworks",
+  "parentId": "grc-compliance",
+  "title": "Frameworks",
+  "type": "category",
+  "order": 1,
+  "tags": [],
+  "links": [],
+  "related": []
+ },
+ {
+  "id": "grc-compliance/frameworks/soc-2",
+  "parentId": "grc-compliance/frameworks",
+  "title": "SOC 2",
+  "type": "info",
+  "order": 1,
+  "tags": [],
+  "links": [],
+  "related": [
+   "experience/shyftlabs/soc-2-iso-27001"
+  ],
+  "level": null,
+  "skill": true
+ },
+ {
+  "id": "grc-compliance/frameworks/iso-27001",
+  "parentId": "grc-compliance/frameworks",
+  "title": "ISO 27001",
+  "type": "info",
+  "order": 2,
+  "tags": [],
+  "links": [],
+  "related": [
+   "experience/shyftlabs/soc-2-iso-27001",
+   "experience/webengage/iso-27001-capa",
+   "experience/zeta/iso-27001-third-party-risk"
+  ],
+  "level": "proficient",
+  "skill": true
+ },
+ {
+  "id": "grc-compliance/programme",
+  "parentId": "grc-compliance",
+  "title": "Programme",
+  "type": "category",
+  "order": 2,
+  "tags": [],
+  "links": [],
+  "related": []
+ },
+ {
+  "id": "grc-compliance/programme/third-party-risk",
+  "parentId": "grc-compliance/programme",
+  "title": "Third-party risk",
+  "type": "info",
+  "order": 1,
+  "tags": [],
+  "links": [],
+  "related": [
+   "experience/zeta/iso-27001-third-party-risk"
+  ],
+  "level": null,
+  "skill": true
+ },
+ {
+  "id": "grc-compliance/programme/vendor-management",
+  "parentId": "grc-compliance/programme",
+  "title": "Vendor management",
+  "type": "info",
+  "order": 2,
+  "tags": [],
+  "links": [],
+  "related": [
+   "about/focus-today",
+   "experience/webengage/bug-bounty-vendors"
+  ],
+  "level": null,
+  "skill": true
+ },
+ {
+  "id": "grc-compliance/programme/security-awareness",
+  "parentId": "grc-compliance/programme",
+  "title": "Security awareness",
+  "type": "info",
+  "order": 3,
+  "tags": [],
+  "links": [],
+  "related": [
+   "experience/shyftlabs/soc-2-iso-27001",
+   "experience/safe-security/training-dashboards"
+  ],
+  "level": null,
+  "skill": true
+ },
+ {
+  "id": "grc-compliance/programme/grc-automation",
+  "parentId": "grc-compliance/programme",
+  "title": "GRC automation",
+  "type": "info",
+  "order": 4,
+  "tags": [],
+  "links": [],
+  "related": [
+   "experience/shyftlabs/soc-2-iso-27001"
+  ],
+  "level": null,
+  "skill": true
+ },
+ {
+  "id": "languages-systems",
+  "parentId": "me",
+  "title": "Languages & Systems",
+  "type": "category",
+  "order": 6,
+  "tags": [],
+  "links": [],
+  "related": []
+ },
+ {
+  "id": "languages-systems/python",
+  "parentId": "languages-systems",
+  "title": "Python",
+  "type": "info",
+  "order": 1,
+  "tags": [],
+  "links": [],
+  "related": [
+   "experience/safe-security/automation",
+   "projects/dockprober",
+   "projects/git-recon",
+   "projects/commit-analyser",
+   "projects/email-auth-auditor",
+   "writing/secure-development/built-a-python-tool-to-automate-email-security-audits"
+  ],
+  "level": "expert",
+  "skill": true
+ },
+ {
+  "id": "languages-systems/bash",
+  "parentId": "languages-systems",
+  "title": "Bash",
+  "type": "info",
+  "order": 2,
+  "tags": [],
+  "links": [],
+  "related": [
+   "experience/safe-security/automation"
+  ],
+  "level": "expert",
+  "skill": true
+ },
+ {
+  "id": "languages-systems/java",
+  "parentId": "languages-systems",
+  "title": "Java",
+  "type": "info",
+  "order": 3,
+  "tags": [],
+  "links": [],
+  "related": [
+   "about/education/m-sc-informatics"
+  ],
+  "level": "proficient",
+  "skill": true
+ },
+ {
+  "id": "languages-systems/c-cpp",
+  "parentId": "languages-systems",
+  "title": "C / C++",
+  "type": "info",
+  "order": 4,
+  "tags": [],
+  "links": [],
+  "related": [
+   "about/education/m-sc-informatics"
+  ],
+  "level": "proficient",
+  "skill": true
+ },
+ {
+  "id": "languages-systems/javascript",
+  "parentId": "languages-systems",
+  "title": "JavaScript",
+  "type": "info",
+  "order": 5,
+  "tags": [],
+  "links": [],
+  "related": [],
+  "level": "familiar",
+  "skill": true
+ },
+ {
+  "id": "languages-systems/linux",
+  "parentId": "languages-systems",
+  "title": "Linux",
+  "type": "info",
+  "order": 6,
+  "tags": [],
+  "links": [],
+  "related": [],
+  "level": "expert",
+  "skill": true
+ },
+ {
+  "id": "languages-systems/git",
+  "parentId": "languages-systems",
+  "title": "Git",
+  "type": "info",
+  "order": 7,
+  "tags": [],
+  "links": [],
+  "related": [
+   "experience/shyftlabs/ci-cd-security",
+   "projects/dockprober",
+   "projects/git-recon",
+   "projects/commit-analyser"
+  ],
+  "level": "expert",
+  "skill": true
+ },
+ {
+  "id": "projects",
+  "parentId": "me",
+  "title": "Projects",
+  "type": "category",
+  "order": 7,
+  "tags": [],
+  "links": [],
+  "related": []
+ },
+ {
+  "id": "projects/dockprober",
+  "parentId": "projects",
+  "title": "DockProber",
+  "type": "info",
+  "order": 1,
+  "tags": [
+   "Container Security",
+   "Python",
+   "Dockerfile",
+   "GitHub CLI"
+  ],
+  "links": [
+   {
+    "label": "GitHub repository",
+    "url": "https://github.com/saurabhj4in/DockProber"
+   }
+  ],
+  "related": [
+   "cloud-devsecops/containers/docker",
+   "languages-systems/python",
+   "languages-systems/git"
+  ],
+  "description": "Static security scanner for Dockerfiles: pulls every Dockerfile across your GitHub organisations and runs 54 checks in 10 attack categories.",
+  "body": [
+   "finds your GitHub organisations",
+   "pulls every Dockerfile",
+   "54 checks, 10 attack categories",
+   "Excel export"
+  ]
+ },
+ {
+  "id": "projects/git-recon",
+  "parentId": "projects",
+  "title": "Git-Recon",
+  "type": "info",
+  "order": 2,
+  "tags": [
+   "Recon",
+   "Python",
+   "GitHub CLI"
+  ],
+  "links": [
+   {
+    "label": "GitHub repository",
+    "url": "https://github.com/saurabhj4in/Git-Recon"
+   }
+  ],
+  "related": [
+   "offensive-appsec/testing/osint",
+   "languages-systems/python",
+   "languages-systems/git"
+  ],
+  "description": "Enumerates organisation members, maps repositories, detects stale branches and runs a security audit, with terminal, Excel and JSON output.",
+  "body": [
+   "enumerates members",
+   "maps repositories",
+   "detects stale branches",
+   "Excel and JSON export"
+  ]
+ },
+ {
+  "id": "projects/commit-analyser",
+  "parentId": "projects",
+  "title": "commit-analyser",
+  "type": "info",
+  "order": 3,
+  "tags": [
+   "Repository Hygiene",
+   "Python",
+   "GitHub CLI"
+  ],
+  "links": [
+   {
+    "label": "GitHub repository",
+    "url": "https://github.com/saurabhj4in/commit-analyser"
+   }
+  ],
+  "related": [
+   "languages-systems/python",
+   "languages-systems/git"
+  ],
+  "description": "Finds stale and archived repositories across your GitHub organisations by last commit date, and exports the results to Excel.",
+  "body": [
+   "fetches latest commit per repository",
+   "flags repos inactive over 180 days",
+   "identifies archived repos",
+   "Excel export"
+  ]
+ },
+ {
+  "id": "projects/email-auth-auditor",
+  "parentId": "projects",
+  "title": "email-auth-auditor",
+  "type": "info",
+  "order": 4,
+  "tags": [
+   "Email Security",
+   "Python",
+   "DNS"
+  ],
+  "links": [
+   {
+    "label": "GitHub repository",
+    "url": "https://github.com/saurabhj4in/email-auth-auditor"
+   }
+  ],
+  "related": [
+   "languages-systems/python"
+  ],
+  "description": "Audits SPF, DKIM and DMARC for a domain, with a risk score, prioritised recommendations and JSON or Markdown output.",
+  "body": [
+   "grades the SPF policy",
+   "flags weak DMARC policies",
+   "tries common DKIM selectors",
+   "risk score and recommendations"
+  ]
+ },
+ {
+  "id": "credentials",
+  "parentId": "me",
+  "title": "Credentials",
+  "type": "category",
+  "order": 8,
+  "tags": [],
+  "links": [],
+  "related": []
+ },
+ {
+  "id": "credentials/certifications",
+  "parentId": "credentials",
+  "title": "Certifications",
+  "type": "category",
+  "order": 1,
+  "tags": [],
+  "links": [],
+  "related": []
+ },
+ {
+  "id": "credentials/certifications/oscp",
+  "parentId": "credentials/certifications",
+  "title": "OSCP",
+  "type": "info",
+  "order": 1,
+  "tags": [],
+  "links": [
+   {
+    "label": "Verify credential",
+    "url": "https://www.credly.com/badges/dda52e90-2942-4be9-b9a5-da345154065f"
+   }
+  ],
+  "related": [],
+  "description": "Offensive Security Certified Professional",
+  "meta": [
+   "ID OS-101-37862"
+  ],
+  "media": [
+   "https://images.credly.com/size/220x220/images/ec81134d-e80b-4eb5-ae07-0eb8e1a60fcd/image.png"
+  ]
+ },
+ {
+  "id": "credentials/certifications/aws-saa",
+  "parentId": "credentials/certifications",
+  "title": "AWS SAA",
+  "type": "info",
+  "order": 2,
+  "tags": [],
+  "links": [
+   {
+    "label": "Verify credential",
+    "url": "https://www.credly.com/badges/b4da644d-3f3b-4df1-8945-9ebf22026340"
+   }
+  ],
+  "related": [
+   "cloud-devsecops/cloud-platforms/aws"
+  ],
+  "description": "AWS Certified Solutions Architect - Associate",
+  "meta": [
+   "ID SAA-C03"
+  ],
+  "media": [
+   "https://images.credly.com/size/220x220/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png"
+  ]
+ },
+ {
+  "id": "credentials/certifications/certified-appsec-practitioner",
+  "parentId": "credentials/certifications",
+  "title": "Certified AppSec Practitioner",
+  "type": "info",
+  "order": 3,
+  "tags": [],
+  "links": [
+   {
+    "label": "Verify credential",
+    "url": "https://candidate.speedexam.net/certificate.aspx?SSTATE=am4131EniU8ntjp4bO5mXT5UoRS21Z0ISzoKdCj5jqLM/zdqiSP9j7hLuMlFl1wxr1N3pNnqW2tTon9axskI0mjZTWtYJKTiL+YsRYHixDo="
+   }
+  ],
+  "related": [],
+  "description": "SecOps Group",
+  "meta": [
+   "ID ID-6886377"
+  ],
+  "media": [
+   "https://pentestingexams.com/wp-content/uploads/2023/01/cert-stamp-2.png"
+  ]
+ },
+ {
+  "id": "credentials/certifications/aws-ccp",
+  "parentId": "credentials/certifications",
+  "title": "AWS CCP",
+  "type": "info",
+  "order": 4,
+  "tags": [],
+  "links": [
+   {
+    "label": "Verify credential",
+    "url": "https://www.credly.com/badges/b0644b5f-70d9-48a4-9a7e-a2cb18a31060"
+   }
+  ],
+  "related": [
+   "cloud-devsecops/cloud-platforms/aws"
+  ],
+  "description": "AWS Certified Cloud Practitioner",
+  "meta": [
+   "ID CLF-C02"
+  ],
+  "media": [
+   "https://images.credly.com/size/220x220/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png"
+  ]
+ },
+ {
+  "id": "credentials/certifications/az-900",
+  "parentId": "credentials/certifications",
+  "title": "AZ-900",
+  "type": "info",
+  "order": 5,
+  "tags": [],
+  "links": [
+   {
+    "label": "Verify credential",
+    "url": "https://www.credly.com/badges/4aa0384e-4f40-4e68-a8c0-e2cbf86589c5/public_url"
+   }
+  ],
+  "related": [
+   "cloud-devsecops/cloud-platforms/azure"
+  ],
+  "description": "Microsoft Azure Fundamentals",
+  "meta": [
+   "ID AZ-900"
+  ],
+  "media": [
+   "https://images.credly.com/size/220x220/images/be8fcaeb-c769-4858-b567-ffaaa73ce8cf/image.png"
+  ]
+ },
+ {
+  "id": "credentials/certifications/sc-900",
+  "parentId": "credentials/certifications",
+  "title": "SC-900",
+  "type": "info",
+  "order": 6,
+  "tags": [],
+  "links": [
+   {
+    "label": "Verify credential",
+    "url": "https://www.credly.com/badges/9f726062-e942-4115-8183-778923cea9f7"
+   }
+  ],
+  "related": [],
+  "description": "Microsoft Security, Compliance, & Identity Fundamentals",
+  "meta": [
+   "ID SC-900"
+  ],
+  "media": [
+   "https://images.credly.com/size/220x220/images/fc1352af-87fa-4947-ba54-398a0e63322e/security-compliance-and-identity-fundamentals-600x600.png"
+  ]
+ },
+ {
+  "id": "credentials/recognition",
+  "parentId": "credentials",
+  "title": "Recognition",
+  "type": "category",
+  "order": 2,
+  "tags": [],
+  "links": [],
+  "related": []
+ },
+ {
+  "id": "credentials/recognition/govtech-disclosure-badge",
+  "parentId": "credentials/recognition",
+  "title": "GovTech disclosure badge",
+  "type": "external",
+  "order": 1,
+  "tags": [],
+  "links": [
+   {
+    "label": "View badge",
+    "url": "https://www.credly.com/badges/528217a3-b2f4-4523-8132-aca87c704f19"
+   }
+  ],
+  "related": [],
+  "description": "Information Disclosure badge, GovTech Singapore bug bounty"
+ },
+ {
+  "id": "credentials/recognition/silver-medalist-b-sc",
+  "parentId": "credentials/recognition",
+  "title": "Silver Medalist, B.Sc",
+  "type": "info",
+  "order": 2,
+  "tags": [],
+  "links": [],
+  "related": [
+   "about/education/b-sc-hons-electronics"
+  ],
+  "description": "Silver Medalist — 2nd rank across the department"
+ },
+ {
+  "id": "writing",
+  "parentId": "me",
+  "title": "Writing",
+  "type": "category",
+  "order": 9,
+  "tags": [],
+  "links": [],
+  "related": []
+ },
+ {
+  "id": "writing/cloud-security",
+  "parentId": "writing",
+  "title": "Cloud Security",
+  "type": "category",
+  "order": 1,
+  "tags": [],
+  "links": [],
+  "related": []
+ },
+ {
+  "id": "writing/cloud-security/unauthenticated-access-to-aws-via-cognito-identity-pool-id",
+  "parentId": "writing/cloud-security",
+  "title": "Unauthenticated Access to AWS via Cognito Identity Pool ID",
+  "type": "external",
+  "order": 1,
+  "tags": [
+   "Cloud Security"
+  ],
+  "links": [
+   {
+    "label": "Read on Medium",
+    "url": "https://saurabh-jain.medium.com/unauthenticated-access-to-aws-via-cognito-identity-pool-credentials-dc7fd5e01ec7"
+   }
+  ],
+  "related": [
+   "cloud-devsecops/cloud-platforms/aws"
+  ],
+  "description": "Exploiting temporary credentials issued by a misconfigured Cognito Identity Pool to gain unauthenticated access to AWS resources.",
+  "meta": [
+   "2026-05-05",
+   "6 min read"
+  ],
+  "media": [
+   "https://miro.medium.com/v2/resize:fit:800/format:webp/1*OqaoatIVKME7GHoLVCC6dw.png"
+  ],
+  "featured": true
+ },
+ {
+  "id": "writing/cloud-security/cracked-aws-cloud-practitioner-in-2-weeks",
+  "parentId": "writing/cloud-security",
+  "title": "Cracked AWS Cloud Practitioner in 2 Weeks",
+  "type": "external",
+  "order": 2,
+  "tags": [
+   "Cloud Security"
+  ],
+  "links": [
+   {
+    "label": "Read on Medium",
+    "url": "https://saurabh-jain.medium.com/cracked-aws-cloud-practitioner-in-2-weeks-7ec79dbf4934"
+   }
+  ],
+  "related": [
+   "cloud-devsecops/cloud-platforms/aws"
+  ],
+  "description": "How I earned the AWS Certified Cloud Practitioner (CLF-C02) in just two weeks of focused preparation.",
+  "meta": [
+   "2025-07-10",
+   "5 min read"
+  ],
+  "media": [
+   "https://miro.medium.com/v2/resize:fit:800/format:webp/1*Oi277idbrjkDAOGg8JPqLQ.png"
+  ],
+  "featured": false
+ },
+ {
+  "id": "writing/bug-bounty",
+  "parentId": "writing",
+  "title": "Bug Bounty",
+  "type": "category",
+  "order": 2,
+  "tags": [],
+  "links": [],
+  "related": []
+ },
+ {
+  "id": "writing/bug-bounty/20-vulnerabilities-in-a-static-website",
+  "parentId": "writing/bug-bounty",
+  "title": "20+ Vulnerabilities in a Static Website",
+  "type": "external",
+  "order": 1,
+  "tags": [
+   "Bug Bounty"
+  ],
+  "links": [
+   {
+    "label": "Read on Medium",
+    "url": "https://saurabh-jain.medium.com/20-vulnerabilities-in-a-static-website-2f32a4902377"
+   }
+  ],
+  "related": [
+   "offensive-appsec/testing/bug-bounty"
+  ],
+  "description": "Bug Bounty Cheat Codes - a breakdown of two dozen issues uncovered in a seemingly simple static website.",
+  "meta": [
+   "2025-11-18",
+   "7 min read"
+  ],
+  "media": [
+   "https://miro.medium.com/v2/resize:fit:800/format:webp/1*jJ5-6zmfCDldKx5g1gj-Jg.png"
+  ],
+  "featured": false
+ },
+ {
+  "id": "writing/bug-bounty/recon-to-responsible-disclosure-my-first-accepted-bug",
+  "parentId": "writing/bug-bounty",
+  "title": "Recon to Responsible Disclosure: My First Accepted Bug!",
+  "type": "external",
+  "order": 2,
+  "tags": [
+   "Bug Bounty"
+  ],
+  "links": [
+   {
+    "label": "Read on Medium",
+    "url": "https://saurabh-jain.medium.com/recon-to-responsible-disclosure-ee3d308a3b69"
+   }
+  ],
+  "related": [
+   "offensive-appsec/testing/bug-bounty",
+   "offensive-appsec/testing/osint"
+  ],
+  "description": "From 631 subdomains to my first accepted bug - the journey from initial recon to a successful responsible disclosure.",
+  "meta": [
+   "2025-09-01",
+   "4 min read"
+  ],
+  "media": [
+   "https://miro.medium.com/v2/resize:fit:800/format:webp/1*BEcWVBu_Zb-HGnDm01YM-w.png"
+  ],
+  "featured": false
+ },
+ {
+  "id": "writing/bug-bounty/boost-subdomain-discovery-with-subfinder-and-api-integrations",
+  "parentId": "writing/bug-bounty",
+  "title": "Boost Subdomain Discovery with Subfinder and API Integrations",
+  "type": "external",
+  "order": 3,
+  "tags": [
+   "Bug Bounty"
+  ],
+  "links": [
+   {
+    "label": "Read on Medium",
+    "url": "https://saurabh-jain.medium.com/integrating-shodan-and-censys-api-keys-into-subfinder-c28452af2efb"
+   }
+  ],
+  "related": [
+   "offensive-appsec/testing/bug-bounty",
+   "offensive-appsec/testing/osint",
+   "offensive-appsec/app-architecture/rest-soap"
+  ],
+  "description": "Integrating Shodan and Censys API keys into Subfinder to boost subdomain discovery coverage during recon.",
+  "meta": [
+   "2024-08-23",
+   "4 min read"
+  ],
+  "media": [
+   "https://miro.medium.com/v2/resize:fit:800/format:webp/1*KwYpkZWjMuBjN_bXnbEFMA.png"
+  ],
+  "featured": false
+ },
+ {
+  "id": "writing/secure-development",
+  "parentId": "writing",
+  "title": "Secure Development",
+  "type": "category",
+  "order": 3,
+  "tags": [],
+  "links": [],
+  "related": []
+ },
+ {
+  "id": "writing/secure-development/built-a-python-tool-to-automate-email-security-audits",
+  "parentId": "writing/secure-development",
+  "title": "Built a Python Tool to Automate Email Security Audits",
+  "type": "external",
+  "order": 1,
+  "tags": [
+   "Secure Development"
+  ],
+  "links": [
+   {
+    "label": "Read on Medium",
+    "url": "https://saurabh-jain.medium.com/built-a-python-tool-to-automate-email-security-audits-c639d2affe88"
+   }
+  ],
+  "related": [
+   "languages-systems/python"
+  ],
+  "description": "A Python tool that automates checking SPF, DKIM, and DMARC records to quickly catch email security misconfigurations.",
+  "meta": [
+   "2025-09-22",
+   "5 min read"
+  ],
+  "media": [
+   "https://miro.medium.com/v2/resize:fit:800/format:webp/1*a7JuQQDQyEc7klaR-11byA.png"
+  ],
+  "featured": false
+ },
+ {
+  "id": "writing/secure-development/security-fundamentals-for-beginners",
+  "parentId": "writing/secure-development",
+  "title": "Security Fundamentals for Beginners",
+  "type": "external",
+  "order": 2,
+  "tags": [
+   "Secure Development"
+  ],
+  "links": [
+   {
+    "label": "Read on Medium",
+    "url": "https://saurabh-jain.medium.com/security-fundamentals-for-beginners-8a673e6bfe8b"
+   }
+  ],
+  "related": [],
+  "description": "A practical, principle-first guide covering the 9 core security principles every engineer and startup should live by.",
+  "meta": [
+   "2025-09-11",
+   "6 min read"
+  ],
+  "media": [
+   "https://miro.medium.com/v2/resize:fit:800/format:webp/1*_lSj8t4cB6Nko0_3eyic6A.png"
+  ],
+  "featured": false
+ },
+ {
+  "id": "writing/secure-development/prompting-cheat-sheet-for-security-engineers",
+  "parentId": "writing/secure-development",
+  "title": "Prompting Cheat Sheet for Security Engineers",
+  "type": "external",
+  "order": 3,
+  "tags": [
+   "Secure Development"
+  ],
+  "links": [
+   {
+    "label": "Read on Medium",
+    "url": "https://saurabh-jain.medium.com/prompting-cheat-sheet-for-security-engineers-794985160b8c"
+   }
+  ],
+  "related": [
+   "offensive-appsec/testing/llm-ai-testing"
+  ],
+  "description": "7 AI prompts that save time and improve clarity for security engineers using LLMs in their daily workflow.",
+  "meta": [
+   "2025-08-18",
+   "5 min read"
+  ],
+  "media": [
+   "https://miro.medium.com/v2/resize:fit:800/format:webp/1*BbypzEZUlcOgPdyhBlfbaQ.jpeg"
+  ],
+  "featured": false
+ },
+ {
+  "id": "writing/secure-development/interview-questions-series",
+  "parentId": "writing/secure-development",
+  "title": "Interview questions series",
+  "type": "category",
+  "order": 4,
+  "tags": [],
+  "links": [],
+  "related": []
+ },
+ {
+  "id": "writing/secure-development/interview-questions-series/security-engineer-interview-questions-part-6",
+  "parentId": "writing/secure-development/interview-questions-series",
+  "title": "Security Engineer Interview Questions Part-6",
+  "type": "external",
+  "order": 1,
+  "tags": [
+   "Secure Development"
+  ],
+  "links": [
+   {
+    "label": "Read on Medium",
+    "url": "https://saurabh-jain.medium.com/security-engineer-interview-questions-part-6-582ff4c747ef"
+   }
+  ],
+  "related": [
+   "cloud-devsecops/cloud-platforms/aws"
+  ],
+  "description": "Part 6 - AWS IMDSv2 security enhancements and more advanced scenario-based security engineering questions.",
+  "meta": [
+   "2024-10-23",
+   "4 min read"
+  ],
+  "media": [
+   "https://miro.medium.com/v2/resize:fit:800/format:webp/1*Rp9syw1u93lI7TzX3Vvo_g.png"
+  ],
+  "featured": false
+ },
+ {
+  "id": "writing/secure-development/interview-questions-series/security-engineer-interview-questions-part-5",
+  "parentId": "writing/secure-development/interview-questions-series",
+  "title": "Security Engineer Interview Questions Part-5",
+  "type": "external",
+  "order": 2,
+  "tags": [
+   "Secure Development"
+  ],
+  "links": [
+   {
+    "label": "Read on Medium",
+    "url": "https://saurabh-jain.medium.com/security-engineer-interview-questions-part-5-20a4cbd97258"
+   }
+  ],
+  "related": [
+   "offensive-appsec/code-design/source-code-review"
+  ],
+  "description": "Source code vulnerability analysis - identifying hardcoded credentials, SQL injection, and insecure patterns in a real code snippet.",
+  "meta": [
+   "2024-10-23",
+   "4 min read"
+  ],
+  "media": [
+   "https://miro.medium.com/v2/resize:fit:800/format:webp/1*Rp9syw1u93lI7TzX3Vvo_g.png"
+  ],
+  "featured": false
+ },
+ {
+  "id": "writing/secure-development/interview-questions-series/security-engineer-interview-questions-part-4",
+  "parentId": "writing/secure-development/interview-questions-series",
+  "title": "Security Engineer Interview Questions Part-4",
+  "type": "external",
+  "order": 3,
+  "tags": [
+   "Secure Development"
+  ],
+  "links": [
+   {
+    "label": "Read on Medium",
+    "url": "https://saurabh-jain.medium.com/security-engineer-interview-questions-part-4-b7b03fcc52bd"
+   }
+  ],
+  "related": [],
+  "description": "Part 4 of the curated interview series with questions and answers from real security engineering interviews at top companies.",
+  "meta": [
+   "2024-10-16",
+   "5 min read"
+  ],
+  "media": [
+   "https://miro.medium.com/v2/resize:fit:800/format:webp/1*Rp9syw1u93lI7TzX3Vvo_g.png"
+  ],
+  "featured": false
+ },
+ {
+  "id": "writing/secure-development/interview-questions-series/security-engineer-interview-questions-part-3",
+  "parentId": "writing/secure-development/interview-questions-series",
+  "title": "Security Engineer Interview Questions Part-3",
+  "type": "external",
+  "order": 4,
+  "tags": [
+   "Secure Development"
+  ],
+  "links": [
+   {
+    "label": "Read on Medium",
+    "url": "https://saurabh-jain.medium.com/security-engineer-interview-questions-part-3-457ed78ee43a"
+   }
+  ],
+  "related": [
+   "cloud-devsecops/cloud-platforms/aws"
+  ],
+  "description": "Load Balancer and S3 placement, private vs public subnets, and AWS architecture security decisions.",
+  "meta": [
+   "2024-10-09",
+   "5 min read"
+  ],
+  "media": [
+   "https://miro.medium.com/v2/resize:fit:800/format:webp/1*Rp9syw1u93lI7TzX3Vvo_g.png"
+  ],
+  "featured": false
+ },
+ {
+  "id": "writing/secure-development/interview-questions-series/security-engineer-interview-questions-part-2",
+  "parentId": "writing/secure-development/interview-questions-series",
+  "title": "Security Engineer Interview Questions Part-2",
+  "type": "external",
+  "order": 5,
+  "tags": [
+   "Secure Development"
+  ],
+  "links": [
+   {
+    "label": "Read on Medium",
+    "url": "https://saurabh-jain.medium.com/security-engineer-interview-questions-part-2-0bdd5fbf3a52"
+   }
+  ],
+  "related": [
+   "offensive-appsec/app-architecture/microservices"
+  ],
+  "description": "Microservice vs monolithic architecture security, common interview scenarios, and practical answers.",
+  "meta": [
+   "2024-09-27",
+   "4 min read"
+  ],
+  "media": [
+   "https://miro.medium.com/v2/resize:fit:800/format:webp/1*Rp9syw1u93lI7TzX3Vvo_g.png"
+  ],
+  "featured": false
+ },
+ {
+  "id": "writing/secure-development/interview-questions-series/security-engineer-interview-questions-part-1",
+  "parentId": "writing/secure-development/interview-questions-series",
+  "title": "Security Engineer Interview Questions Part-1",
+  "type": "external",
+  "order": 6,
+  "tags": [
+   "Secure Development"
+  ],
+  "links": [
+   {
+    "label": "Read on Medium",
+    "url": "https://saurabh-jain.medium.com/security-engineer-interview-questions-part-1-c5c9a5267468"
+   }
+  ],
+  "related": [],
+  "description": "Real interview questions from Big 4s, Amazon, Google, and Cisco - with detailed answers covering IDS, IPS, WAF, and DOM XSS.",
+  "meta": [
+   "2024-09-17",
+   "5 min read"
+  ],
+  "media": [
+   "https://miro.medium.com/v2/resize:fit:800/format:webp/1*Rp9syw1u93lI7TzX3Vvo_g.png"
+  ],
+  "featured": false
+ },
+ {
+  "id": "writing/compliance",
+  "parentId": "writing",
+  "title": "Compliance",
+  "type": "category",
+  "order": 4,
+  "tags": [],
+  "links": [],
+  "related": []
+ },
+ {
+  "id": "writing/compliance/the-last-time-you-ll-ever-use-a-password",
+  "parentId": "writing/compliance",
+  "title": "The Last Time You'll Ever Use a Password",
+  "type": "external",
+  "order": 1,
+  "tags": [
+   "Compliance"
+  ],
+  "links": [
+   {
+    "label": "Read on Medium",
+    "url": "https://saurabh-jain.medium.com/the-last-time-youll-ever-use-a-password-fd36ef314883"
+   }
+  ],
+  "related": [],
+  "description": "Welcome to the Passkey Era - how passwordless authentication is reshaping account security for good.",
+  "meta": [
+   "2025-07-25",
+   "4 min read"
+  ],
+  "media": [
+   "https://miro.medium.com/v2/resize:fit:800/format:webp/1*K3kjSErsnIK2ubtn6DAwmQ.png"
+  ],
+  "featured": false
+ },
+ {
+  "id": "writing/penetration-testing",
+  "parentId": "writing",
+  "title": "Penetration Testing",
+  "type": "category",
+  "order": 5,
+  "tags": [],
+  "links": [],
+  "related": []
+ },
+ {
+  "id": "writing/penetration-testing/security-beyond-browsers-why-cors-doesn-t-apply-to-mobile-applications",
+  "parentId": "writing/penetration-testing",
+  "title": "Security Beyond Browsers: Why CORS Doesn't Apply to Mobile Applications",
+  "type": "external",
+  "order": 1,
+  "tags": [
+   "Penetration Testing"
+  ],
+  "links": [
+   {
+    "label": "Read on Medium",
+    "url": "https://saurabh-jain.medium.com/security-beyond-browsers-why-cors-doesnt-apply-to-mobile-applications-99e6ab3e8fe7"
+   }
+  ],
+  "related": [
+   "offensive-appsec/app-architecture/rest-soap"
+  ],
+  "description": "Why CORS, a browser-enforced security model, simply does not apply to mobile apps - and what that means for API security.",
+  "meta": [
+   "2023-11-03",
+   "8 min read"
+  ],
+  "media": [
+   "https://miro.medium.com/v2/resize:fit:800/format:webp/0*j5MBBCZQFut9cmFL"
+  ],
+  "featured": false
+ },
+ {
+  "id": "writing/red-teaming",
+  "parentId": "writing",
+  "title": "Red Teaming",
+  "type": "category",
+  "order": 6,
+  "tags": [],
+  "links": [],
+  "related": []
+ },
+ {
+  "id": "writing/red-teaming/morty-sherlocked-android-application-based-ctf-challenge-walkthrough",
+  "parentId": "writing/red-teaming",
+  "title": "Morty Sherlocked: Android Application Based CTF Challenge Walkthrough",
+  "type": "external",
+  "order": 1,
+  "tags": [
+   "Red Teaming"
+  ],
+  "links": [
+   {
+    "label": "Read on Medium",
+    "url": "https://medium.com/swlh/morty-sherlocked-android-application-ctf-challenge-walkthrough-ab1ec2161cb4"
+   }
+  ],
+  "related": [
+   "offensive-appsec/testing/red-teaming"
+  ],
+  "description": "A beginner-level Android CTF walkthrough covering APK analysis, static and dynamic techniques, and core mobile security concepts.",
+  "meta": [
+   "2020-09-27",
+   "10 min read"
+  ],
+  "media": [
+   "https://miro.medium.com/v2/resize:fit:800/format:webp/1*a1G9X4PzwYfZuOTaaL2T1w.png"
+  ],
+  "featured": false
+ },
+ {
+  "id": "contact",
+  "parentId": "me",
+  "title": "Contact",
+  "type": "category",
+  "order": 10,
+  "tags": [],
+  "links": [],
+  "related": []
+ },
+ {
+  "id": "contact/email-message-form",
+  "parentId": "contact",
+  "title": "Email & message form",
+  "type": "info",
+  "order": 1,
+  "tags": [],
+  "links": [
+   {
+    "label": "Email",
+    "url": "mailto:saurabhj4in@gmail.com"
+   }
+  ],
+  "related": [],
+  "description": "saurabhj4in@gmail.com"
+ },
+ {
+  "id": "contact/r-sum-pdf",
+  "parentId": "contact",
+  "title": "Résumé (PDF)",
+  "type": "external",
+  "order": 2,
+  "tags": [],
+  "links": [
+   {
+    "label": "Download résumé",
+    "url": "/Saurabh_Jain_Resume.pdf"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "contact/linkedin",
+  "parentId": "contact",
+  "title": "LinkedIn",
+  "type": "external",
+  "order": 3,
+  "tags": [],
+  "links": [
+   {
+    "label": "Open LinkedIn",
+    "url": "https://www.linkedin.com/in/saurabh-jain-503991165/"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "contact/github",
+  "parentId": "contact",
+  "title": "GitHub",
+  "type": "external",
+  "order": 4,
+  "tags": [],
+  "links": [
+   {
+    "label": "Open GitHub",
+    "url": "https://github.com/saurabhj4in"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "contact/twitter",
+  "parentId": "contact",
+  "title": "Twitter",
+  "type": "external",
+  "order": 5,
+  "tags": [],
+  "links": [
+   {
+    "label": "Open Twitter",
+    "url": "https://x.com/saurabh_ja1n"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "contact/medium",
+  "parentId": "contact",
+  "title": "Medium",
+  "type": "external",
+  "order": 6,
+  "tags": [],
+  "links": [
+   {
+    "label": "Open Medium",
+    "url": "https://saurabh-jain.medium.com/"
+   }
+  ],
+  "related": [],
+  "description": "Read my security articles and insights"
+ },
+ {
+  "id": "contact/pentesterlab",
+  "parentId": "contact",
+  "title": "PentesterLab",
+  "type": "external",
+  "order": 7,
+  "tags": [],
+  "links": [
+   {
+    "label": "Open PentesterLab",
+    "url": "https://pentesterlab.com/profile/saurabh_ja1n"
+   }
+  ],
+  "related": [],
+  "description": "Check out my penetration testing exercises"
+ },
+ {
+  "id": "contact/tryhackme",
+  "parentId": "contact",
+  "title": "TryHackMe",
+  "type": "external",
+  "order": 8,
+  "tags": [],
+  "links": [
+   {
+    "label": "Open TryHackMe",
+    "url": "https://tryhackme.com/p/sjain"
+   }
+  ],
+  "related": [],
+  "description": "View my cybersecurity learning progress"
+ }
+]

@@ -1,0 +1,458 @@
+[
+  {
+    "id": "writing",
+    "parentId": "me",
+    "title": "Writing",
+    "type": "category"
+  },
+  {
+    "id": "writing/cloud-security",
+    "parentId": "writing",
+    "title": "Cloud Security",
+    "type": "category"
+  },
+  {
+    "id": "writing/cloud-security/unauthenticated-access-to-aws-via-cognito-identity-pool-id",
+    "parentId": "writing/cloud-security",
+    "title": "Unauthenticated Access to AWS via Cognito Identity Pool ID",
+    "type": "external",
+    "description": "Exploiting temporary credentials issued by a misconfigured Cognito Identity Pool to gain unauthenticated access to AWS resources.",
+    "meta": [
+      "2026-05-05",
+      "6 min read"
+    ],
+    "media": [
+      "https://miro.medium.com/v2/resize:fit:800/format:webp/1*OqaoatIVKME7GHoLVCC6dw.png"
+    ],
+    "featured": true,
+    "tags": [
+      "Cloud Security"
+    ],
+    "links": [
+      {
+        "label": "Read on Medium",
+        "url": "https://saurabh-jain.medium.com/unauthenticated-access-to-aws-via-cognito-identity-pool-credentials-dc7fd5e01ec7"
+      }
+    ]
+  },
+  {
+    "id": "writing/cloud-security/cracked-aws-cloud-practitioner-in-2-weeks",
+    "parentId": "writing/cloud-security",
+    "title": "Cracked AWS Cloud Practitioner in 2 Weeks",
+    "type": "external",
+    "description": "How I earned the AWS Certified Cloud Practitioner (CLF-C02) in just two weeks of focused preparation.",
+    "meta": [
+      "2025-07-10",
+      "5 min read"
+    ],
+    "media": [
+      "https://miro.medium.com/v2/resize:fit:800/format:webp/1*Oi277idbrjkDAOGg8JPqLQ.png"
+    ],
+    "featured": false,
+    "tags": [
+      "Cloud Security"
+    ],
+    "links": [
+      {
+        "label": "Read on Medium",
+        "url": "https://saurabh-jain.medium.com/cracked-aws-cloud-practitioner-in-2-weeks-7ec79dbf4934"
+      }
+    ]
+  },
+  {
+    "id": "writing/bug-bounty",
+    "parentId": "writing",
+    "title": "Bug Bounty",
+    "type": "category"
+  },
+  {
+    "id": "writing/bug-bounty/20-vulnerabilities-in-a-static-website",
+    "parentId": "writing/bug-bounty",
+    "title": "20+ Vulnerabilities in a Static Website",
+    "type": "external",
+    "description": "Bug Bounty Cheat Codes - a breakdown of two dozen issues uncovered in a seemingly simple static website.",
+    "meta": [
+      "2025-11-18",
+      "7 min read"
+    ],
+    "media": [
+      "https://miro.medium.com/v2/resize:fit:800/format:webp/1*jJ5-6zmfCDldKx5g1gj-Jg.png"
+    ],
+    "featured": false,
+    "tags": [
+      "Bug Bounty"
+    ],
+    "links": [
+      {
+        "label": "Read on Medium",
+        "url": "https://saurabh-jain.medium.com/20-vulnerabilities-in-a-static-website-2f32a4902377"
+      }
+    ]
+  },
+  {
+    "id": "writing/bug-bounty/recon-to-responsible-disclosure-my-first-accepted-bug",
+    "parentId": "writing/bug-bounty",
+    "title": "Recon to Responsible Disclosure: My First Accepted Bug!",
+    "type": "external",
+    "description": "From 631 subdomains to my first accepted bug - the journey from initial recon to a successful responsible disclosure.",
+    "meta": [
+      "2025-09-01",
+      "4 min read"
+    ],
+    "media": [
+      "https://miro.medium.com/v2/resize:fit:800/format:webp/1*BEcWVBu_Zb-HGnDm01YM-w.png"
+    ],
+    "featured": false,
+    "tags": [
+      "Bug Bounty"
+    ],
+    "links": [
+      {
+        "label": "Read on Medium",
+        "url": "https://saurabh-jain.medium.com/recon-to-responsible-disclosure-ee3d308a3b69"
+      }
+    ]
+  },
+  {
+    "id": "writing/bug-bounty/boost-subdomain-discovery-with-subfinder-and-api-integrations",
+    "parentId": "writing/bug-bounty",
+    "title": "Boost Subdomain Discovery with Subfinder and API Integrations",
+    "type": "external",
+    "description": "Integrating Shodan and Censys API keys into Subfinder to boost subdomain discovery coverage during recon.",
+    "meta": [
+      "2024-08-23",
+      "4 min read"
+    ],
+    "media": [
+      "https://miro.medium.com/v2/resize:fit:800/format:webp/1*KwYpkZWjMuBjN_bXnbEFMA.png"
+    ],
+    "featured": false,
+    "tags": [
+      "Bug Bounty"
+    ],
+    "links": [
+      {
+        "label": "Read on Medium",
+        "url": "https://saurabh-jain.medium.com/integrating-shodan-and-censys-api-keys-into-subfinder-c28452af2efb"
+      }
+    ]
+  },
+  {
+    "id": "writing/secure-development",
+    "parentId": "writing",
+    "title": "Secure Development",
+    "type": "category"
+  },
+  {
+    "id": "writing/secure-development/built-a-python-tool-to-automate-email-security-audits",
+    "parentId": "writing/secure-development",
+    "title": "Built a Python Tool to Automate Email Security Audits",
+    "type": "external",
+    "description": "A Python tool that automates checking SPF, DKIM, and DMARC records to quickly catch email security misconfigurations.",
+    "meta": [
+      "2025-09-22",
+      "5 min read"
+    ],
+    "media": [
+      "https://miro.medium.com/v2/resize:fit:800/format:webp/1*a7JuQQDQyEc7klaR-11byA.png"
+    ],
+    "featured": false,
+    "tags": [
+      "Secure Development"
+    ],
+    "links": [
+      {
+        "label": "Read on Medium",
+        "url": "https://saurabh-jain.medium.com/built-a-python-tool-to-automate-email-security-audits-c639d2affe88"
+      }
+    ]
+  },
+  {
+    "id": "writing/secure-development/security-fundamentals-for-beginners",
+    "parentId": "writing/secure-development",
+    "title": "Security Fundamentals for Beginners",
+    "type": "external",
+    "description": "A practical, principle-first guide covering the 9 core security principles every engineer and startup should live by.",
+    "meta": [
+      "2025-09-11",
+      "6 min read"
+    ],
+    "media": [
+      "https://miro.medium.com/v2/resize:fit:800/format:webp/1*_lSj8t4cB6Nko0_3eyic6A.png"
+    ],
+    "featured": false,
+    "tags": [
+      "Secure Development"
+    ],
+    "links": [
+      {
+        "label": "Read on Medium",
+        "url": "https://saurabh-jain.medium.com/security-fundamentals-for-beginners-8a673e6bfe8b"
+      }
+    ]
+  },
+  {
+    "id": "writing/secure-development/prompting-cheat-sheet-for-security-engineers",
+    "parentId": "writing/secure-development",
+    "title": "Prompting Cheat Sheet for Security Engineers",
+    "type": "external",
+    "description": "7 AI prompts that save time and improve clarity for security engineers using LLMs in their daily workflow.",
+    "meta": [
+      "2025-08-18",
+      "5 min read"
+    ],
+    "media": [
+      "https://miro.medium.com/v2/resize:fit:800/format:webp/1*BbypzEZUlcOgPdyhBlfbaQ.jpeg"
+    ],
+    "featured": false,
+    "tags": [
+      "Secure Development"
+    ],
+    "links": [
+      {
+        "label": "Read on Medium",
+        "url": "https://saurabh-jain.medium.com/prompting-cheat-sheet-for-security-engineers-794985160b8c"
+      }
+    ]
+  },
+  {
+    "id": "writing/secure-development/interview-questions-series",
+    "parentId": "writing/secure-development",
+    "title": "Interview questions series",
+    "type": "category"
+  },
+  {
+    "id": "writing/secure-development/interview-questions-series/security-engineer-interview-questions-part-6",
+    "parentId": "writing/secure-development/interview-questions-series",
+    "title": "Security Engineer Interview Questions Part-6",
+    "type": "external",
+    "description": "Part 6 - AWS IMDSv2 security enhancements and more advanced scenario-based security engineering questions.",
+    "meta": [
+      "2024-10-23",
+      "4 min read"
+    ],
+    "media": [
+      "https://miro.medium.com/v2/resize:fit:800/format:webp/1*Rp9syw1u93lI7TzX3Vvo_g.png"
+    ],
+    "featured": false,
+    "tags": [
+      "Secure Development"
+    ],
+    "links": [
+      {
+        "label": "Read on Medium",
+        "url": "https://saurabh-jain.medium.com/security-engineer-interview-questions-part-6-582ff4c747ef"
+      }
+    ]
+  },
+  {
+    "id": "writing/secure-development/interview-questions-series/security-engineer-interview-questions-part-5",
+    "parentId": "writing/secure-development/interview-questions-series",
+    "title": "Security Engineer Interview Questions Part-5",
+    "type": "external",
+    "description": "Source code vulnerability analysis - identifying hardcoded credentials, SQL injection, and insecure patterns in a real code snippet.",
+    "meta": [
+      "2024-10-23",
+      "4 min read"
+    ],
+    "media": [
+      "https://miro.medium.com/v2/resize:fit:800/format:webp/1*Rp9syw1u93lI7TzX3Vvo_g.png"
+    ],
+    "featured": false,
+    "tags": [
+      "Secure Development"
+    ],
+    "links": [
+      {
+        "label": "Read on Medium",
+        "url": "https://saurabh-jain.medium.com/security-engineer-interview-questions-part-5-20a4cbd97258"
+      }
+    ]
+  },
+  {
+    "id": "writing/secure-development/interview-questions-series/security-engineer-interview-questions-part-4",
+    "parentId": "writing/secure-development/interview-questions-series",
+    "title": "Security Engineer Interview Questions Part-4",
+    "type": "external",
+    "description": "Part 4 of the curated interview series with questions and answers from real security engineering interviews at top companies.",
+    "meta": [
+      "2024-10-16",
+      "5 min read"
+    ],
+    "media": [
+      "https://miro.medium.com/v2/resize:fit:800/format:webp/1*Rp9syw1u93lI7TzX3Vvo_g.png"
+    ],
+    "featured": false,
+    "tags": [
+      "Secure Development"
+    ],
+    "links": [
+      {
+        "label": "Read on Medium",
+        "url": "https://saurabh-jain.medium.com/security-engineer-interview-questions-part-4-b7b03fcc52bd"
+      }
+    ]
+  },
+  {
+    "id": "writing/secure-development/interview-questions-series/security-engineer-interview-questions-part-3",
+    "parentId": "writing/secure-development/interview-questions-series",
+    "title": "Security Engineer Interview Questions Part-3",
+    "type": "external",
+    "description": "Load Balancer and S3 placement, private vs public subnets, and AWS architecture security decisions.",
+    "meta": [
+      "2024-10-09",
+      "5 min read"
+    ],
+    "media": [
+      "https://miro.medium.com/v2/resize:fit:800/format:webp/1*Rp9syw1u93lI7TzX3Vvo_g.png"
+    ],
+    "featured": false,
+    "tags": [
+      "Secure Development"
+    ],
+    "links": [
+      {
+        "label": "Read on Medium",
+        "url": "https://saurabh-jain.medium.com/security-engineer-interview-questions-part-3-457ed78ee43a"
+      }
+    ]
+  },
+  {
+    "id": "writing/secure-development/interview-questions-series/security-engineer-interview-questions-part-2",
+    "parentId": "writing/secure-development/interview-questions-series",
+    "title": "Security Engineer Interview Questions Part-2",
+    "type": "external",
+    "description": "Microservice vs monolithic architecture security, common interview scenarios, and practical answers.",
+    "meta": [
+      "2024-09-27",
+      "4 min read"
+    ],
+    "media": [
+      "https://miro.medium.com/v2/resize:fit:800/format:webp/1*Rp9syw1u93lI7TzX3Vvo_g.png"
+    ],
+    "featured": false,
+    "tags": [
+      "Secure Development"
+    ],
+    "links": [
+      {
+        "label": "Read on Medium",
+        "url": "https://saurabh-jain.medium.com/security-engineer-interview-questions-part-2-0bdd5fbf3a52"
+      }
+    ]
+  },
+  {
+    "id": "writing/secure-development/interview-questions-series/security-engineer-interview-questions-part-1",
+    "parentId": "writing/secure-development/interview-questions-series",
+    "title": "Security Engineer Interview Questions Part-1",
+    "type": "external",
+    "description": "Real interview questions from Big 4s, Amazon, Google, and Cisco - with detailed answers covering IDS, IPS, WAF, and DOM XSS.",
+    "meta": [
+      "2024-09-17",
+      "5 min read"
+    ],
+    "media": [
+      "https://miro.medium.com/v2/resize:fit:800/format:webp/1*Rp9syw1u93lI7TzX3Vvo_g.png"
+    ],
+    "featured": false,
+    "tags": [
+      "Secure Development"
+    ],
+    "links": [
+      {
+        "label": "Read on Medium",
+        "url": "https://saurabh-jain.medium.com/security-engineer-interview-questions-part-1-c5c9a5267468"
+      }
+    ]
+  },
+  {
+    "id": "writing/compliance",
+    "parentId": "writing",
+    "title": "Compliance",
+    "type": "category"
+  },
+  {
+    "id": "writing/compliance/the-last-time-you-ll-ever-use-a-password",
+    "parentId": "writing/compliance",
+    "title": "The Last Time You'll Ever Use a Password",
+    "type": "external",
+    "description": "Welcome to the Passkey Era - how passwordless authentication is reshaping account security for good.",
+    "meta": [
+      "2025-07-25",
+      "4 min read"
+    ],
+    "media": [
+      "https://miro.medium.com/v2/resize:fit:800/format:webp/1*K3kjSErsnIK2ubtn6DAwmQ.png"
+    ],
+    "featured": false,
+    "tags": [
+      "Compliance"
+    ],
+    "links": [
+      {
+        "label": "Read on Medium",
+        "url": "https://saurabh-jain.medium.com/the-last-time-youll-ever-use-a-password-fd36ef314883"
+      }
+    ]
+  },
+  {
+    "id": "writing/penetration-testing",
+    "parentId": "writing",
+    "title": "Penetration Testing",
+    "type": "category"
+  },
+  {
+    "id": "writing/penetration-testing/security-beyond-browsers-why-cors-doesn-t-apply-to-mobile-applications",
+    "parentId": "writing/penetration-testing",
+    "title": "Security Beyond Browsers: Why CORS Doesn't Apply to Mobile Applications",
+    "type": "external",
+    "description": "Why CORS, a browser-enforced security model, simply does not apply to mobile apps - and what that means for API security.",
+    "meta": [
+      "2023-11-03",
+      "8 min read"
+    ],
+    "media": [
+      "https://miro.medium.com/v2/resize:fit:800/format:webp/0*j5MBBCZQFut9cmFL"
+    ],
+    "featured": false,
+    "tags": [
+      "Penetration Testing"
+    ],
+    "links": [
+      {
+        "label": "Read on Medium",
+        "url": "https://saurabh-jain.medium.com/security-beyond-browsers-why-cors-doesnt-apply-to-mobile-applications-99e6ab3e8fe7"
+      }
+    ]
+  },
+  {
+    "id": "writing/red-teaming",
+    "parentId": "writing",
+    "title": "Red Teaming",
+    "type": "category"
+  },
+  {
+    "id": "writing/red-teaming/morty-sherlocked-android-application-based-ctf-challenge-walkthrough",
+    "parentId": "writing/red-teaming",
+    "title": "Morty Sherlocked: Android Application Based CTF Challenge Walkthrough",
+    "type": "external",
+    "description": "A beginner-level Android CTF walkthrough covering APK analysis, static and dynamic techniques, and core mobile security concepts.",
+    "meta": [
+      "2020-09-27",
+      "10 min read"
+    ],
+    "media": [
+      "https://miro.medium.com/v2/resize:fit:800/format:webp/1*a1G9X4PzwYfZuOTaaL2T1w.png"
+    ],
+    "featured": false,
+    "tags": [
+      "Red Teaming"
+    ],
+    "links": [
+      {
+        "label": "Read on Medium",
+        "url": "https://medium.com/swlh/morty-sherlocked-android-application-ctf-challenge-walkthrough-ab1ec2161cb4"
+      }
+    ]
+  }
+]

@@ -1,0 +1,108 @@
+[
+  {
+    "id": "contact",
+    "parentId": "me",
+    "title": "Contact",
+    "type": "category"
+  },
+  {
+    "id": "contact/email-message-form",
+    "parentId": "contact",
+    "title": "Email & message form",
+    "type": "info",
+    "description": "saurabhj4in@gmail.com",
+    "links": [
+      {
+        "label": "Email",
+        "url": "mailto:saurabhj4in@gmail.com"
+      }
+    ]
+  },
+  {
+    "id": "contact/r-sum-pdf",
+    "parentId": "contact",
+    "title": "Résumé (PDF)",
+    "type": "external",
+    "links": [
+      {
+        "label": "Download résumé",
+        "url": "/Saurabh_Jain_Resume.pdf"
+      }
+    ]
+  },
+  {
+    "id": "contact/linkedin",
+    "parentId": "contact",
+    "title": "LinkedIn",
+    "type": "external",
+    "links": [
+      {
+        "label": "Open LinkedIn",
+        "url": "https://www.linkedin.com/in/saurabh-jain-503991165/"
+      }
+    ]
+  },
+  {
+    "id": "contact/github",
+    "parentId": "contact",
+    "title": "GitHub",
+    "type": "external",
+    "links": [
+      {
+        "label": "Open GitHub",
+        "url": "https://github.com/saurabhj4in"
+      }
+    ]
+  },
+  {
+    "id": "contact/twitter",
+    "parentId": "contact",
+    "title": "Twitter",
+    "type": "external",
+    "links": [
+      {
+        "label": "Open Twitter",
+        "url": "https://x.com/saurabh_ja1n"
+      }
+    ]
+  },
+  {
+    "id": "contact/medium",
+    "parentId": "contact",
+    "title": "Medium",
+    "type": "external",
+    "description": "Read my security articles and insights",
+    "links": [
+      {
+        "label": "Open Medium",
+        "url": "https://saurabh-jain.medium.com/"
+      }
+    ]
+  },
+  {
+    "id": "contact/pentesterlab",
+    "parentId": "contact",
+    "title": "PentesterLab",
+    "type": "external",
+    "description": "Check out my penetration testing exercises",
+    "links": [
+      {
+        "label": "Open PentesterLab",
+        "url": "https://pentesterlab.com/profile/saurabh_ja1n"
+      }
+    ]
+  },
+  {
+    "id": "contact/tryhackme",
+    "parentId": "contact",
+    "title": "TryHackMe",
+    "type": "external",
+    "description": "View my cybersecurity learning progress",
+    "links": [
+      {
+        "label": "Open TryHackMe",
+        "url": "https://tryhackme.com/p/sjain"
+      }
+    ]
+  }
+]

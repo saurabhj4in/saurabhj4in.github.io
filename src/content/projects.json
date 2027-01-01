@@ -1,0 +1,105 @@
+[
+  {
+    "id": "projects",
+    "parentId": "me",
+    "title": "Projects",
+    "type": "category"
+  },
+  {
+    "id": "projects/dockprober",
+    "parentId": "projects",
+    "title": "DockProber",
+    "type": "info",
+    "description": "Static security scanner for Dockerfiles: pulls every Dockerfile across your GitHub organisations and runs 54 checks in 10 attack categories.",
+    "body": [
+      "finds your GitHub organisations",
+      "pulls every Dockerfile",
+      "54 checks, 10 attack categories",
+      "Excel export"
+    ],
+    "tags": [
+      "Container Security",
+      "Python",
+      "Dockerfile",
+      "GitHub CLI"
+    ],
+    "links": [
+      {
+        "label": "GitHub repository",
+        "url": "https://github.com/saurabhj4in/DockProber"
+      }
+    ]
+  },
+  {
+    "id": "projects/git-recon",
+    "parentId": "projects",
+    "title": "Git-Recon",
+    "type": "info",
+    "description": "Enumerates organisation members, maps repositories, detects stale branches and runs a security audit, with terminal, Excel and JSON output.",
+    "body": [
+      "enumerates members",
+      "maps repositories",
+      "detects stale branches",
+      "Excel and JSON export"
+    ],
+    "tags": [
+      "Recon",
+      "Python",
+      "GitHub CLI"
+    ],
+    "links": [
+      {
+        "label": "GitHub repository",
+        "url": "https://github.com/saurabhj4in/Git-Recon"
+      }
+    ]
+  },
+  {
+    "id": "projects/commit-analyser",
+    "parentId": "projects",
+    "title": "commit-analyser",
+    "type": "info",
+    "description": "Finds stale and archived repositories across your GitHub organisations by last commit date, and exports the results to Excel.",
+    "body": [
+      "fetches latest commit per repository",
+      "flags repos inactive over 180 days",
+      "identifies archived repos",
+      "Excel export"
+    ],
+    "tags": [
+      "Repository Hygiene",
+      "Python",
+      "GitHub CLI"
+    ],
+    "links": [
+      {
+        "label": "GitHub repository",
+        "url": "https://github.com/saurabhj4in/commit-analyser"
+      }
+    ]
+  },
+  {
+    "id": "projects/email-auth-auditor",
+    "parentId": "projects",
+    "title": "email-auth-auditor",
+    "type": "info",
+    "description": "Audits SPF, DKIM and DMARC for a domain, with a risk score, prioritised recommendations and JSON or Markdown output.",
+    "body": [
+      "grades the SPF policy",
+      "flags weak DMARC policies",
+      "tries common DKIM selectors",
+      "risk score and recommendations"
+    ],
+    "tags": [
+      "Email Security",
+      "Python",
+      "DNS"
+    ],
+    "links": [
+      {
+        "label": "GitHub repository",
+        "url": "https://github.com/saurabhj4in/email-auth-auditor"
+      }
+    ]
+  }
+]

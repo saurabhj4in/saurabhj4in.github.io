@@ -1,47 +1,42 @@
-import { useEffect } from 'react';
-import { HashRouter as Router, Routes, Route, Navigate, useLocation } from 'react-router-dom';
+import { useMemo, useState } from 'react';
+import { HashRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { ThemeProvider } from './contexts/ThemeContext';
+import { graph } from './content';
+import { search } from './framework/graph';
+import FrameworkView from './framework/FrameworkView';
 import Header from './components/Header';
-import Home from './pages/Home';
-import Blog from './pages/Blog';
-import Contact from './pages/Contact';
-import Footer from './components/Footer';
+import Profile from './pages/Profile';
 
-const ScrollToTop = () => {
-  const { pathname } = useLocation();
-  useEffect(() => {
-    window.scrollTo(0, 0);
-  }, [pathname]);
-  return null;
-};
-
-function App() {
+function Shell() {
+  const [query, setQuery] = useState('');
+  const results = useMemo(() => search(graph, query), [query]);
+  const matches = useMemo(() => results.map((n) => n.id), [results]);
+  const profile = useLocation().pathname.startsWith('/profile');
   return (
-    <ThemeProvider>
-      <Router>
-        <ScrollToTop />
-        <div className="min-h-screen bg-white dark:bg-gray-900 transition-colors duration-300">
-          <button
-            type="button"
-            onClick={() => document.getElementById('main')?.focus()}
-            className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-blue-600 focus:px-4 focus:py-2 focus:text-white"
-          >
-            Skip to content
-          </button>
-          <Header />
-          <main id="main" tabIndex={-1}>
-            <Routes>
-              <Route path="/" element={<Home />} />
-              <Route path="/blog" element={<Blog />} />
-              <Route path="/contact" element={<Contact />} />
-              <Route path="*" element={<Navigate to="/" replace />} />
-            </Routes>
-          </main>
-          <Footer />
-        </div>
-      </Router>
-    </ThemeProvider>
+    <div className={profile ? 'app' : 'app full'}>
+      <button type="button" className="skip" onClick={() => document.getElementById('main')?.focus()}>Skip to content</button>
+      <Header query={query} results={results} onQuery={setQuery} />
+      <main id="main" tabIndex={-1}>
+        <Routes>
+          <Route path="/" element={<FrameworkView matches={matches} />} />
+          <Route path="/n/*" element={<FrameworkView matches={matches} />} />
+          <Route path="/profile/:section?" element={<Profile />} />
+          {/* addresses from the previous site */}
+          <Route path="/blog" element={<Navigate to="/n/writing" replace />} />
+          <Route path="/contact" element={<Navigate to="/n/contact/email-message-form" replace />} />
+          <Route path="*" element={<Navigate to="/" replace />} />
+        </Routes>
+      </main>
+    </div>
   );
 }
 
-export default App;
+export default function App() {
+  return (
+    <ThemeProvider>
+      <HashRouter>
+        <Shell />
+      </HashRouter>
+    </ThemeProvider>
+  );
+}

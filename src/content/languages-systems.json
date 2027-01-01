@@ -1,0 +1,80 @@
+[
+  {
+    "id": "languages-systems",
+    "parentId": "me",
+    "title": "Languages & Systems",
+    "type": "category"
+  },
+  {
+    "id": "languages-systems/python",
+    "parentId": "languages-systems",
+    "title": "Python",
+    "type": "info",
+    "level": "expert",
+    "related": [
+      "experience/safe-security/automation",
+      "projects/dockprober",
+      "projects/git-recon",
+      "projects/commit-analyser",
+      "projects/email-auth-auditor",
+      "writing/secure-development/built-a-python-tool-to-automate-email-security-audits"
+    ]
+  },
+  {
+    "id": "languages-systems/bash",
+    "parentId": "languages-systems",
+    "title": "Bash",
+    "type": "info",
+    "level": "expert",
+    "related": [
+      "experience/safe-security/automation"
+    ]
+  },
+  {
+    "id": "languages-systems/java",
+    "parentId": "languages-systems",
+    "title": "Java",
+    "type": "info",
+    "level": "proficient",
+    "related": [
+      "about/education/m-sc-informatics"
+    ]
+  },
+  {
+    "id": "languages-systems/c-cpp",
+    "parentId": "languages-systems",
+    "title": "C / C++",
+    "type": "info",
+    "level": "proficient",
+    "related": [
+      "about/education/m-sc-informatics"
+    ]
+  },
+  {
+    "id": "languages-systems/javascript",
+    "parentId": "languages-systems",
+    "title": "JavaScript",
+    "type": "info",
+    "level": "familiar"
+  },
+  {
+    "id": "languages-systems/linux",
+    "parentId": "languages-systems",
+    "title": "Linux",
+    "type": "info",
+    "level": "expert"
+  },
+  {
+    "id": "languages-systems/git",
+    "parentId": "languages-systems",
+    "title": "Git",
+    "type": "info",
+    "level": "expert",
+    "related": [
+      "experience/shyftlabs/ci-cd-security",
+      "projects/dockprober",
+      "projects/git-recon",
+      "projects/commit-analyser"
+    ]
+  }
+]

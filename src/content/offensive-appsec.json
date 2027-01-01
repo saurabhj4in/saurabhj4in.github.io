@@ -1,0 +1,189 @@
+[
+  {
+    "id": "offensive-appsec",
+    "parentId": "me",
+    "title": "Offensive & AppSec",
+    "type": "category"
+  },
+  {
+    "id": "offensive-appsec/testing",
+    "parentId": "offensive-appsec",
+    "title": "Testing",
+    "type": "category"
+  },
+  {
+    "id": "offensive-appsec/testing/vapt",
+    "parentId": "offensive-appsec/testing",
+    "title": "VAPT",
+    "type": "info",
+    "level": "expert",
+    "related": [
+      "experience/shyftlabs/pentesting-code-review",
+      "experience/webengage/vapt-red-teaming",
+      "experience/grab/vapt-threat-modelling",
+      "experience/zeta/vapt-workflows",
+      "experience/safe-security/testing-red-teaming",
+      "experience/safe-security/pentest-control-list"
+    ]
+  },
+  {
+    "id": "offensive-appsec/testing/red-teaming",
+    "parentId": "offensive-appsec/testing",
+    "title": "Red Teaming",
+    "type": "info",
+    "level": "expert",
+    "related": [
+      "experience/webengage/vapt-red-teaming",
+      "experience/safe-security/testing-red-teaming",
+      "writing/red-teaming/morty-sherlocked-android-application-based-ctf-challenge-walkthrough"
+    ]
+  },
+  {
+    "id": "offensive-appsec/testing/bug-bounty",
+    "parentId": "offensive-appsec/testing",
+    "title": "Bug Bounty",
+    "type": "info",
+    "level": "expert",
+    "related": [
+      "experience/webengage/bug-bounty-vendors",
+      "experience/grab/bug-bounty-programme",
+      "writing/bug-bounty/20-vulnerabilities-in-a-static-website",
+      "writing/bug-bounty/recon-to-responsible-disclosure-my-first-accepted-bug",
+      "writing/bug-bounty/boost-subdomain-discovery-with-subfinder-and-api-integrations"
+    ]
+  },
+  {
+    "id": "offensive-appsec/testing/osint",
+    "parentId": "offensive-appsec/testing",
+    "title": "OSINT",
+    "type": "info",
+    "level": "proficient",
+    "related": [
+      "projects/git-recon",
+      "writing/bug-bounty/recon-to-responsible-disclosure-my-first-accepted-bug",
+      "writing/bug-bounty/boost-subdomain-discovery-with-subfinder-and-api-integrations"
+    ]
+  },
+  {
+    "id": "offensive-appsec/testing/llm-ai-testing",
+    "parentId": "offensive-appsec/testing",
+    "title": "LLM & AI testing",
+    "type": "info",
+    "level": null,
+    "related": [
+      "experience/shyftlabs/pentesting-code-review",
+      "writing/secure-development/prompting-cheat-sheet-for-security-engineers"
+    ]
+  },
+  {
+    "id": "offensive-appsec/testing/agentic-ai-sec",
+    "parentId": "offensive-appsec/testing",
+    "title": "Agentic AI Sec",
+    "type": "info",
+    "level": "familiar",
+    "related": [
+      "about/focus-today"
+    ]
+  },
+  {
+    "id": "offensive-appsec/code-design",
+    "parentId": "offensive-appsec",
+    "title": "Code & design",
+    "type": "category"
+  },
+  {
+    "id": "offensive-appsec/code-design/source-code-review",
+    "parentId": "offensive-appsec/code-design",
+    "title": "Source Code Review",
+    "type": "info",
+    "level": "expert",
+    "related": [
+      "experience/shyftlabs/pentesting-code-review",
+      "experience/webengage/vapt-red-teaming",
+      "experience/grab/vapt-threat-modelling",
+      "writing/secure-development/interview-questions-series/security-engineer-interview-questions-part-5"
+    ]
+  },
+  {
+    "id": "offensive-appsec/code-design/sast",
+    "parentId": "offensive-appsec/code-design",
+    "title": "SAST",
+    "type": "info",
+    "level": "proficient",
+    "related": [
+      "experience/grab/vapt-threat-modelling",
+      "experience/safe-security/testing-red-teaming"
+    ]
+  },
+  {
+    "id": "offensive-appsec/code-design/dast",
+    "parentId": "offensive-appsec/code-design",
+    "title": "DAST",
+    "type": "info",
+    "level": "proficient",
+    "related": [
+      "experience/safe-security/testing-red-teaming"
+    ]
+  },
+  {
+    "id": "offensive-appsec/code-design/threat-modelling",
+    "parentId": "offensive-appsec/code-design",
+    "title": "Threat Modelling",
+    "type": "info",
+    "level": "proficient",
+    "related": [
+      "experience/grab/vapt-threat-modelling"
+    ]
+  },
+  {
+    "id": "offensive-appsec/code-design/design-reviews",
+    "parentId": "offensive-appsec/code-design",
+    "title": "Design Reviews",
+    "type": "info",
+    "level": "proficient"
+  },
+  {
+    "id": "offensive-appsec/app-architecture",
+    "parentId": "offensive-appsec",
+    "title": "App architecture",
+    "type": "category"
+  },
+  {
+    "id": "offensive-appsec/app-architecture/rest-soap",
+    "parentId": "offensive-appsec/app-architecture",
+    "title": "REST / SOAP",
+    "type": "info",
+    "level": "expert",
+    "related": [
+      "experience/shyftlabs/pentesting-code-review",
+      "experience/grab/vapt-threat-modelling",
+      "experience/safe-security/testing-red-teaming",
+      "writing/bug-bounty/boost-subdomain-discovery-with-subfinder-and-api-integrations",
+      "writing/penetration-testing/security-beyond-browsers-why-cors-doesn-t-apply-to-mobile-applications"
+    ]
+  },
+  {
+    "id": "offensive-appsec/app-architecture/oauth-sso",
+    "parentId": "offensive-appsec/app-architecture",
+    "title": "OAuth / SSO",
+    "type": "info",
+    "level": "expert"
+  },
+  {
+    "id": "offensive-appsec/app-architecture/graphql",
+    "parentId": "offensive-appsec/app-architecture",
+    "title": "GraphQL",
+    "type": "info",
+    "level": "proficient"
+  },
+  {
+    "id": "offensive-appsec/app-architecture/microservices",
+    "parentId": "offensive-appsec/app-architecture",
+    "title": "Microservices",
+    "type": "info",
+    "level": "proficient",
+    "related": [
+      "writing/secure-development/interview-questions-series/security-engineer-interview-questions-part-2"
+    ]
+  }
+]

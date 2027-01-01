@@ -1,0 +1,123 @@
+[
+  {
+    "id": "cloud-devsecops",
+    "parentId": "me",
+    "title": "Cloud & DevSecOps",
+    "type": "category"
+  },
+  {
+    "id": "cloud-devsecops/cloud-platforms",
+    "parentId": "cloud-devsecops",
+    "title": "Cloud platforms",
+    "type": "category"
+  },
+  {
+    "id": "cloud-devsecops/cloud-platforms/aws",
+    "parentId": "cloud-devsecops/cloud-platforms",
+    "title": "AWS",
+    "type": "info",
+    "level": "proficient",
+    "related": [
+      "experience/shyftlabs/cloud-security",
+      "credentials/certifications/aws-saa",
+      "credentials/certifications/aws-ccp",
+      "writing/cloud-security/unauthenticated-access-to-aws-via-cognito-identity-pool-id",
+      "writing/cloud-security/cracked-aws-cloud-practitioner-in-2-weeks",
+      "writing/secure-development/interview-questions-series/security-engineer-interview-questions-part-6",
+      "writing/secure-development/interview-questions-series/security-engineer-interview-questions-part-3"
+    ]
+  },
+  {
+    "id": "cloud-devsecops/cloud-platforms/gcp",
+    "parentId": "cloud-devsecops/cloud-platforms",
+    "title": "GCP",
+    "type": "info",
+    "level": null,
+    "related": [
+      "experience/shyftlabs/cloud-security"
+    ]
+  },
+  {
+    "id": "cloud-devsecops/cloud-platforms/azure",
+    "parentId": "cloud-devsecops/cloud-platforms",
+    "title": "Azure",
+    "type": "info",
+    "level": "familiar",
+    "related": [
+      "credentials/certifications/az-900"
+    ]
+  },
+  {
+    "id": "cloud-devsecops/containers",
+    "parentId": "cloud-devsecops",
+    "title": "Containers",
+    "type": "category"
+  },
+  {
+    "id": "cloud-devsecops/containers/docker",
+    "parentId": "cloud-devsecops/containers",
+    "title": "Docker",
+    "type": "info",
+    "level": "proficient",
+    "related": [
+      "experience/shyftlabs/cloud-security",
+      "projects/dockprober"
+    ]
+  },
+  {
+    "id": "cloud-devsecops/containers/kubernetes",
+    "parentId": "cloud-devsecops/containers",
+    "title": "Kubernetes",
+    "type": "info",
+    "level": "familiar",
+    "related": [
+      "experience/shyftlabs/cloud-security"
+    ]
+  },
+  {
+    "id": "cloud-devsecops/pipeline",
+    "parentId": "cloud-devsecops",
+    "title": "Pipeline",
+    "type": "category"
+  },
+  {
+    "id": "cloud-devsecops/pipeline/ci-cd",
+    "parentId": "cloud-devsecops/pipeline",
+    "title": "CI/CD",
+    "type": "info",
+    "level": "proficient",
+    "related": [
+      "experience/shyftlabs/ci-cd-security"
+    ]
+  },
+  {
+    "id": "cloud-devsecops/pipeline/github-actions",
+    "parentId": "cloud-devsecops/pipeline",
+    "title": "GitHub Actions",
+    "type": "info",
+    "level": null,
+    "related": [
+      "experience/shyftlabs/ci-cd-security"
+    ]
+  },
+  {
+    "id": "cloud-devsecops/pipeline/trivy",
+    "parentId": "cloud-devsecops/pipeline",
+    "title": "Trivy",
+    "type": "info",
+    "level": null,
+    "related": [
+      "experience/shyftlabs/ci-cd-security"
+    ]
+  },
+  {
+    "id": "cloud-devsecops/pipeline/trufflehog",
+    "parentId": "cloud-devsecops/pipeline",
+    "title": "TruffleHog",
+    "type": "info",
+    "level": null,
+    "related": [
+      "experience/shyftlabs/ci-cd-security"
+    ]
+  }
+]

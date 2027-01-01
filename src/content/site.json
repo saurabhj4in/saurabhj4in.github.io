@@ -1,0 +1,51 @@
+{
+  "name": "Saurabh Jain",
+  "role": "Security Engineer",
+  "headline": "Security Engineer · Penetration Tester · Red Teamer · Cloud Security",
+  "avatar": "https://avatars.githubusercontent.com/u/32647371?v=4",
+  "resume": "/Saurabh_Jain_Resume.pdf",
+  "email": "saurabhj4in@gmail.com",
+  "branches": [
+    "about",
+    "experience",
+    "offensive-appsec",
+    "cloud-devsecops",
+    "grc-compliance",
+    "languages-systems",
+    "projects",
+    "credentials",
+    "writing",
+    "contact"
+  ],
+  "overview": [
+    "7+ years · OSCP · 6 certifications",
+    "Now: Security Engineer, ShyftLabs"
+  ],
+  "stats": [
+    {
+      "value": "7+",
+      "label": "Years of Experience"
+    },
+    {
+      "value": "1000+",
+      "label": "Man-hours Saved at Grab"
+    },
+    {
+      "value": "6",
+      "label": "Certifications"
+    },
+    {
+      "value": "17",
+      "label": "Security Articles"
+    }
+  ],
+  "workedWith": [
+    "Grab",
+    "WebEngage",
+    "Zeta",
+    "Safe Security",
+    "ShyftLabs"
+  ],
+  "blogIntro": "Insights, tutorials, and thoughts on cybersecurity, penetration testing, and secure development practices.",
+  "contactIntro": "I'm always interested in new opportunities and exciting projects. Whether you want to discuss a potential collaboration or just want to say hello, feel free to reach out!"
+}
