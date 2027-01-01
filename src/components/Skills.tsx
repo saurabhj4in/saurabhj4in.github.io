@@ -27,6 +27,7 @@ const Skills = () => {
         { name: 'DAST',              level: 'proficient' },
         { name: 'OSINT',             level: 'proficient' },
         { name: 'Threat Modelling',  level: 'proficient' },
+        { name: 'LLM Testing',       level: 'proficient' },
       ],
     },
     {
@@ -58,6 +59,7 @@ const Skills = () => {
       title: 'DevOps & Cloud',
       skills: [
         { name: 'AWS',        level: 'proficient' },
+        { name: 'GCP',        level: 'proficient' },
         { name: 'Linux',      level: 'expert' },
         { name: 'Docker',     level: 'proficient' },
         { name: 'Git',        level: 'expert' },
@@ -69,7 +71,7 @@ const Skills = () => {
   ];
 
   return (
-    <section id="skills" className="section section-alt">
+    <section id="skills" className="section">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-10">
           <h2 className="section-title mb-3">

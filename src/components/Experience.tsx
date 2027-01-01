@@ -159,7 +159,7 @@ const Experience = () => {
   ];
 
   return (
-    <section id="experience" className="section">
+    <section id="experience" className="section section-alt">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-10">
           <h2 className="section-title mb-5">
@@ -250,7 +250,7 @@ const Experience = () => {
           {experiences.map((exp) => (
             <li key={exp.company} className="relative pl-6 md:pl-8">
               {/* Timeline dot, level with the job title */}
-              <span className="absolute -left-[7px] top-7 h-3.5 w-3.5 rounded-full bg-blue-600 ring-4 ring-white dark:ring-gray-900" />
+              <span className="absolute -left-[7px] top-7 h-3.5 w-3.5 rounded-full bg-blue-600 ring-4 ring-gray-50 dark:ring-gray-900" />
 
               <div className="card p-5 md:p-6">
                 <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-2">
