@@ -284,7 +284,7 @@ const PanelLayout = () => {
 
 const Experience = () => (
   <section id="experience" className="section section-alt">
-    <div className="max-w-[96rem] mx-auto px-4 sm:px-6 lg:px-10">
+    <div className="page-width">
       <h2 className="section-title mb-6">Experience</h2>
       <PanelLayout />
       <h2 className="section-title mt-10 mb-6">Education</h2>
