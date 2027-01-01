@@ -60,9 +60,9 @@ const Certifications = () => {
           </h2>
           <div className="w-24 h-1 bg-gradient-to-r from-blue-600 to-purple-600 mx-auto"></div>
         </div>
-        <ul className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-6">
+        <ul className="flex flex-wrap justify-center gap-6">
           {certifications.map((cert) => (
-            <li key={cert.id}>
+            <li key={cert.id} className="w-32">
               <a
                 href={cert.url}
                 target="_blank"
