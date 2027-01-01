@@ -37,8 +37,8 @@ const About = () => {
   ];
 
   return (
-    <section id="about" className="section pt-24 md:pt-28">
-      <div className="max-w-[96rem] mx-auto px-4 sm:px-6 lg:px-10">
+    <section id="about" className="section pt-28 md:pt-32">
+      <div className="page-width">
         <div className="grid lg:grid-cols-2 gap-12 items-start">
           <div className="space-y-6">
             <div className="flex items-center gap-5">

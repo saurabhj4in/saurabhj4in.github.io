@@ -72,7 +72,7 @@ const Skills = () => {
 
   return (
     <section id="skills" className="section">
-      <div className="max-w-[96rem] mx-auto px-4 sm:px-6 lg:px-10">
+      <div className="page-width">
         <div className="text-center mb-10">
           <h2 className="section-title mb-3">
             Skills & Technologies
