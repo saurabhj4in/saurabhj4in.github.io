@@ -13,59 +13,120 @@ const Experience = () => {
       company: 'ShyftLabs',
       duration: 'March 2025 - Present',
       location: 'Noida, India',
-      responsibilities: [
-        'Conducting pentests across web applications, APIs, AI platforms and LLMs, performing secure code reviews and driving remediation with Engineering and DevOps teams.',
-        'Managing cloud security across AWS, GCP, Kubernetes and containers, ensuring SLA compliance, scan optimisation and security tooling cost reduction.',
-        'Strengthening CI/CD security through custom GitHub Actions workflows, integrating Trivy, TruffleHog, PR governance and self-merge protection for every pull request.',
-        'Driving DevSecOps and software supply chain security through EOL dependency remediation, resource tagging and ownership governance.',
-        'Leading enterprise-wide SOC 2 and ISO 27001 compliance, overseeing policies, controls, audits, security awareness and Trust Centres, while building an in-house GRC automation platform (coming soon).'
-      ]
+      summary: 'Offensive testing, cloud and CI/CD security, and enterprise-wide compliance.',
+      groups: [
+        {
+          name: 'Offensive security',
+          points: [
+            'Pentests across web apps, APIs, AI platforms and LLMs, plus secure code reviews.',
+            'Drive remediation with Engineering and DevOps teams.',
+          ],
+        },
+        {
+          name: 'Cloud',
+          points: [
+            'Secure AWS, GCP, Kubernetes and containers.',
+            'Keep SLA compliance, optimise scans and cut security tooling cost.',
+          ],
+        },
+        {
+          name: 'DevSecOps',
+          points: [
+            'Custom GitHub Actions with Trivy, TruffleHog, PR governance and self-merge protection on every pull request.',
+            'Supply chain security: EOL dependency fixes, resource tagging and ownership.',
+          ],
+        },
+        {
+          name: 'Compliance',
+          points: [
+            'Lead SOC 2 and ISO 27001: policies, controls, audits, awareness and Trust Centres.',
+            'Building an in-house GRC automation platform (coming soon).',
+          ],
+        },
+      ],
+      tags: ['AWS', 'GCP', 'Kubernetes', 'GitHub Actions', 'Trivy', 'TruffleHog'],
     },
     {
       title: 'Security Engineer',
       company: 'WebEngage',
       duration: 'April 2024 - March 2025',
       location: 'Gurugram, India',
-      responsibilities: [
-        'Conducted VAPT, Red Teaming, and Code Review for various platforms.',
-        'Handled internal bug bounty and external vendor management.',
-        'Led ISO 27001 compliance and CAPA point resolutions.'
-      ]
+      summary: 'Testing, bug bounty and ISO 27001 ownership.',
+      groups: [
+        { name: 'Offensive security', points: ['VAPT, red teaming and code review across platforms.'] },
+        { name: 'Programme', points: ['Ran the internal bug bounty and managed external vendors.'] },
+        { name: 'Compliance', points: ['Led ISO 27001 compliance and closed CAPA points.'] },
+      ],
+      tags: ['ISO 27001'],
     },
     {
       title: 'Security Engineer',
       company: 'Grab',
       duration: 'Feb 2022 - April 2024',
       location: 'Bangalore, India',
-      responsibilities: [
-        'Partnered with multiple tech-families for VAPT, SCR, SAST, Threat Modelling for Mobile and Web Applications, APIs, providing code level remedies to mitigate the identified vulnerabilities.',
-        'Managed Bug Bounty Program and performed ticket handling, saving 1000+ man hours with delivering Annual Report to higher management for identified vulnerabilities & their closures.',
-        'Handling Certificate Management via Mastercard Portal for timely renewal of certificates.',
-      ]
+      summary: 'Application security across product teams, and the bug bounty programme.',
+      groups: [
+        {
+          name: 'Application security',
+          points: [
+            'VAPT, source code review, SAST and threat modelling for mobile apps, web apps and APIs.',
+            'Gave code-level fixes for the vulnerabilities found.',
+          ],
+        },
+        {
+          name: 'Bug bounty',
+          points: [
+            'Managed the programme and its tickets, saving 1000+ man hours.',
+            'Delivered the annual report on vulnerabilities and closures to senior management.',
+          ],
+        },
+        { name: 'Operations', points: ['Renewed certificates on time through the Mastercard Portal.'] },
+      ],
+      tags: ['SAST', 'Threat Modelling', 'Mastercard Portal'],
     },
     {
       title: 'Information Security Engineer',
       company: 'Zeta',
       duration: 'June 2021 - Feb 2022',
       location: 'Bangalore, India',
-      responsibilities: [
-        'Cross Functional Team engagement to address security requirements.',
-        'Developed workflows, articulated confluence pages, enhanced checklists to streamline VAPT processes.',
-        'Collaborated with the compliance team to uphold ISO 27001 standards and conducted third-party risk assessments.'
-      ]
+      summary: 'Streamlined VAPT processes and supported compliance.',
+      groups: [
+        {
+          name: 'Process',
+          points: [
+            'Worked across teams on security requirements.',
+            'Built workflows, Confluence pages and checklists for VAPT.',
+          ],
+        },
+        { name: 'Compliance', points: ['Upheld ISO 27001 standards and ran third-party risk assessments.'] },
+      ],
+      tags: ['Confluence', 'ISO 27001'],
     },
     {
       title: 'Security Analyst',
       company: 'Safe Security',
       duration: 'Jan 2019 - June 2021',
       location: 'Delhi, India',
-responsibilities: [
-        'Conducted VAPT, DAST, SAST and Red Teaming activities testing on Mobile & Web Apps, APIs, Networks, and Servers',
-        'Enhanced the Unified Control List (Pentest Checklist) by integrating & updating pentest controls, leveraging the MITRE ATT&CK framework.',
-        'Automated redundant tasks and simulating attack scenarios using Python & Shell scripting.',
-        'Designed Trello Dashboards for technical training for new joinees.'
-      ]
-    }
+      summary: 'Hands-on testing, red teaming and automation.',
+      groups: [
+        {
+          name: 'Offensive security',
+          points: ['VAPT, DAST, SAST and red teaming on mobile and web apps, APIs, networks and servers.'],
+        },
+        {
+          name: 'Automation',
+          points: ['Automated repetitive tasks and attack simulations with Python and Shell.'],
+        },
+        {
+          name: 'Enablement',
+          points: [
+            'Improved the pentest checklist (Unified Control List) using MITRE ATT&CK.',
+            'Built Trello dashboards to train new joiners.',
+          ],
+        },
+      ],
+      tags: ['Python', 'Shell', 'MITRE ATT&CK', 'Trello'],
+    },
   ];
 
   const education = [
@@ -185,58 +246,59 @@ responsibilities: [
           </div>
         ) : (
         /* Work Experience Timeline */
-        <div className="relative">
-          <div className="absolute left-4 md:left-1/2 transform md:-translate-x-px h-full w-px bg-gray-200 dark:bg-gray-700"></div>
+        <ol className="max-w-4xl ml-2 md:mx-auto border-l border-gray-200 dark:border-gray-700 space-y-8">
+          {experiences.map((exp) => (
+            <li key={exp.company} className="relative pl-6 md:pl-8">
+              {/* Timeline dot, level with the job title */}
+              <span className="absolute -left-[7px] top-7 h-3.5 w-3.5 rounded-full bg-blue-600 ring-4 ring-white dark:ring-gray-900" />
 
-          <div className="space-y-12">
-            {experiences.map((exp, index) => (
-              <div
-                key={index}
-                className={`relative flex items-center ${
-                  index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'
-                }`}
-              >
-                {/* Timeline dot */}
-                <div className="absolute left-4 md:left-1/2 transform -translate-x-1/2 w-4 h-4 bg-blue-600 rounded-full border-4 border-white dark:border-gray-900 z-10"></div>
-
-                {/* Card Content */}
-                <div className={`ml-12 md:ml-0 md:w-1/2 ${index % 2 === 0 ? 'md:pr-12' : 'md:pl-12'}`}>
-                  <div className="card p-6">
-                  
-                    <div className="mb-4">
-                      <h3 className="text-xl font-semibold text-gray-900 dark:text-white mb-2">
-                      {exp.title}
-                      </h3>
-                      
-                      <div className="text-blue-600 dark:text-blue-400 font-medium mb-2">
-                      {exp.company}
-                      </div>
-                      <div className="flex flex-wrap gap-4 text-sm text-gray-600 dark:text-gray-300">
-                        <div className="flex items-center">
-                          <Calendar className="h-4 w-4 mr-1" />
-                          {exp.duration}
-                        </div>
-                        <div className="flex items-center">
-                          <MapPin className="h-4 w-4 mr-1" />
-                          {exp.location}
-                        </div>
-                      </div>
-                    </div>
-
-                    <ul className="space-y-2 text-gray-600 dark:text-gray-300">
-                      {exp.responsibilities.map((point, i) => (
-                        <li key={i} className="flex items-start">
-                          <div className="w-2 h-2 bg-blue-600 rounded-full mt-2 mr-3 flex-shrink-0"></div>
-                          <span className="leading-relaxed">{point}</span>
-                        </li>
-                      ))}
-                    </ul>
+              <div className="card p-5 md:p-6">
+                <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-2">
+                  <h3 className="text-lg font-semibold text-gray-900 dark:text-white">
+                    {exp.title} <span className="text-blue-700 dark:text-blue-400">· {exp.company}</span>
+                  </h3>
+                  <div className="flex flex-wrap gap-x-4 gap-y-1 text-sm text-gray-500 dark:text-gray-400 md:justify-end">
+                    <span className="flex items-center gap-1">
+                      <Calendar className="h-4 w-4" />
+                      {exp.duration}
+                    </span>
+                    <span className="flex items-center gap-1">
+                      <MapPin className="h-4 w-4" />
+                      {exp.location}
+                    </span>
                   </div>
                 </div>
+
+                <p className="mt-2 text-gray-800 dark:text-gray-100 font-medium">{exp.summary}</p>
+
+                <dl className="mt-4 space-y-3">
+                  {exp.groups.map((group) => (
+                    <div key={group.name} className="sm:grid sm:grid-cols-[10rem_1fr] sm:gap-4">
+                      <dt className="text-sm font-semibold text-gray-500 dark:text-gray-400 sm:pt-0.5">
+                        {group.name}
+                      </dt>
+                      <dd>
+                        <ul className="list-disc pl-5 space-y-1 text-gray-600 dark:text-gray-300 marker:text-blue-600">
+                          {group.points.map((point) => (
+                            <li key={point}>{point}</li>
+                          ))}
+                        </ul>
+                      </dd>
+                    </div>
+                  ))}
+                </dl>
+
+                <ul className="mt-4 flex flex-wrap gap-2" aria-label={`Tools and standards at ${exp.company}`}>
+                  {exp.tags.map((tag) => (
+                    <li key={tag} className="tag !text-xs">
+                      {tag}
+                    </li>
+                  ))}
+                </ul>
               </div>
-            ))}
-          </div>
-        </div>
+            </li>
+          ))}
+        </ol>
         )}
       </div>
     </section>
