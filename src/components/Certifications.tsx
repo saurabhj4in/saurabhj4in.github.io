@@ -1,3 +1,5 @@
+import { ExternalLink } from 'lucide-react';
+
 const Certifications = () => {
   const certifications = [
     {
@@ -52,9 +54,9 @@ const Certifications = () => {
             Certifications
           </h2>
         </div>
-        <ul className="flex flex-wrap justify-center gap-6">
+        <ul className="flex flex-wrap justify-center gap-4 sm:gap-6">
           {certifications.map((cert) => (
-            <li key={cert.id} className="w-32">
+            <li key={cert.id} className="w-32 sm:w-36">
               <a
                 href={cert.url}
                 target="_blank"
@@ -63,7 +65,7 @@ const Certifications = () => {
                 title={`${cert.description} (ID: ${cert.id})`}
                 className="group flex flex-col items-center"
               >
-                <img src={cert.image} alt="" width={88} height={88} loading="lazy" className="h-[5.5rem] w-[5.5rem] object-contain" />
+                <img src={cert.image} alt="" width={106} height={106} loading="lazy" className="h-[6.6rem] w-[6.6rem] object-contain" />
                 <span className="mt-2 text-xs font-medium text-center text-gray-600 dark:text-gray-300 group-hover:underline">
                   {cert.name}
                 </span>
@@ -73,17 +75,33 @@ const Certifications = () => {
         </ul>
       </div>
 
-      <p className="mt-8 px-4 text-center text-sm text-gray-600 dark:text-gray-300">
-        Recognition:{' '}
+      <div className="mt-10 px-4 flex justify-center">
         <a
           href="https://www.credly.com/badges/528217a3-b2f4-4523-8132-aca87c704f19"
           target="_blank"
           rel="noopener noreferrer"
-          className="link underline"
+          className="card card-link flex items-center gap-4 p-4 sm:pr-6 w-full max-w-md"
         >
-          Information Disclosure badge, GovTech Singapore bug bounty
+          <img
+            src="https://images.credly.com/size/220x220/images/a29fb5c5-0875-497f-97f7-ec444ce289f3/image.png"
+            alt=""
+            width={72}
+            height={72}
+            loading="lazy"
+            className="h-[4.5rem] w-[4.5rem] object-contain flex-shrink-0"
+          />
+          <span className="min-w-0 flex-1">
+            <span className="block text-xs font-semibold uppercase tracking-wider text-blue-700 dark:text-blue-400">
+              Bug bounty recognition
+            </span>
+            <span className="block mt-1 font-semibold text-gray-900 dark:text-white">
+              Information Disclosure
+            </span>
+            <span className="block text-sm text-gray-600 dark:text-gray-300">GovTech Singapore</span>
+          </span>
+          <ExternalLink className="h-4 w-4 flex-shrink-0 text-gray-500 dark:text-gray-400" aria-hidden="true" />
         </a>
-      </p>
+      </div>
     </section>
   );
 };

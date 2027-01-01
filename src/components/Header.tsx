@@ -85,7 +85,7 @@ const Header = () => {
           <img
               src="https://avatars.githubusercontent.com/u/32647371?v=4"
               alt="Profile"
-              className="w-8 h-8 rounded-full object-cover border border-gray-300 dark:border-gray-700"
+              className="hidden min-[360px]:block w-8 h-8 rounded-full object-cover border border-gray-300 dark:border-gray-700"
             />
           <Link
             to="/"
@@ -129,7 +129,29 @@ const Header = () => {
           </div>
 
           {/* Theme Toggle & Mobile Menu Button */}
-          <div className="flex items-center space-x-2 sm:space-x-4">
+          <div className="flex items-center space-x-1 sm:space-x-4">
+            <div className="relative group">
+              <a
+                href="https://saurabhj4in.github.io/AWS-SAA-C03-Prep/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="AWS SAA Prep"
+                className="block p-2 rounded-lg bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors duration-200"
+              >
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                  <text x="12" y="13" textAnchor="middle" fontSize="11.5" fontWeight="800" fontFamily="Arial, Helvetica, sans-serif" fill="currentColor">
+                    aws
+                  </text>
+                  <path d="M3 16.5c5 3.6 12.5 3.8 17.5.6M17.6 16.2l3.2.4-.9 3" fill="none" stroke="#ff9900" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+              </a>
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute right-0 top-full mt-2 whitespace-nowrap rounded-md bg-gray-900 dark:bg-gray-100 px-2 py-1 text-xs font-medium text-white dark:text-gray-900 opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 transition-opacity"
+              >
+                AWS SAA Prep
+              </span>
+            </div>
             <div className="relative group">
               <a
                 href="/Saurabh_Jain_Resume.pdf"
