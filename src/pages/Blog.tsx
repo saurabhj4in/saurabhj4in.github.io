@@ -170,11 +170,10 @@ const Blog = () => {
     <div className="min-h-screen pt-20 relative z-10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         {/* Header */}
-        <div className="text-center mb-16">
-          <h1 className="text-4xl md:text-5xl font-bold text-gray-900 dark:text-white mb-4">
+        <div className="text-center mb-10">
+          <h1 className="page-title">
             Security Blog
           </h1>
-          <div className="w-24 h-1 bg-gradient-to-r from-blue-600 to-purple-600 mx-auto mb-6"></div>
           <p className="text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
             Insights, tutorials, and thoughts on cybersecurity, penetration testing, 
             and secure development practices.
@@ -182,7 +181,7 @@ const Blog = () => {
         </div>
 
         {/* Category Filter */}
-        <div className="flex flex-wrap justify-center gap-4 mb-12">
+        <div className="flex flex-wrap justify-center gap-2 mb-10">
           {categories.map((category) => (
             <button
               key={category}
@@ -190,7 +189,7 @@ const Blog = () => {
               aria-pressed={selectedCategory === category}
               className={`px-4 py-2 rounded-full text-sm font-medium transition-all duration-200 ${
                 selectedCategory === category
-                  ? 'bg-blue-600 text-white shadow-lg'
+                  ? 'bg-blue-600 text-white'
                   : 'bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700'
               }`}
             >
@@ -202,11 +201,11 @@ const Blog = () => {
         {/* Featured Post */}
         {selectedCategory === 'All' && (
           <div className="mb-16">
-            <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-8">Featured Post</h2>
+            <h2 className="text-xl font-bold text-gray-900 dark:text-white mb-4">Featured Post</h2>
             {blogPosts.filter(post => post.featured).map((post, index) => (
               <div
                 key={index}
-                className="bg-white dark:bg-gray-800 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-200 dark:border-gray-700"
+                className="card card-link relative overflow-hidden"
               >
                 <div className="md:flex">
                   <div className="md:w-1/2">
@@ -219,12 +218,12 @@ const Blog = () => {
                   </div>
                   <div className="md:w-1/2 p-8">
                     <div className="flex items-center mb-4">
-                      <span className="px-3 py-1 bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-400 text-sm font-medium rounded-full">
+                      <span className="tag">
                         {post.category}
                       </span>
                       <span className="ml-4 text-sm text-gray-500 dark:text-gray-400">Featured</span>
                     </div>
-                    <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-4">
+                    <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-3">
                       {post.title}
                     </h3>
                     <p className="text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
@@ -245,7 +244,7 @@ const Blog = () => {
                         href={post.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 font-medium transition-colors duration-200"
+                        className="link inline-flex items-center font-medium after:absolute after:inset-0"
                       >
                         Read More
                         <ArrowRight className="ml-2 h-4 w-4" />
@@ -259,28 +258,28 @@ const Blog = () => {
         )}
 
         {/* Blog Posts Grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
           {filteredPosts.filter(post => !post.featured || selectedCategory !== 'All').map((post, index) => (
             <article
               key={index}
-              className="bg-white dark:bg-gray-800 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105 overflow-hidden border border-gray-200 dark:border-gray-700 group"
+              className="card card-link relative overflow-hidden"
             >
               <div className="relative overflow-hidden">
                 <img
                   src={post.image}
                   alt={post.title}
                   loading="lazy"
-                  className="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-300"
+                  className="w-full h-40 object-cover"
                 />
                 <div className="absolute top-4 left-4">
-                  <span className="px-3 py-1 bg-blue-600 text-white text-sm font-medium rounded-full">
+                  <span className="tag">
                     {post.category}
                   </span>
                 </div>
               </div>
               
               <div className="p-6">
-                <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-3 line-clamp-2">
+                <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-2 line-clamp-2">
                   {post.title}
                 </h3>
                 <p className="text-gray-600 dark:text-gray-300 mb-4 line-clamp-3">
@@ -306,7 +305,7 @@ const Blog = () => {
                   href={post.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 font-medium transition-colors duration-200"
+                  className="link inline-flex items-center font-medium after:absolute after:inset-0"
                 >
                   Read Article
                   <ExternalLink className="ml-2 h-4 w-4" />
@@ -318,9 +317,9 @@ const Blog = () => {
 
         {/* Call to Action */}
         <div className="mt-16 text-center">
-          <div className="bg-gradient-to-r from-blue-600 to-purple-600 rounded-xl p-8 text-white">
-            <h3 className="text-2xl font-bold mb-4">Want to stay updated?</h3>
-            <p className="text-blue-100 mb-6 max-w-2xl mx-auto">
+          <div className="card p-8">
+            <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-3">Want to stay updated?</h3>
+            <p className="text-gray-600 dark:text-gray-300 mb-6 max-w-2xl mx-auto">
               Follow me on Medium for the latest insights on cybersecurity, penetration testing, 
               and secure development practices.
             </p>
@@ -328,7 +327,7 @@ const Blog = () => {
               href="https://saurabh-jain.medium.com/"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center bg-white text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors duration-200"
+              className="btn-primary"
             >
               Follow on Medium
               <ExternalLink className="ml-2 h-5 w-5" />

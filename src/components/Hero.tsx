@@ -20,9 +20,9 @@ const Hero = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
         <div className="text-center">
           <div className="mb-8">
-            <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-gray-900 dark:text-white mb-4">
+            <h1 className="text-4xl md:text-6xl font-bold tracking-tight text-gray-900 dark:text-white mb-4">
               Hi, I'm{' '}
-              <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+              <span className="text-blue-700 dark:text-blue-400">
                 Saurabh Jain
               </span>
             </h1>
@@ -38,7 +38,7 @@ const Hero = () => {
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center flex-wrap">
             <button
               onClick={() => scrollToSection('#experience')}
-              className="group inline-flex items-center px-8 py-4 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-lg transition-all duration-300 transform hover:scale-105 hover:shadow-lg"
+              className="group btn-primary"
             >
               View Experience
               <ArrowDown className="ml-2 h-5 w-5 group-hover:translate-y-1 transition-transform duration-300" />
@@ -46,7 +46,7 @@ const Hero = () => {
             <a
               href="/Saurabh_Jain_Resume.pdf"
               download
-              className="inline-flex items-center px-8 py-4 border-2 border-blue-600 text-blue-700 dark:text-blue-300 hover:bg-blue-50 dark:hover:bg-blue-900/30 font-semibold rounded-lg transition-colors duration-200"
+              className="btn-secondary"
             >
               Download Resume
               <Download className="ml-2 h-5 w-5" />

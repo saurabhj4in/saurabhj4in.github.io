@@ -10,13 +10,12 @@ const About = () => {
   ];
 
   return (
-    <section id="about" className="py-20 bg-gray-50 dark:bg-gray-800/50 relative z-10">
+    <section id="about" className="section section-alt">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-4">
+        <div className="text-center mb-10">
+          <h2 className="section-title">
             About Me
           </h2>
-          <div className="w-24 h-1 bg-gradient-to-r from-blue-600 to-purple-600 mx-auto"></div>
         </div>
 
         <div className="grid lg:grid-cols-2 gap-12 items-start">
@@ -25,10 +24,10 @@ const About = () => {
               <img
                 src="https://avatars.githubusercontent.com/u/32647371?v=4"
                 alt="Saurabh Jain"
-                className="w-20 h-20 rounded-2xl object-cover ring-2 ring-blue-500/30 shadow-lg flex-shrink-0"
+                className="w-20 h-20 rounded-lg object-cover flex-shrink-0"
               />
               <div>
-                <h3 className="text-2xl md:text-3xl font-semibold text-gray-900 dark:text-white">
+                <h3 className="text-xl font-semibold text-gray-900 dark:text-white">
                   Who I Am
                 </h3>
                 <p className="text-blue-600 dark:text-blue-400 font-medium">
@@ -67,7 +66,7 @@ const About = () => {
                 {['Grab', 'WebEngage', 'Zeta', 'Safe Security', 'ShyftLabs'].map((company) => (
                   <span
                     key={company}
-                    className="px-3 py-1.5 text-sm font-medium rounded-lg bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-300 border border-gray-200 dark:border-gray-700 shadow-sm"
+                    className="tag"
                   >
                     {company}
                   </span>
@@ -76,14 +75,14 @@ const About = () => {
             </div>
           </div>
 
-          <div className="grid grid-cols-2 gap-6">
+          <div className="grid grid-cols-2 gap-4">
             {stats.map((stat, index) => (
               <div
                 key={index}
-                className="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105 border border-gray-200 dark:border-gray-700"
+                className="card p-5"
               >
                 <div className="flex flex-col items-center text-center">
-                  <div className="p-3 bg-blue-100 dark:bg-blue-900/30 rounded-full mb-4">
+                  <div className="mb-2">
                     <stat.icon className="h-6 w-6 text-blue-600 dark:text-blue-400" />
                   </div>
                   <div className="text-2xl md:text-3xl font-bold text-gray-900 dark:text-white mb-2">

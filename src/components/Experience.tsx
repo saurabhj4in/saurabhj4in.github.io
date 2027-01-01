@@ -173,24 +173,16 @@ responsibilities: [
     },
   ];
 
-  const categoryStyles: Record<string, string> = {
-    'Container Security': 'bg-sky-100 text-sky-700 dark:bg-sky-900/30 dark:text-sky-300',
-    'Recon': 'bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-300',
-    'Repository Hygiene': 'bg-amber-100 text-amber-700 dark:bg-amber-900/30 dark:text-amber-300',
-    'Email Security': 'bg-emerald-100 text-emerald-700 dark:bg-emerald-900/30 dark:text-emerald-300',
-  };
-
 
 
 
   return (
-    <section id="experience" className="py-20 relative z-10">
+    <section id="experience" className="section">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-10">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-4">
+          <h2 className="section-title mb-5">
             Experience
           </h2>
-          <div className="w-24 h-1 bg-gradient-to-r from-blue-600 to-purple-600 mx-auto mb-6"></div>
 
           {/* Toggle Buttons */}
           <div className="inline-flex space-x-1 sm:space-x-4 bg-gray-100 dark:bg-gray-800 p-1 rounded-full">
@@ -199,7 +191,7 @@ responsibilities: [
               aria-pressed={activeTab === "experience"}
               className={`px-3 sm:px-5 py-2 text-sm font-medium rounded-full ${
                 activeTab === "experience"
-                  ? "bg-gradient-to-r from-blue-600 to-purple-600 text-white"
+                  ? "bg-blue-600 text-white"
                   : "text-gray-700 dark:text-gray-300"
               }`}
             >
@@ -210,7 +202,7 @@ responsibilities: [
               aria-pressed={activeTab === "education"}
               className={`px-3 sm:px-5 py-2 text-sm font-medium rounded-full ${
                 activeTab === "education"
-                  ? "bg-gradient-to-r from-blue-600 to-purple-600 text-white"
+                  ? "bg-blue-600 text-white"
                   : "text-gray-700 dark:text-gray-300"
               }`}
             >
@@ -221,7 +213,7 @@ responsibilities: [
               aria-pressed={activeTab === "projects"}
               className={`px-3 sm:px-5 py-2 text-sm font-medium rounded-full ${
                 activeTab === "projects"
-                  ? "bg-gradient-to-r from-blue-600 to-purple-600 text-white"
+                  ? "bg-blue-600 text-white"
                   : "text-gray-700 dark:text-gray-300"
               }`}
             >
@@ -237,12 +229,12 @@ responsibilities: [
             {education.map((edu, index) => (
               <div
                 key={index}
-                className="bg-white dark:bg-gray-800 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-200 dark:border-gray-700 overflow-hidden flex flex-col"
+                className="card overflow-hidden flex flex-col"
               >
                 {/* Coloured header band */}
-                <div className="bg-gradient-to-r from-blue-600 to-purple-600 px-6 py-5">
-                  <h3 className="text-lg font-semibold text-white mb-1">{edu.title}</h3>
-                  <p className="text-blue-100 text-sm">{edu.company}</p>
+                <div className="px-6 pt-5">
+                  <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-1">{edu.title}</h3>
+                  <p className="text-blue-700 dark:text-blue-400 text-sm font-medium">{edu.company}</p>
                 </div>
 
                 <div className="px-6 py-5 flex flex-col flex-1">
@@ -259,12 +251,12 @@ responsibilities: [
                   </div>
 
                   {/* Grade badge */}
-                  <span className="inline-flex self-start px-3 py-1 mb-4 rounded-full text-xs font-semibold bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300">
+                  <span className="tag self-start mb-4">
                     {edu.grade}
                   </span>
 
                   {/* Description */}
-                  <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed mb-5">
+                  <p className="text-gray-600 dark:text-gray-300 leading-relaxed mb-5">
                     {edu.description}
                   </p>
 
@@ -298,7 +290,7 @@ responsibilities: [
                   href={project.link}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group flex flex-col bg-white dark:bg-gray-800 p-6 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 border border-gray-200 dark:border-gray-700 overflow-hidden"
+                  className="card card-link group flex flex-col p-6 overflow-hidden"
                 >
                   {/* Terminal preview */}
                   <div className="-mx-6 -mt-6 mb-5 bg-[#0d1117]">
@@ -328,7 +320,7 @@ responsibilities: [
 
                   <div className="flex items-start justify-between gap-3 mb-4">
                     <div className="flex items-center gap-3 min-w-0">
-                      <div className="p-2.5 rounded-lg bg-blue-100 dark:bg-blue-900/30 group-hover:bg-blue-200 dark:group-hover:bg-blue-900/50 transition-colors duration-300 flex-shrink-0">
+                      <div className="flex-shrink-0">
                         <Icon className="h-5 w-5 text-blue-600 dark:text-blue-400" />
                       </div>
                       <h3 className="text-lg font-semibold text-gray-900 dark:text-white truncate">
@@ -336,13 +328,13 @@ responsibilities: [
                       </h3>
                     </div>
                     <span
-                      className={`px-2.5 py-1 text-xs font-medium rounded-full whitespace-nowrap flex-shrink-0 ${categoryStyles[project.category]}`}
+                      className="tag !text-xs whitespace-nowrap flex-shrink-0"
                     >
                       {project.category}
                     </span>
                   </div>
 
-                  <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed mb-5 flex-1">
+                  <p className="text-gray-600 dark:text-gray-300 leading-relaxed mb-5 flex-1">
                     {project.description}
                   </p>
 
@@ -350,7 +342,7 @@ responsibilities: [
                     {project.tech.map((t) => (
                       <span
                         key={t}
-                        className="px-2.5 py-1 text-xs font-medium rounded-md bg-gray-100 dark:bg-gray-700 text-gray-600 dark:text-gray-300"
+                        className="tag !text-xs"
                       >
                         {t}
                       </span>
@@ -371,7 +363,7 @@ responsibilities: [
         ) : (
         /* Work Experience Timeline */
         <div className="relative">
-          <div className="absolute left-4 md:left-1/2 transform md:-translate-x-px h-full w-0.5 bg-gradient-to-b from-blue-600 to-purple-600"></div>
+          <div className="absolute left-4 md:left-1/2 transform md:-translate-x-px h-full w-px bg-gray-200 dark:bg-gray-700"></div>
 
           <div className="space-y-12">
             {experiences.map((exp, index) => (
@@ -386,7 +378,7 @@ responsibilities: [
 
                 {/* Card Content */}
                 <div className={`ml-12 md:ml-0 md:w-1/2 ${index % 2 === 0 ? 'md:pr-12' : 'md:pl-12'}`}>
-                  <div className="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105 border border-gray-200 dark:border-gray-700">
+                  <div className="card p-6">
                   
                     <div className="mb-4">
                       <h3 className="text-xl font-semibold text-gray-900 dark:text-white mb-2">
@@ -412,7 +404,7 @@ responsibilities: [
                       {exp.responsibilities.map((point, i) => (
                         <li key={i} className="flex items-start">
                           <div className="w-2 h-2 bg-blue-600 rounded-full mt-2 mr-3 flex-shrink-0"></div>
-                          <span className="text-sm leading-relaxed">{point}</span>
+                          <span className="leading-relaxed">{point}</span>
                         </li>
                       ))}
                     </ul>
