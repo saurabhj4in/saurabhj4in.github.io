@@ -1,4 +1,4 @@
-import { ArrowDown } from 'lucide-react';
+import { ArrowDown, Download } from 'lucide-react';
 import AnimatedText from './AnimatedText';
 
 const Hero = () => {
@@ -51,6 +51,14 @@ const Hero = () => {
               View Experience
               <ArrowDown className="ml-2 h-5 w-5 group-hover:translate-y-1 transition-transform duration-300" />
             </button>
+            <a
+              href="/Saurabh_Jain_Resume.pdf"
+              download
+              className="inline-flex items-center px-8 py-4 border-2 border-blue-600 text-blue-700 dark:text-blue-300 hover:bg-blue-50 dark:hover:bg-blue-900/30 font-semibold rounded-lg transition-colors duration-200"
+            >
+              Download Resume
+              <Download className="ml-2 h-5 w-5" />
+            </a>
           </div>
 
           <div className="mt-12 flex justify-center">

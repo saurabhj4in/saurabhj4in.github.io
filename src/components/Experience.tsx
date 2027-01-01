@@ -20,9 +20,11 @@ const Experience = () => {
       duration: 'March 2025 - Present',
       location: 'Noida, India',
       responsibilities: [
-        'Conducting VAPT for Web Applications, APIs and performing Secure Code Review activities.',
-        'Collaborating cross-functionally to resolve security issues and strengthen posture.',
-        'Performing CIS Benchmarking on AWS security metrics and design reviews.'
+        'Conducting pentests across web applications, APIs, AI platforms and LLMs, performing secure code reviews and driving remediation with Engineering and DevOps teams.',
+        'Managing cloud security across AWS, GCP, Kubernetes and containers, ensuring SLA compliance, scan optimisation and security tooling cost reduction.',
+        'Strengthening CI/CD security through custom GitHub Actions workflows, integrating Trivy, TruffleHog, PR governance and self-merge protection for every pull request.',
+        'Driving DevSecOps and software supply chain security through EOL dependency remediation, resource tagging and ownership governance.',
+        'Leading enterprise-wide SOC 2 and ISO 27001 compliance, overseeing policies, controls, audits, security awareness and Trust Centres, while building an in-house GRC automation platform (coming soon).'
       ]
     },
     {
