@@ -1,7 +1,6 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import { scrollToSection } from '../utils/scrollToSection';
-import Hero from '../components/Hero';
 import About from '../components/About';
 import Certifications from '../components/Certifications';
 import Skills from '../components/Skills';
@@ -18,7 +17,6 @@ const Home = () => {
 
   return (
     <>
-      <Hero />
       <About />
       <Certifications />
       <Skills />

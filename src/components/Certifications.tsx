@@ -45,13 +45,12 @@ const Certifications = () => {
   ];
 
   return (
-    <section id="certifications" className="py-20 relative z-10">
+    <section id="certifications" className="section">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-4">
+        <div className="text-center mb-10">
+          <h2 className="section-title">
             Certifications
           </h2>
-          <div className="w-24 h-1 bg-gradient-to-r from-blue-600 to-purple-600 mx-auto"></div>
         </div>
         <ul className="flex flex-wrap justify-center gap-6">
           {certifications.map((cert) => (
@@ -80,7 +79,7 @@ const Certifications = () => {
           href="https://www.credly.com/badges/528217a3-b2f4-4523-8132-aca87c704f19"
           target="_blank"
           rel="noopener noreferrer"
-          className="text-blue-700 dark:text-blue-300 underline"
+          className="link underline"
         >
           Information Disclosure badge, GovTech Singapore bug bounty
         </a>
