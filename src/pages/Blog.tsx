@@ -288,6 +288,7 @@ const Blog = () => {
                   <div className="flex items-center">
                     <Calendar className="h-4 w-4 mr-1" />
                     {new Date(post.date).toLocaleDateString('en-US', { 
+                      year: 'numeric',
                       month: 'short', 
                       day: 'numeric' 
                     })}
