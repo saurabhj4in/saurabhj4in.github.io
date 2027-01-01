@@ -28,7 +28,8 @@
         "label": "GitHub repository",
         "url": "https://github.com/saurabhj4in/DockProber"
       }
-    ]
+    ],
+    "cmd": "python3 dockprober.py"
   },
   {
     "id": "projects/git-recon",
@@ -52,7 +53,8 @@
         "label": "GitHub repository",
         "url": "https://github.com/saurabhj4in/Git-Recon"
       }
-    ]
+    ],
+    "cmd": "python gitrecon.py"
   },
   {
     "id": "projects/commit-analyser",
@@ -76,7 +78,8 @@
         "label": "GitHub repository",
         "url": "https://github.com/saurabhj4in/commit-analyser"
       }
-    ]
+    ],
+    "cmd": "python commit_analyser.py"
   },
   {
     "id": "projects/email-auth-auditor",
@@ -99,6 +102,24 @@
       {
         "label": "GitHub repository",
         "url": "https://github.com/saurabhj4in/email-auth-auditor"
+      }
+    ],
+    "cmd": "python3 email-auth-auditor.py -d example.com"
+  },
+  {
+    "id": "projects/aws-saa-prep",
+    "parentId": "projects",
+    "title": "AWS SAA Prep",
+    "type": "external",
+    "description": "Study website for the AWS Certified Solutions Architect - Associate (SAA-C03) exam.",
+    "tags": [
+      "Study resource",
+      "AWS"
+    ],
+    "links": [
+      {
+        "label": "Open the site",
+        "url": "https://saurabhj4in.github.io/AWS-SAA-C03-Prep/"
       }
     ]
   }

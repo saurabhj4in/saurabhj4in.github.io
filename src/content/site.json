@@ -8,18 +8,11 @@
   "branches": [
     "about",
     "experience",
-    "offensive-appsec",
-    "cloud-devsecops",
-    "grc-compliance",
-    "languages-systems",
+    "skills",
     "projects",
-    "credentials",
     "writing",
+    "credentials",
     "contact"
-  ],
-  "overview": [
-    "7+ years · OSCP · 6 certifications",
-    "Now: Security Engineer, ShyftLabs"
   ],
   "stats": [
     {
@@ -27,8 +20,8 @@
       "label": "Years of Experience"
     },
     {
-      "value": "1000+",
-      "label": "Man-hours Saved at Grab"
+      "value": "4",
+      "label": "Open Source Tools"
     },
     {
       "value": "6",
@@ -47,5 +40,9 @@
     "ShyftLabs"
   ],
   "blogIntro": "Insights, tutorials, and thoughts on cybersecurity, penetration testing, and secure development practices.",
-  "contactIntro": "I'm always interested in new opportunities and exciting projects. Whether you want to discuss a potential collaboration or just want to say hello, feel free to reach out!"
+  "contactIntro": "I'm always interested in new opportunities and exciting projects. Whether you want to discuss a potential collaboration or just want to say hello, feel free to reach out!",
+  "prep": {
+    "label": "AWS SAA Prep",
+    "url": "https://saurabhj4in.github.io/AWS-SAA-C03-Prep/"
+  }
 }

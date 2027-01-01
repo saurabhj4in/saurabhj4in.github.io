@@ -18,8 +18,9 @@ export default function Header(props: Props) {
         <Link to="/" aria-current={profile ? undefined : 'page'}>Framework</Link>
         <Link to="/profile" aria-current={profile ? 'page' : undefined}>Profile</Link>
       </nav>
+      <a className="btn prep" href={site.prep.url} target="_blank" rel="noopener noreferrer" aria-label={site.prep.label}>AWS<span className="long"> SAA Prep</span> ↗</a>
       <a className="btn resume" href={site.resume} download>Résumé ↓</a>
-      <Link className="btn solid contact" to="/n/contact/email-message-form">Contact</Link>
+      <Link className="btn solid contact" to="/n/contact">Contact</Link>
       <button className="btn" onClick={toggleTheme} aria-label="Toggle theme">{isDark ? <Sun size={16} /> : <Moon size={16} />}</button>
     </header>
   );

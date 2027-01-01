@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type PointerEvent, type RefObject } from 'react';
 
 export interface View { x: number; y: number; k: number }
-export const MIN = 0.6;
+export const MIN = 0.4;
 export const MAX = 1.5;
 const clamp = (k: number) => Math.min(MAX, Math.max(MIN, k));
 const zoomAt = (v: View, k: number, px: number, py: number): View => {
@@ -9,8 +9,12 @@ const zoomAt = (v: View, k: number, px: number, py: number): View => {
   return { k: next, x: px - ((px - v.x) / v.k) * next, y: py - ((py - v.y) / v.k) * next };
 };
 
-export function usePanZoom(ref: RefObject<HTMLElement>, enabled: boolean) {
-  const [view, setView] = useState<View>({ x: 32, y: 0, k: 1 });
+/** The view follows `auto` (everything fitted) until the visitor pans or zooms. */
+export function usePanZoom(ref: RefObject<HTMLElement>, enabled: boolean, auto: View) {
+  const [manual, setManual] = useState<View | null>(null);
+  const autoRef = useRef(auto);
+  autoRef.current = auto;
+  const setView = (change: (v: View) => View) => setManual((m) => change(m ?? autoRef.current));
   const [dragging, setDragging] = useState(false);
   const pointers = useRef(new Map<number, { x: number; y: number }>());
   const moved = useRef(false);
@@ -68,5 +72,5 @@ export function usePanZoom(ref: RefObject<HTMLElement>, enabled: boolean) {
     const el = ref.current!;
     setView((v) => zoomAt(v, v.k * factor, el.clientWidth / 2, el.clientHeight / 2));
   };
-  return { view, setView, dragging, handlers, zoom };
+  return { view: manual ?? auto, fit: () => setManual(null), dragging, handlers, zoom };
 }

@@ -3,76 +3,44 @@
     "id": "about",
     "parentId": "me",
     "title": "About",
-    "type": "category"
-  },
-  {
-    "id": "about/summary",
-    "parentId": "about",
-    "title": "Summary",
     "type": "info",
-    "description": "A security engineer who thrives on finding flaws before attackers do, turning risk into resilience. I love designing defenses from the ground up and transforming vulnerabilities into hardened systems.",
+    "hidden": true,
     "body": [
-      "Security has always been about curiosity first, and over 7+ years that curiosity has taken me across VAPT on web, mobile, network, infrastructure, and cloud, red team exercises, and automating recon and attack simulation with Python and Shell scripting."
-    ]
-  },
-  {
-    "id": "about/focus-today",
-    "parentId": "about",
-    "title": "Focus today",
-    "type": "info",
-    "body": [
-      "My work spans AppSec, cloud security, compliance, and vendor management, turning offensive findings into controls that actually shift posture. I've also been deep in agentic AI security lately, which is one of the more interesting problems in the space right now."
-    ]
-  },
-  {
-    "id": "about/community-work",
-    "parentId": "about",
-    "title": "Community work",
-    "type": "info",
-    "body": [
+      "Security has always been about curiosity first, and over 7+ years that curiosity has taken me across VAPT on web, mobile, network, infrastructure, and cloud, red team exercises, and automating recon and attack simulation with Python and Shell scripting.",
+      "My work spans AppSec, cloud security, compliance, and vendor management, turning offensive findings into controls that actually shift posture. I've also been deep in agentic AI security lately, which is one of the more interesting problems in the space right now.",
       "On the side, I've built a suite of open-source security tools — including DockProber, Git-Recon, commit-analyser, and email-auth-auditor — that I use in the field and share with the community. I hunt bugs through responsible disclosure and write regularly about what I learn. OSCP certified, and always in the middle of something new."
-    ]
-  },
-  {
-    "id": "about/education",
-    "parentId": "about",
-    "title": "Education",
-    "type": "category"
-  },
-  {
-    "id": "about/education/m-sc-informatics",
-    "parentId": "about/education",
-    "title": "M.Sc Informatics",
-    "type": "info",
-    "description": "Focused on algorithms, computer networks, database systems, and software engineering. Built the programming foundation in C, C++, and Java that directly underpins my scripting and tool-building work in security today.",
-    "meta": [
-      "Institute of Informatics & Communication, University of Delhi",
-      "2017 – 2019",
-      "Delhi, India",
-      "7.8 CGPA · Distinction"
     ],
-    "body": [
-      "Graduated with Distinction",
-      "Core coursework: Networks, OS, DBMS, Software Engineering",
-      "Developed early automation scripts and tooling projects"
-    ]
-  },
-  {
-    "id": "about/education/b-sc-hons-electronics",
-    "parentId": "about/education",
-    "title": "B.Sc (Hons) Electronics",
-    "type": "info",
-    "description": "Electronics grounded me in how systems fail at the hardware and signal level — a mental model that sharpens how I think about low-level vulnerabilities, firmware attack surfaces, and embedded system risks.",
-    "meta": [
-      "Sri Venkateswara College, University of Delhi",
-      "2014 – 2017",
-      "Delhi, India",
-      "87.97% · Distinction"
-    ],
-    "body": [
-      "Silver Medalist — 2nd rank across the department",
-      "Graduated with Distinction · 87.97%",
-      "Foundation in circuits, signals, and embedded systems"
+    "entries": [
+      {
+        "title": "M.Sc Informatics",
+        "meta": [
+          "Institute of Informatics & Communication, University of Delhi",
+          "2017 – 2019",
+          "Delhi, India",
+          "7.8 CGPA · Distinction"
+        ],
+        "description": "Focused on algorithms, computer networks, database systems, and software engineering. Built the programming foundation in C, C++, and Java that directly underpins my scripting and tool-building work in security today.",
+        "body": [
+          "Graduated with Distinction",
+          "Core coursework: Networks, OS, DBMS, Software Engineering",
+          "Developed early automation scripts and tooling projects"
+        ]
+      },
+      {
+        "title": "B.Sc (Hons) Electronics",
+        "meta": [
+          "Sri Venkateswara College, University of Delhi",
+          "2014 – 2017",
+          "Delhi, India",
+          "87.97% · Distinction"
+        ],
+        "description": "Electronics grounded me in how systems fail at the hardware and signal level — a mental model that sharpens how I think about low-level vulnerabilities, firmware attack surfaces, and embedded system risks.",
+        "body": [
+          "Silver Medalist — 2nd rank across the department",
+          "Graduated with Distinction · 87.97%",
+          "Foundation in circuits, signals, and embedded systems"
+        ]
+      }
     ]
   }
 ]

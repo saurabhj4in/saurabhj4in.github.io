@@ -10,20 +10,19 @@ import Profile from './pages/Profile';
 function Shell() {
   const [query, setQuery] = useState('');
   const results = useMemo(() => search(graph, query), [query]);
-  const matches = useMemo(() => results.map((n) => n.id), [results]);
   const profile = useLocation().pathname.startsWith('/profile');
   return (
-    <div className={profile ? 'app' : 'app full'}>
+    <div className={`app${profile ? '' : ' full'}${query ? ' searching' : ''}`}>
       <button type="button" className="skip" onClick={() => document.getElementById('main')?.focus()}>Skip to content</button>
       <Header query={query} results={results} onQuery={setQuery} />
       <main id="main" tabIndex={-1}>
         <Routes>
-          <Route path="/" element={<FrameworkView matches={matches} />} />
-          <Route path="/n/*" element={<FrameworkView matches={matches} />} />
+          <Route path="/" element={<FrameworkView />} />
+          <Route path="/n/*" element={<FrameworkView />} />
           <Route path="/profile/:section?" element={<Profile />} />
           {/* addresses from the previous site */}
           <Route path="/blog" element={<Navigate to="/n/writing" replace />} />
-          <Route path="/contact" element={<Navigate to="/n/contact/email-message-form" replace />} />
+          <Route path="/contact" element={<Navigate to="/n/contact" replace />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>

@@ -1,0 +1,64 @@
+@page { size:A4; margin:0; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font:9pt/1.42 "Helvetica Neue", Helvetica, Arial, sans-serif; color:#242A26; }
+a { color:#2F5D46; text-decoration:none; }
+h1, h2, h3, strong, .stats b { font-family:Georgia, "Times New Roman", serif; }
+small, .muted { color:#525C56; }
+.page { width:210mm; height:297mm; position:relative; overflow:hidden; background:#FAF7EF; break-after:page; }
+.page:last-child { break-after:auto; }
+header { position:absolute; top:0; left:0; right:0; height:32mm; background:#2F5D46; color:#FFFDF8; padding:8mm 10mm; display:flex; align-items:center; gap:5mm; }
+h1 { font-size:24pt; line-height:1.15; }
+.stats { display:flex; gap:2mm; }
+.stats div { width:19mm; background:#DCE8D9; color:#242A26; border-radius:2mm; padding:1.5mm 2mm; }
+.stats b { display:block; font-size:13pt; }
+.stats small { display:block; font-size:6.5pt; line-height:1.2; color:#242A26; }
+.summary { position:absolute; top:32mm; left:0; right:0; height:24mm; padding:3.5mm 10mm; background:#FFFDF8; border-bottom:.3mm solid #CDD3C4; }
+.summary p { font-size:9.5pt; }
+.summary strong { display:block; font-size:13pt; color:#2F5D46; line-height:1.35; }
+aside { position:absolute; left:0; top:80mm; bottom:0; width:58mm; background:#DCE8D9; padding:5mm 5mm 5mm 7mm; }
+main { position:absolute; left:58mm; right:0; top:80mm; bottom:0; padding:4mm 9mm 4mm 7mm; }
+.second aside, .second main { top:0; }
+.second main { padding-top:8mm; }
+.second aside { padding-top:8mm; }
+section { margin-bottom:4mm; }
+h4 { font-size:8pt; text-transform:uppercase; letter-spacing:.09em; color:#2F5D46; border-bottom:.3mm solid #6F8A76; padding-bottom:1mm; margin-bottom:2mm; }
+h5 { font-size:8pt; margin:2mm 0 1mm; }
+aside p { font-size:8.3pt; }
+.tags span, .key span { display:inline-block; font-size:7.6pt; line-height:1.3; background:#FFFDF8; border:.25mm solid #CDD3C4; border-radius:1.2mm; padding:.3mm 1.4mm; margin:0 0 1mm; }
+.tags span.x, .key span.x { background:#2F5D46; border-color:#2F5D46; color:#FFFDF8; }
+.key { margin-top:2mm; font-size:7.4pt; color:#525C56; }
+.cert { margin-bottom:2.6mm; }
+h2 { font-size:13pt; color:#2F5D46; border-bottom:.4mm solid #6F8A76; margin:0 0 2.5mm; padding-bottom:.6mm; }
+.job + h2, .prep + h2 { margin-top:3.5mm; }
+.job { border-left:.7mm solid #6F8A76; padding-left:3mm; margin-bottom:4.2mm; font-size:9.4pt; }
+.top { display:flex; justify-content:space-between; align-items:baseline; gap:3mm; }
+h3 { font-size:10.5pt; }
+h3 span { font:400 8.5pt "Helvetica Neue", Arial, sans-serif; color:#525C56; margin-left:1.5mm; }
+.top small { font-size:7.8pt; white-space:nowrap; }
+ul { padding-left:3.6mm; margin-top:.8mm; }
+li { margin-bottom:.5mm; }
+.grid { display:flex; flex-wrap:wrap; justify-content:space-between; }
+.card { width:49.5%; background:#FFFDF8; border:.3mm solid #CDD3C4; border-top:1mm solid #6F8A76; border-radius:1.5mm; padding:2mm 2.5mm; margin-bottom:1.5mm; }
+.card p { font-size:8.2pt; margin-top:.8mm; }
+.card small { font-size:7.4pt; }
+.prep { background:#F5E7C6; border-radius:1.5mm; padding:1.8mm 2.5mm; font-size:8.4pt; }
+.two li { font-size:8.4pt; }
+.para { margin-bottom:2mm; }
+.para + h2 { margin-top:3.5mm; }
+.photo { width:21mm; height:21mm; border-radius:50%; border:.8mm solid #DCE8D9; }
+.name { flex:1; }
+.certs { position:absolute; top:56mm; left:0; right:0; height:24mm; display:flex; justify-content:space-between; padding:2.5mm 8mm; background:#FFFDF8; border-bottom:.3mm solid #CDD3C4; }
+.certs a { width:31mm; text-align:center; color:#242A26; }
+.certs img { display:block; width:11mm; height:11mm; object-fit:contain; margin:0 auto .8mm; }
+.certs b { display:block; font-size:7.2pt; line-height:1.2; }
+.certs small { display:block; font-size:6.5pt; }
+.tags span { font-size:8.2pt; padding:.6mm 1.7mm; }
+aside h5 { margin-top:3mm; }
+.name p { font-size:9pt; }
+.name .level { font-weight:700; font-size:10pt; color:#DCE8D9; margin-top:.8mm; }
+aside p { line-height:1.55; overflow-wrap:anywhere; }
+.job { font-size:9.8pt; margin-bottom:5mm; }
+.job li { margin-bottom:1mm; }
+.card p { font-size:8.6pt; }
+.card .url, .card p.url { font-size:7.4pt; margin-top:1.2mm; }
+.two li { font-size:9pt; margin-bottom:1mm; }

@@ -1,9 +1,9 @@
 import { hierarchy, tree } from 'd3-hierarchy';
 import type { FNode, Graph } from './graph.ts';
 
-export const WIDTHS = [140, 200, 200, 210, 270]; // four columns fit beside the panel at 1280px
-export const GAP = 46;
-const LEFT = WIDTHS.map((_, i) => WIDTHS.slice(0, i).reduce((t, w) => t + w + GAP, 0));
+// Three columns only: root, branch, item. Widths are the most a label may take.
+export const COLUMNS = [{ x: 0, w: 232 }, { x: 272, w: 172 }, { x: 492, w: 250 }];
+export const FULL_WIDTH = COLUMNS[2].x + COLUMNS[2].w;
 
 export interface Placed {
   node: FNode;
@@ -17,13 +17,13 @@ export interface Placed {
 
 /** Visible nodes in reading order (parents before children), with tidy left-to-right positions. */
 export function layout(g: Graph, open: ReadonlySet<string>, row = 38): Placed[] {
-  const root = hierarchy(g.byId.get('me')!, (n) => (open.has(n.id) ? g.children(n.id) : null));
+  const root = hierarchy(g.byId.get('me')!, (n) => (open.has(n.id) ? g.shown(n.id) : null));
   const placed = tree<FNode>().nodeSize([row, 1]).separation(() => 1)(root);
   const out: Placed[] = [];
   placed.eachBefore((p) => {
     const siblings = p.parent?.children ?? [p];
-    const depth = Math.min(p.depth, WIDTHS.length - 1);
-    out.push({ node: p.data, depth: p.depth, x: LEFT[depth], y: p.x, w: WIDTHS[depth], pos: siblings.indexOf(p) + 1, size: siblings.length });
+    const column = COLUMNS[Math.min(p.depth, COLUMNS.length - 1)];
+    out.push({ node: p.data, depth: p.depth, x: column.x, y: p.x, w: column.w, pos: siblings.indexOf(p) + 1, size: siblings.length });
   });
   return out;
 }

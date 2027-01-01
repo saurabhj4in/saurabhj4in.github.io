@@ -1,0 +1,437 @@
+[
+  {
+    "id": "skills",
+    "parentId": "me",
+    "title": "Skills",
+    "type": "category"
+  },
+  {
+    "id": "skills/aws",
+    "parentId": "skills",
+    "title": "AWS",
+    "type": "info",
+    "level": "proficient",
+    "group": "Cloud & DevSecOps",
+    "related": [
+      "experience/shyftlabs",
+      "credentials/aws-saa",
+      "credentials/aws-ccp",
+      "writing/unauthenticated-access-to-aws-via-cognito-identity-pool-id",
+      "writing/cracked-aws-cloud-practitioner-in-2-weeks",
+      "writing/interview-series/security-engineer-interview-questions-part-6",
+      "writing/interview-series/security-engineer-interview-questions-part-3"
+    ]
+  },
+  {
+    "id": "skills/python",
+    "parentId": "skills",
+    "title": "Python",
+    "type": "info",
+    "level": "expert",
+    "group": "Languages & Systems",
+    "related": [
+      "experience/safe-security",
+      "projects/dockprober",
+      "projects/git-recon",
+      "projects/commit-analyser",
+      "projects/email-auth-auditor",
+      "writing/built-a-python-tool-to-automate-email-security-audits"
+    ]
+  },
+  {
+    "id": "skills/bug-bounty",
+    "parentId": "skills",
+    "title": "Bug Bounty",
+    "type": "info",
+    "level": "expert",
+    "group": "Offensive & AppSec",
+    "related": [
+      "experience/webengage",
+      "experience/grab",
+      "writing/20-vulnerabilities-in-a-static-website",
+      "writing/recon-to-responsible-disclosure-my-first-accepted-bug",
+      "writing/boost-subdomain-discovery-with-subfinder-and-api-integrations"
+    ]
+  },
+  {
+    "id": "skills/rest-soap",
+    "parentId": "skills",
+    "title": "REST / SOAP",
+    "type": "info",
+    "level": "expert",
+    "group": "Offensive & AppSec",
+    "related": [
+      "experience/shyftlabs",
+      "experience/grab",
+      "experience/safe-security",
+      "writing/boost-subdomain-discovery-with-subfinder-and-api-integrations",
+      "writing/security-beyond-browsers-why-cors-doesn-t-apply-to-mobile-applications"
+    ]
+  },
+  {
+    "id": "skills/vapt",
+    "parentId": "skills",
+    "title": "VAPT",
+    "type": "info",
+    "level": "expert",
+    "group": "Offensive & AppSec",
+    "related": [
+      "experience/shyftlabs",
+      "experience/webengage",
+      "experience/grab",
+      "experience/zeta",
+      "experience/safe-security"
+    ]
+  },
+  {
+    "id": "skills/git",
+    "parentId": "skills",
+    "title": "Git",
+    "type": "info",
+    "level": "expert",
+    "group": "Languages & Systems",
+    "related": [
+      "experience/shyftlabs",
+      "projects/dockprober",
+      "projects/git-recon",
+      "projects/commit-analyser"
+    ]
+  },
+  {
+    "id": "skills/source-code-review",
+    "parentId": "skills",
+    "title": "Source Code Review",
+    "type": "info",
+    "level": "expert",
+    "group": "Offensive & AppSec",
+    "related": [
+      "experience/shyftlabs",
+      "experience/webengage",
+      "experience/grab",
+      "writing/interview-series/security-engineer-interview-questions-part-5"
+    ]
+  },
+  {
+    "id": "skills/iso-27001",
+    "parentId": "skills",
+    "title": "ISO 27001",
+    "type": "info",
+    "level": "proficient",
+    "group": "GRC & Compliance",
+    "related": [
+      "experience/shyftlabs",
+      "experience/webengage",
+      "experience/zeta"
+    ]
+  },
+  {
+    "id": "skills/osint",
+    "parentId": "skills",
+    "title": "OSINT",
+    "type": "info",
+    "level": "proficient",
+    "group": "Offensive & AppSec",
+    "related": [
+      "projects/git-recon",
+      "writing/recon-to-responsible-disclosure-my-first-accepted-bug",
+      "writing/boost-subdomain-discovery-with-subfinder-and-api-integrations"
+    ]
+  },
+  {
+    "id": "skills/red-teaming",
+    "parentId": "skills",
+    "title": "Red Teaming",
+    "type": "info",
+    "level": "expert",
+    "group": "Offensive & AppSec",
+    "related": [
+      "experience/webengage",
+      "experience/safe-security",
+      "writing/morty-sherlocked-android-application-based-ctf-challenge-walkthrough"
+    ]
+  },
+  {
+    "id": "skills/docker",
+    "parentId": "skills",
+    "title": "Docker",
+    "type": "info",
+    "level": "proficient",
+    "group": "Cloud & DevSecOps",
+    "related": [
+      "experience/shyftlabs",
+      "projects/dockprober"
+    ]
+  },
+  {
+    "id": "skills/llm-ai-testing",
+    "parentId": "skills",
+    "title": "LLM & AI testing",
+    "type": "info",
+    "level": null,
+    "group": "Offensive & AppSec",
+    "related": [
+      "experience/shyftlabs",
+      "writing/prompting-cheat-sheet-for-security-engineers"
+    ]
+  },
+  {
+    "id": "skills/sast",
+    "parentId": "skills",
+    "title": "SAST",
+    "type": "info",
+    "level": "proficient",
+    "group": "Offensive & AppSec",
+    "related": [
+      "experience/grab",
+      "experience/safe-security"
+    ]
+  },
+  {
+    "id": "skills/security-awareness",
+    "parentId": "skills",
+    "title": "Security awareness",
+    "type": "info",
+    "level": null,
+    "group": "GRC & Compliance",
+    "related": [
+      "experience/shyftlabs",
+      "experience/safe-security"
+    ]
+  },
+  {
+    "id": "skills/azure",
+    "parentId": "skills",
+    "title": "Azure",
+    "type": "info",
+    "level": "familiar",
+    "group": "Cloud & DevSecOps",
+    "related": [
+      "credentials/az-900"
+    ]
+  },
+  {
+    "id": "skills/bash",
+    "parentId": "skills",
+    "title": "Bash",
+    "type": "info",
+    "level": "expert",
+    "group": "Languages & Systems",
+    "related": [
+      "experience/safe-security"
+    ]
+  },
+  {
+    "id": "skills/ci-cd",
+    "parentId": "skills",
+    "title": "CI/CD",
+    "type": "info",
+    "level": "proficient",
+    "group": "Cloud & DevSecOps",
+    "related": [
+      "experience/shyftlabs"
+    ]
+  },
+  {
+    "id": "skills/dast",
+    "parentId": "skills",
+    "title": "DAST",
+    "type": "info",
+    "level": "proficient",
+    "group": "Offensive & AppSec",
+    "related": [
+      "experience/safe-security"
+    ]
+  },
+  {
+    "id": "skills/gcp",
+    "parentId": "skills",
+    "title": "GCP",
+    "type": "info",
+    "level": null,
+    "group": "Cloud & DevSecOps",
+    "related": [
+      "experience/shyftlabs"
+    ]
+  },
+  {
+    "id": "skills/github-actions",
+    "parentId": "skills",
+    "title": "GitHub Actions",
+    "type": "info",
+    "level": null,
+    "group": "Cloud & DevSecOps",
+    "related": [
+      "experience/shyftlabs"
+    ]
+  },
+  {
+    "id": "skills/grc-automation",
+    "parentId": "skills",
+    "title": "GRC automation",
+    "type": "info",
+    "level": null,
+    "group": "GRC & Compliance",
+    "related": [
+      "experience/shyftlabs"
+    ]
+  },
+  {
+    "id": "skills/kubernetes",
+    "parentId": "skills",
+    "title": "Kubernetes",
+    "type": "info",
+    "level": "familiar",
+    "group": "Cloud & DevSecOps",
+    "related": [
+      "experience/shyftlabs"
+    ],
+    "pinned": true
+  },
+  {
+    "id": "skills/microservices",
+    "parentId": "skills",
+    "title": "Microservices",
+    "type": "info",
+    "level": "proficient",
+    "group": "Offensive & AppSec",
+    "related": [
+      "writing/interview-series/security-engineer-interview-questions-part-2"
+    ]
+  },
+  {
+    "id": "skills/soc-2",
+    "parentId": "skills",
+    "title": "SOC 2",
+    "type": "info",
+    "level": null,
+    "group": "GRC & Compliance",
+    "related": [
+      "experience/shyftlabs"
+    ]
+  },
+  {
+    "id": "skills/third-party-risk",
+    "parentId": "skills",
+    "title": "Third-party risk",
+    "type": "info",
+    "level": null,
+    "group": "GRC & Compliance",
+    "related": [
+      "experience/zeta"
+    ]
+  },
+  {
+    "id": "skills/threat-modelling",
+    "parentId": "skills",
+    "title": "Threat Modelling",
+    "type": "info",
+    "level": "proficient",
+    "group": "Offensive & AppSec",
+    "related": [
+      "experience/grab"
+    ]
+  },
+  {
+    "id": "skills/trivy",
+    "parentId": "skills",
+    "title": "Trivy",
+    "type": "info",
+    "level": null,
+    "group": "Cloud & DevSecOps",
+    "related": [
+      "experience/shyftlabs"
+    ]
+  },
+  {
+    "id": "skills/trufflehog",
+    "parentId": "skills",
+    "title": "TruffleHog",
+    "type": "info",
+    "level": null,
+    "group": "Cloud & DevSecOps",
+    "related": [
+      "experience/shyftlabs"
+    ]
+  },
+  {
+    "id": "skills/vendor-management",
+    "parentId": "skills",
+    "title": "Vendor management",
+    "type": "info",
+    "level": null,
+    "group": "GRC & Compliance",
+    "related": [
+      "experience/webengage"
+    ]
+  },
+  {
+    "id": "skills/agentic-ai-sec",
+    "parentId": "skills",
+    "title": "Agentic AI Sec",
+    "type": "info",
+    "level": "familiar",
+    "group": "Offensive & AppSec"
+  },
+  {
+    "id": "skills/c-cpp",
+    "parentId": "skills",
+    "title": "C / C++",
+    "type": "info",
+    "level": "proficient",
+    "group": "Languages & Systems"
+  },
+  {
+    "id": "skills/design-reviews",
+    "parentId": "skills",
+    "title": "Design Reviews",
+    "type": "info",
+    "level": "proficient",
+    "group": "Offensive & AppSec"
+  },
+  {
+    "id": "skills/graphql",
+    "parentId": "skills",
+    "title": "GraphQL",
+    "type": "info",
+    "level": "proficient",
+    "group": "Offensive & AppSec"
+  },
+  {
+    "id": "skills/java",
+    "parentId": "skills",
+    "title": "Java",
+    "type": "info",
+    "level": "proficient",
+    "group": "Languages & Systems"
+  },
+  {
+    "id": "skills/javascript",
+    "parentId": "skills",
+    "title": "JavaScript",
+    "type": "info",
+    "level": "familiar",
+    "group": "Languages & Systems"
+  },
+  {
+    "id": "skills/linux",
+    "parentId": "skills",
+    "title": "Linux",
+    "type": "info",
+    "level": "expert",
+    "group": "Languages & Systems"
+  },
+  {
+    "id": "skills/oauth-sso",
+    "parentId": "skills",
+    "title": "OAuth / SSO",
+    "type": "info",
+    "level": "expert",
+    "group": "Offensive & AppSec"
+  },
+  {
+    "id": "skills/other",
+    "parentId": "skills",
+    "title": "Other skills",
+    "type": "info"
+  }
+]

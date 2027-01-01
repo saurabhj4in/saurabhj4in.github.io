@@ -1,175 +1,126 @@
-import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type KeyboardEvent } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState, type KeyboardEvent } from 'react';
 import { Link, useLocation, useNavigate, useNavigationType, useParams } from 'react-router-dom';
 import { graph, site } from '../content';
 import type { FNode } from './graph';
-import { GAP, layout, type Placed } from './layout';
-import { usePanZoom, MAX, MIN, type View } from './usePanZoom';
+import { FULL_WIDTH, layout, type Placed } from './layout';
+import { usePanZoom, MAX, MIN } from './usePanZoom';
 import { useMediaQuery } from './hooks';
 import DetailPanel from '../components/DetailPanel';
 
 const ROOT = 'me';
-const nodeUrl = (id: string) => (id === ROOT ? '/' : `/n/${id}`);
-/** What must be open for a node to show (a category also opens itself). */
-const openFor = (id: string) => graph.path(id).filter((n) => n.type === 'category').map((n) => n.id);
-const inBranch = (id: string, top: string) => id === top || id.startsWith(`${top}/`);
+/** The root stands for "About". */
+const nodeUrl = (id: string) => (id === ROOT ? '/n/about' : `/n/${id}`);
+/** At most one branch is open: the one holding this node. */
+const openFor = (id: string) => {
+  const branch = graph.path(graph.anchor(id))[1];
+  return new Set(branch?.type === 'category' ? [ROOT, branch.id] : [ROOT]);
+};
 
-export default function FrameworkView({ matches }: { matches: string[] }) {
+export default function FrameworkView() {
   const splat = useParams()['*'] ?? '';
   const id = graph.byId.has(splat) ? splat : ROOT;
   const node = graph.byId.get(id)!;
-  const selected = splat && id !== ROOT ? id : null;
-  const panelNode = selected && node.type !== 'category' ? node : null;
+  const selected = id === ROOT ? null : id;
+  const current = selected ? graph.anchor(selected) : null; // the tree node that stands for it
+  const panelNode = selected && (node.type !== 'category' || node.panel) ? node : null;
 
   const navigate = useNavigate();
   const location = useLocation();
   const navType = useNavigationType();
   const mobile = useMediaQuery('(max-width: 767px)');
+  const sheet = useMediaQuery('(max-width: 1199px)');
   const touch = useMediaQuery('(pointer: coarse)');
-  const row = touch ? 50 : 38;
 
-  const [open, setOpen] = useState(() => new Set([ROOT, ...openFor(id)]));
+  const [open, setOpen] = useState(() => openFor(id));
   // Our own clicks set `open` themselves (state.keep). Links, search and Back rebuild it from the URL.
   useLayoutEffect(() => {
     if (navType !== 'POP' && location.state?.keep) return;
-    setOpen(new Set([ROOT, ...openFor(id)]));
+    setOpen(openFor(id));
   }, [location.key, location.pathname]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  const shownOpen = useMemo(
-    () => (matches.length ? new Set([...open, ...matches.flatMap((m) => graph.path(m).slice(0, -1).map((n) => n.id))]) : open),
-    [open, matches],
-  );
-  const placed = useMemo(() => layout(graph, shownOpen, row), [shownOpen, row]);
+  const placed = useMemo(() => layout(graph, open, touch ? 50 : 38), [open, touch]);
   const byId = useMemo(() => new Map(placed.map((p) => [p.node.id, p])), [placed]);
-  const onPath = useMemo(
-    () => new Set([...(selected ? [selected] : []), ...matches].flatMap((m) => graph.path(m).map((n) => n.id))),
-    [selected, matches],
-  );
+  const onPath = useMemo(() => new Set(current ? graph.path(current).map((n) => n.id) : []), [current]);
+  const openBranch = [...open].find((o) => o !== ROOT);
 
   const canvas = useRef<HTMLDivElement>(null);
   const items = useRef(new Map<string, HTMLElement>());
-  const { view, setView, dragging, handlers, zoom } = usePanZoom(canvas, !mobile);
   const [size, setSize] = useState({ w: 0, h: 0 });
-  const [focusId, setFocusId] = useState(id);
-  const [hover, setHover] = useState<string | null>(null);
-  const [overview, setOverview] = useState(true);
-  const tabId = byId.has(focusId) ? focusId : ROOT;
-
-  useEffect(() => { setFocusId(id); setHover(null); }, [id]);
-  useEffect(() => {
-    document.title = id === ROOT ? `${site.name} — ${site.role}` : `${node.title} — ${site.name}`;
-  }, [id, node.title]);
 
   useEffect(() => {
-    const el = canvas.current;
-    if (!el) return;
+    const el = canvas.current!;
     const observer = new ResizeObserver(() => setSize({ w: el.clientWidth, h: el.clientHeight }));
     observer.observe(el);
     return () => observer.disconnect();
-  }, [mobile]);
+  }, []);
 
-  /** Shift the view so these boxes are on screen, clear of an overlaid panel. */
-  const reveal = useCallback((v: View, boxes: Placed[]): View => {
-    const el = canvas.current;
-    if (!el || !boxes.length) return v;
-    const overlay = panelNode ? window.innerWidth < 1200 ? el.clientHeight * 0.5 : 0 : 0;
-    const right = el.clientWidth - 16;
-    const bottom = el.clientHeight - overlay - 56;
-    const l = Math.min(...boxes.map((b) => b.x)) * v.k + v.x;
-    const r = Math.max(...boxes.map((b) => b.x + b.w)) * v.k + v.x;
-    const t = Math.min(...boxes.map((b) => b.y - 18)) * v.k + v.y;
-    const b = Math.max(...boxes.map((b) => b.y + 18)) * v.k + v.y;
-    const dx = r > right ? Math.max(right - r, Math.min(0, 16 - l)) : l < 16 ? 16 - l : 0;
-    const dy = b > bottom ? Math.max(bottom - b, Math.min(0, 16 - t)) : t < 16 ? 16 - t : 0;
-    return { ...v, x: v.x + dx, y: v.y + dy };
-  }, [panelNode]);
+  // Everything visible, root as near the middle as that allows.
+  const auto = useMemo(() => {
+    if (!size.h) return { x: 24, y: 0, k: 1 };
+    const covered = panelNode && sheet ? size.h * 0.5 : 0;
+    const top = Math.min(...placed.map((p) => p.y)) - 20;
+    const bottom = Math.max(...placed.map((p) => p.y)) + 20;
+    const inset = sheet ? 44 : 0; // the zoom buttons sit top right below 1200px
+    const height = size.h - covered - 16 - inset;
+    const k = Math.min(1, (size.w - 32) / FULL_WIDTH, height / (bottom - top));
+    const centred = height / 2 - byId.get(ROOT)!.y * k;
+    const y = Math.min(Math.max(centred, 8 - top * k), height + 8 - bottom * k);
+    return { k, x: Math.max(16, (size.w - FULL_WIDTH * k) / 2), y: y + inset };
+  }, [size, placed, byId, panelNode, sheet]);
+  const { view, fit, dragging, handlers, zoom } = usePanZoom(canvas, !mobile, auto);
+  // A new branch or node gets a fresh fit; panning is only ever temporary.
+  useEffect(fit, [open, id]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  // Keep the node you acted on where it is, then bring its children (or itself) into view.
-  const previous = useRef<{ id: string; y: number } | null>(null);
-  const anchor = useRef(id);
-  const touched = useRef(false); // until the visitor acts, keep the root centred as the canvas settles
-  // Crossing the phone breakpoint changes the whole canvas, so place the tree afresh.
-  useLayoutEffect(() => { touched.current = false; previous.current = null; }, [mobile]);
-  useLayoutEffect(() => {
-    const el = canvas.current;
-    if (mobile || !el || !size.h) return;
-    const root = byId.get(ROOT)!;
-    const focus = byId.get(anchor.current) ?? byId.get(id) ?? root;
-    const targets = matches.length
-      ? matches.flatMap((m) => byId.get(m) ?? [])
-      : [...placed.filter((p) => p.node.parentId === id && id !== ROOT), ...(byId.has(id) ? [byId.get(id)!] : [])];
-    const before = previous.current;
-    setView((v) => {
-      if (!touched.current) return reveal({ k: 1, x: Math.max(24, (el.clientWidth - 720) / 2), y: el.clientHeight / (panelNode && window.innerWidth < 1200 ? 4 : 2) - root.y }, targets);
-      const held = before && before.id === focus.node.id ? { ...v, y: v.y + (before.y - focus.y) * v.k } : v;
-      return reveal(held, targets);
-    });
-    previous.current = { id: focus.node.id, y: focus.y };
-  }, [placed, size, id, mobile, matches, reveal, setView, byId, panelNode]);
-
-  // On phones the list scrolls, so follow a node opened from search, a link or the address bar.
+  const [focusId, setFocusId] = useState(current ?? ROOT);
+  const tabId = byId.has(focusId) ? focusId : ROOT;
+  useEffect(() => { setFocusId(current ?? ROOT); }, [current]);
   useEffect(() => {
-    if (mobile && id !== ROOT) items.current.get(id)?.scrollIntoView({ block: 'nearest' });
-  }, [id, mobile, placed]);
+    document.title = id === ROOT ? `${site.name} — ${site.role}` : `${node.title} — ${site.name}`;
+    // On phones the list scrolls, so follow a node opened from search, a link or the address bar.
+    if (mobile && current) items.current.get(current)?.scrollIntoView({ block: 'nearest' });
+  }, [id, node.title, current, mobile, placed]);
 
-  /** Remember where a node is before the layout changes under it. */
-  const hold = (nodeId: string) => {
-    anchor.current = nodeId;
-    const p = byId.get(nodeId);
-    if (p) previous.current = { id: nodeId, y: p.y };
-  };
-
-  const go = (to: string, replace = false) => navigate(nodeUrl(to), { replace, state: { keep: true } });
+  const go = (to: string, replace = false) => navigate(to, { replace, state: { keep: true } });
 
   const toggle = (n: FNode) => {
-    hold(n.id);
-    const next = new Set(open);
-    if (n.id !== ROOT && next.has(n.id)) {
-      for (const o of open) if (inBranch(o, n.id)) next.delete(o);
-    } else {
-      // one branch at a time: close the siblings
-      for (const s of graph.children(n.parentId ?? '')) for (const o of open) if (s.id !== n.id && inBranch(o, s.id)) next.delete(o);
-      next.add(n.id);
-    }
-    setOpen(next);
-    go(n.id, true);
+    const closing = open.has(n.id);
+    setOpen(new Set(closing ? [ROOT] : [ROOT, n.id]));
+    go(closing ? '/' : nodeUrl(n.id), true);
   };
 
   const activate = (n: FNode) => {
-    if (n.type === 'category') return toggle(n);
-    hold(n.id);
-    go(n.id);
+    if (n.id !== ROOT && n.type === 'category') return toggle(n);
+    go(nodeUrl(n.id));
   };
 
   const focusNode = (nodeId: string) => {
     setFocusId(nodeId);
+    fit();
     items.current.get(nodeId)?.focus({ preventScroll: !mobile });
-    const p = byId.get(nodeId);
-    if (p && !mobile) setView((v) => reveal(v, [p]));
   };
 
   const close = () => {
     if (!panelNode) return;
-    const back = panelNode.id;
-    hold(back);
-    go(panelNode.parentId!);
+    const back = graph.anchor(panelNode.id);
+    go('/');
     requestAnimationFrame(() => focusNode(back));
   };
 
   const onKeyDown = (e: KeyboardEvent, p: Placed, index: number) => {
     const n = p.node;
-    const isOpen = shownOpen.has(n.id);
+    const branch = n.type === 'category' && n.id !== ROOT;
+    const isOpen = open.has(n.id);
     const move: Record<string, () => void> = {
       ArrowDown: () => placed[index + 1] && focusNode(placed[index + 1].node.id),
       ArrowUp: () => placed[index - 1] && focusNode(placed[index - 1].node.id),
       Home: () => focusNode(ROOT),
       End: () => focusNode(placed[placed.length - 1].node.id),
       ArrowRight: () => {
-        if (n.type !== 'category') return;
-        if (!isOpen) toggle(n);
+        if (branch && !isOpen) toggle(n);
         else if (placed[index + 1]?.node.parentId === n.id) focusNode(placed[index + 1].node.id);
       },
       ArrowLeft: () => {
-        if (n.type === 'category' && isOpen && n.id !== ROOT) toggle(n);
+        if (branch && isOpen) toggle(n);
         else if (n.parentId) focusNode(n.parentId);
       },
       ' ': () => (e.currentTarget as HTMLElement).click(),
@@ -186,56 +137,28 @@ export default function FrameworkView({ matches }: { matches: string[] }) {
     return () => window.removeEventListener('keydown', onKey);
   });
 
-  const fit = () => {
-    const el = canvas.current!;
-    const width = Math.max(...placed.map((p) => p.x + p.w));
-    const top = Math.min(...placed.map((p) => p.y)) - 18;
-    const height = Math.max(...placed.map((p) => p.y)) + 18 - top;
-    const k = Math.min(MAX, Math.max(MIN, Math.min((el.clientWidth - 48) / width, (el.clientHeight - 90) / height)));
-    setView({ k, x: Math.max(24, (el.clientWidth - width * k) / 2), y: Math.max(16, (el.clientHeight - 60 - height * k) / 2) - top * k });
-  };
-  const reset = (next: string[]) => {
-    anchor.current = ROOT;
-    touched.current = false;
-    previous.current = null;
-    setOpen(new Set(next));
-    go(ROOT, true);
-    setSize((s) => ({ ...s }));
-  };
+  const reset = () => { setOpen(new Set([ROOT])); go('/', true); fit(); };
   const fullscreen = () => (document.fullscreenElement ? document.exitFullscreen() : canvas.current?.closest('.framework')?.requestFullscreen());
-
-  const hovered = hover && hover !== selected ? byId.get(hover) : undefined;
-  const preview = hovered && (hovered.node.description ?? hovered.node.body?.[0]
-    ?? (hovered.node.type === 'category' ? `${graph.children(hovered.node.id).length} items` : 'Select for details'));
+  const trail = current ? graph.path(current) : [];
 
   return (
     <div className="framework">
-      <nav className="crumbs" aria-label="Breadcrumb">
-        <ol>{graph.path(id).map((n) => (
-          <li key={n.id}>{n.id === id
-            ? <span aria-current="page">{n.title}</span>
-            : <Link to={nodeUrl(n.id)}>{n.title}</Link>}</li>
-        ))}</ol>
-      </nav>
-
-      <div className={`stage${panelNode ? ' with-panel' : ''}`}
-        onPointerDownCapture={(e) => { if (!(e.target as Element).closest('.tools')) touched.current = true; }}
-        onWheelCapture={() => { touched.current = true; }}
-        onKeyDownCapture={() => { touched.current = true; }}>
+      <div className={`stage${panelNode ? ' with-panel' : ''}`}>
         <div
           ref={canvas}
           className={`canvas${dragging ? ' dragging' : ''}`}
-          style={mobile ? undefined : { backgroundPosition: `${view.x}px ${view.y}px` }}
           onScroll={(e) => { if (!mobile) e.currentTarget.scrollTo(0, 0); }}
+          style={mobile ? undefined : { backgroundPosition: `${view.x}px ${view.y}px` }}
           {...handlers}
         >
-          {overview && id === ROOT && (
-            <aside className="overview no-pan">
-              <button className="x" onClick={() => setOverview(false)} aria-label="Dismiss overview">✕</button>
-              <strong>Recruiter overview</strong>
-              {site.overview.map((line) => <span key={line}>{line}</span>)}
-              <Link to="/profile">Open profile view →</Link>
-            </aside>
+          {trail.length > 2 && (
+            <nav className="crumbs no-pan" aria-label="Breadcrumb">
+              <ol>{trail.slice(1).map((n, i) => (
+                <li key={n.id}>{i === trail.length - 2
+                  ? <span aria-current="page">{n.title}</span>
+                  : <Link to={nodeUrl(n.id)}>{n.title}</Link>}</li>
+              ))}</ol>
+            </nav>
           )}
 
           <div className="world" style={mobile ? undefined : { transform: `translate(${view.x}px, ${view.y}px) scale(${view.k})` }}>
@@ -245,8 +168,9 @@ export default function FrameworkView({ matches }: { matches: string[] }) {
                   const parent = p.node.parentId ? byId.get(p.node.parentId) : undefined;
                   if (!parent) return null;
                   const x1 = parent.x + parent.w;
-                  const mid = x1 + GAP / 2;
-                  const d = `M${x1} ${parent.y}C${mid} ${parent.y} ${mid} ${p.y} ${p.x} ${p.y}`;
+                  const x2 = p.x;
+                  const mid = (x1 + x2) / 2;
+                  const d = `M${x1} ${parent.y}C${mid} ${parent.y} ${mid} ${p.y} ${x2} ${p.y}`;
                   return <path key={p.node.id} d={d} style={{ d: `path("${d}")` } as object} className={onPath.has(p.node.id) ? 'on' : ''} />;
                 })}
               </svg>
@@ -254,34 +178,37 @@ export default function FrameworkView({ matches }: { matches: string[] }) {
             <div role="tree" aria-label="Professional framework">
               {placed.map((p, index) => {
                 const n = p.node;
-                const category = n.type === 'category';
-                const isOpen = shownOpen.has(n.id);
+                const root = n.id === ROOT;
+                const branch = n.type === 'category' && !root;
+                const evidence = n.level !== undefined ? graph.related(n.id).length : 0;
+                const faded = openBranch && !root && p.depth === 1 && n.id !== openBranch;
                 const props = {
                   role: 'treeitem',
                   'aria-level': p.depth + 1,
                   'aria-posinset': p.pos,
                   'aria-setsize': p.size,
-                  'aria-expanded': category ? isOpen : undefined,
-                  'aria-selected': n.id === selected,
-                  'aria-describedby': hover === n.id && hovered ? 'preview' : undefined,
+                  'aria-expanded': branch ? open.has(n.id) : undefined,
+                  'aria-selected': root ? id === 'about' : n.id === current,
                   tabIndex: n.id === tabId ? 0 : -1,
+                  title: n.title,
                   ref: (el: HTMLElement | null) => { if (el) items.current.set(n.id, el); else items.current.delete(n.id); },
-                  className: `node ${n.type} b-${graph.branch(n.id)}${n.id === ROOT ? ' root' : ''}${n.id === selected ? ' selected' : ''}${onPath.has(n.id) ? ' on' : ''}${matches.includes(n.id) ? ' hit' : ''}`,
+                  className: `node b-${graph.branch(n.id)}${root ? ' root' : ''}${branch ? ' branch' : ''}${n.type === 'external' ? ' external' : ''}${onPath.has(n.id) ? ' on' : ''}${n.id === current ? ' selected' : ''}${faded ? ' faded' : ''}`,
                   style: mobile
-                    ? { paddingLeft: 14 + p.depth * 16 }
+                    ? { marginLeft: 12 + p.depth * 18 }
                     : { width: p.w, transform: `translate(${p.x}px, ${p.y}px) translateY(-50%)` },
                   onKeyDown: (e: KeyboardEvent) => onKeyDown(e, p, index),
-                  onFocus: () => { setFocusId(n.id); setHover(n.id); },
-                  onBlur: () => setHover(null),
-                  onMouseEnter: () => setHover(n.id),
-                  onMouseLeave: () => setHover(null),
+                  onFocus: () => setFocusId(n.id),
                 };
                 const label = (
                   <>
-                    <span className="label" title={n.title}>{n.title}</span>
-                    {category && n.id !== ROOT && <span className="toggle" aria-hidden="true">{isOpen ? '−' : '+'}</span>}
-                    {n.type === 'info' && <span className="dot" aria-hidden="true" />}
-                    {n.type === 'external' && <><span aria-hidden="true">↗</span><span className="sr-only">(opens in a new tab)</span></>}
+                    <span className="label">
+                      {n.short ?? n.title}
+                      {root && <small>{n.subtitle}</small>}
+                    </span>
+                    {evidence > 0 && <span className="count">{evidence}<span className="sr-only"> pieces of evidence</span></span>}
+                    {n.type === 'external' && <><span className="out" aria-hidden="true">↗</span><span className="sr-only">(opens in a new tab)</span></>}
+                    {branch && <span className="toggle" aria-hidden="true">{open.has(n.id) ? '−' : '+'}</span>}
+                    {n.type === 'info' && !root && <span className="dot" aria-hidden="true" />}
                   </>
                 );
                 return n.type === 'external' ? (
@@ -292,31 +219,15 @@ export default function FrameworkView({ matches }: { matches: string[] }) {
               })}
             </div>
           </div>
-
-          {!mobile && hovered && (
-            <div id="preview" role="tooltip" className="preview" style={{ left: view.x + hovered.x * view.k, top: view.y + (hovered.y + 20) * view.k }}>
-              <strong>{hovered.node.title}</strong>
-              <span>{preview}</span>
-            </div>
-          )}
         </div>
 
-        <div className="tools" role="toolbar" aria-label="View controls">
-          {!mobile && <>
+        {!mobile && (
+          <div className="tools" role="toolbar" aria-label="View controls">
             <button onClick={() => zoom(1.2)} disabled={view.k >= MAX} aria-label="Zoom in">+</button>
             <button onClick={() => zoom(1 / 1.2)} disabled={view.k <= MIN} aria-label="Zoom out">−</button>
             <button onClick={fit}>Fit</button>
-          </>}
-          <button onClick={() => reset([ROOT])}>Reset</button>
-          <button onClick={() => reset([ROOT, ...graph.children(ROOT).map((n) => n.id)])}>Expand 2 levels</button>
-          <button onClick={() => reset([])}>Collapse</button>
-          {!mobile && <button onClick={fullscreen} aria-label="Toggle fullscreen">⛶</button>}
-        </div>
-        {!mobile && (
-          <div className="legend">
-            <span><i className="k category" />Category (expands)</span>
-            <span><i className="k info" />Details •</span>
-            <span><i className="k external" />External ↗</span>
+            <button onClick={reset}>Reset</button>
+            <button onClick={fullscreen} aria-label="Toggle fullscreen">⛶</button>
           </div>
         )}
 

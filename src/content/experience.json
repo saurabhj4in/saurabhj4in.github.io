@@ -9,307 +9,83 @@
     "id": "experience/shyftlabs",
     "parentId": "experience",
     "title": "ShyftLabs",
-    "type": "category",
+    "type": "info",
     "meta": [
       "Security Engineer",
       "March 2025 - Present",
       "Noida, India"
-    ]
-  },
-  {
-    "id": "experience/shyftlabs/pentesting-code-review",
-    "parentId": "experience/shyftlabs",
-    "title": "Pentesting & code review",
-    "type": "info",
-    "body": [
-      "Conducting pentests across web applications, APIs, AI platforms and LLMs, performing secure code reviews and driving remediation with Engineering and DevOps teams."
     ],
-    "meta": [
-      "Security Engineer, ShyftLabs",
-      "March 2025 - Present",
-      "Noida, India"
-    ]
-  },
-  {
-    "id": "experience/shyftlabs/cloud-security",
-    "parentId": "experience/shyftlabs",
-    "title": "Cloud security",
-    "type": "info",
     "body": [
-      "Managing cloud security across AWS, GCP, Kubernetes and containers, ensuring SLA compliance, scan optimisation and security tooling cost reduction."
-    ],
-    "meta": [
-      "Security Engineer, ShyftLabs",
-      "March 2025 - Present",
-      "Noida, India"
-    ]
-  },
-  {
-    "id": "experience/shyftlabs/ci-cd-security",
-    "parentId": "experience/shyftlabs",
-    "title": "CI/CD security",
-    "type": "info",
-    "body": [
-      "Strengthening CI/CD security through custom GitHub Actions workflows, integrating Trivy, TruffleHog, PR governance and self-merge protection for every pull request."
-    ],
-    "meta": [
-      "Security Engineer, ShyftLabs",
-      "March 2025 - Present",
-      "Noida, India"
-    ]
-  },
-  {
-    "id": "experience/shyftlabs/supply-chain-security",
-    "parentId": "experience/shyftlabs",
-    "title": "Supply chain security",
-    "type": "info",
-    "body": [
-      "Driving DevSecOps and software supply chain security through EOL dependency remediation, resource tagging and ownership governance."
-    ],
-    "meta": [
-      "Security Engineer, ShyftLabs",
-      "March 2025 - Present",
-      "Noida, India"
-    ]
-  },
-  {
-    "id": "experience/shyftlabs/soc-2-iso-27001",
-    "parentId": "experience/shyftlabs",
-    "title": "SOC 2 & ISO 27001",
-    "type": "info",
-    "body": [
+      "Conducting pentests across web applications, APIs, AI platforms and LLMs, performing secure code reviews and driving remediation with Engineering and DevOps teams.",
+      "Managing cloud security across AWS, GCP, Kubernetes and containers, ensuring SLA compliance, scan optimisation and security tooling cost reduction.",
+      "Strengthening CI/CD security through custom GitHub Actions workflows, integrating Trivy, TruffleHog, PR governance and self-merge protection for every pull request.",
+      "Driving DevSecOps and software supply chain security through EOL dependency remediation, resource tagging and ownership governance.",
       "Leading enterprise-wide SOC 2 and ISO 27001 compliance, overseeing policies, controls, audits, security awareness and Trust Centres, while building an in-house GRC automation platform (coming soon)."
-    ],
-    "meta": [
-      "Security Engineer, ShyftLabs",
-      "March 2025 - Present",
-      "Noida, India"
     ]
   },
   {
     "id": "experience/webengage",
     "parentId": "experience",
     "title": "WebEngage",
-    "type": "category",
+    "type": "info",
     "meta": [
       "Security Engineer",
       "April 2024 - March 2025",
       "Gurugram, India"
-    ]
-  },
-  {
-    "id": "experience/webengage/vapt-red-teaming",
-    "parentId": "experience/webengage",
-    "title": "VAPT & red teaming",
-    "type": "info",
-    "body": [
-      "Conducted VAPT, Red Teaming, and Code Review for various platforms."
     ],
-    "meta": [
-      "Security Engineer, WebEngage",
-      "April 2024 - March 2025",
-      "Gurugram, India"
-    ]
-  },
-  {
-    "id": "experience/webengage/bug-bounty-vendors",
-    "parentId": "experience/webengage",
-    "title": "Bug bounty & vendors",
-    "type": "info",
     "body": [
-      "Handled internal bug bounty and external vendor management."
-    ],
-    "meta": [
-      "Security Engineer, WebEngage",
-      "April 2024 - March 2025",
-      "Gurugram, India"
-    ]
-  },
-  {
-    "id": "experience/webengage/iso-27001-capa",
-    "parentId": "experience/webengage",
-    "title": "ISO 27001 & CAPA",
-    "type": "info",
-    "body": [
+      "Conducted VAPT, Red Teaming, and Code Review for various platforms.",
+      "Handled internal bug bounty and external vendor management.",
       "Led ISO 27001 compliance and CAPA point resolutions."
-    ],
-    "meta": [
-      "Security Engineer, WebEngage",
-      "April 2024 - March 2025",
-      "Gurugram, India"
     ]
   },
   {
     "id": "experience/grab",
     "parentId": "experience",
     "title": "Grab",
-    "type": "category",
+    "type": "info",
     "meta": [
       "Security Engineer",
       "Feb 2022 - April 2024",
       "Bangalore, India"
-    ]
-  },
-  {
-    "id": "experience/grab/vapt-threat-modelling",
-    "parentId": "experience/grab",
-    "title": "VAPT & threat modelling",
-    "type": "info",
-    "body": [
-      "Partnered with multiple tech-families for VAPT, SCR, SAST, Threat Modelling for Mobile and Web Applications, APIs, providing code level remedies to mitigate the identified vulnerabilities."
     ],
-    "meta": [
-      "Security Engineer, Grab",
-      "Feb 2022 - April 2024",
-      "Bangalore, India"
-    ]
-  },
-  {
-    "id": "experience/grab/bug-bounty-programme",
-    "parentId": "experience/grab",
-    "title": "Bug bounty programme",
-    "type": "info",
     "body": [
-      "Managed Bug Bounty Program and performed ticket handling, saving 1000+ man hours with delivering Annual Report to higher management for identified vulnerabilities & their closures."
-    ],
-    "meta": [
-      "Security Engineer, Grab",
-      "Feb 2022 - April 2024",
-      "Bangalore, India"
-    ]
-  },
-  {
-    "id": "experience/grab/certificate-management",
-    "parentId": "experience/grab",
-    "title": "Certificate management",
-    "type": "info",
-    "body": [
+      "Partnered with multiple tech-families for VAPT, SCR, SAST, Threat Modelling for Mobile and Web Applications, APIs, providing code level remedies to mitigate the identified vulnerabilities.",
+      "Managed Bug Bounty Program and performed ticket handling, saving 1000+ man hours with delivering Annual Report to higher management for identified vulnerabilities & their closures.",
       "Handling Certificate Management via Mastercard Portal for timely renewal of certificates."
-    ],
-    "meta": [
-      "Security Engineer, Grab",
-      "Feb 2022 - April 2024",
-      "Bangalore, India"
     ]
   },
   {
     "id": "experience/zeta",
     "parentId": "experience",
     "title": "Zeta",
-    "type": "category",
+    "type": "info",
     "meta": [
       "Information Security Engineer",
       "June 2021 - Feb 2022",
       "Bangalore, India"
-    ]
-  },
-  {
-    "id": "experience/zeta/cross-team-security",
-    "parentId": "experience/zeta",
-    "title": "Cross-team security",
-    "type": "info",
-    "body": [
-      "Cross Functional Team engagement to address security requirements."
     ],
-    "meta": [
-      "Information Security Engineer, Zeta",
-      "June 2021 - Feb 2022",
-      "Bangalore, India"
-    ]
-  },
-  {
-    "id": "experience/zeta/vapt-workflows",
-    "parentId": "experience/zeta",
-    "title": "VAPT workflows",
-    "type": "info",
     "body": [
-      "Developed workflows, articulated confluence pages, enhanced checklists to streamline VAPT processes."
-    ],
-    "meta": [
-      "Information Security Engineer, Zeta",
-      "June 2021 - Feb 2022",
-      "Bangalore, India"
-    ]
-  },
-  {
-    "id": "experience/zeta/iso-27001-third-party-risk",
-    "parentId": "experience/zeta",
-    "title": "ISO 27001 & third-party risk",
-    "type": "info",
-    "body": [
+      "Cross Functional Team engagement to address security requirements.",
+      "Developed workflows, articulated confluence pages, enhanced checklists to streamline VAPT processes.",
       "Collaborated with the compliance team to uphold ISO 27001 standards and conducted third-party risk assessments."
-    ],
-    "meta": [
-      "Information Security Engineer, Zeta",
-      "June 2021 - Feb 2022",
-      "Bangalore, India"
     ]
   },
   {
     "id": "experience/safe-security",
     "parentId": "experience",
     "title": "Safe Security",
-    "type": "category",
+    "type": "info",
     "meta": [
       "Security Analyst",
       "Jan 2019 - June 2021",
       "Delhi, India"
-    ]
-  },
-  {
-    "id": "experience/safe-security/testing-red-teaming",
-    "parentId": "experience/safe-security",
-    "title": "Testing & red teaming",
-    "type": "info",
-    "body": [
-      "Conducted VAPT, DAST, SAST and Red Teaming activities testing on Mobile & Web Apps, APIs, Networks, and Servers"
     ],
-    "meta": [
-      "Security Analyst, Safe Security",
-      "Jan 2019 - June 2021",
-      "Delhi, India"
-    ]
-  },
-  {
-    "id": "experience/safe-security/pentest-control-list",
-    "parentId": "experience/safe-security",
-    "title": "Pentest control list",
-    "type": "info",
     "body": [
-      "Enhanced the Unified Control List (Pentest Checklist) by integrating & updating pentest controls, leveraging the MITRE ATT&CK framework."
-    ],
-    "meta": [
-      "Security Analyst, Safe Security",
-      "Jan 2019 - June 2021",
-      "Delhi, India"
-    ]
-  },
-  {
-    "id": "experience/safe-security/automation",
-    "parentId": "experience/safe-security",
-    "title": "Automation",
-    "type": "info",
-    "body": [
-      "Automated redundant tasks and simulating attack scenarios using Python & Shell scripting."
-    ],
-    "meta": [
-      "Security Analyst, Safe Security",
-      "Jan 2019 - June 2021",
-      "Delhi, India"
-    ]
-  },
-  {
-    "id": "experience/safe-security/training-dashboards",
-    "parentId": "experience/safe-security",
-    "title": "Training dashboards",
-    "type": "info",
-    "body": [
+      "Conducted VAPT, DAST, SAST and Red Teaming activities testing on Mobile & Web Apps, APIs, Networks, and Servers",
+      "Enhanced the Unified Control List (Pentest Checklist) by integrating & updating pentest controls, leveraging the MITRE ATT&CK framework.",
+      "Automated redundant tasks and simulating attack scenarios using Python & Shell scripting.",
       "Designed Trello Dashboards for technical training for new joinees."
-    ],
-    "meta": [
-      "Security Analyst, Safe Security",
-      "Jan 2019 - June 2021",
-      "Delhi, India"
     ]
   }
 ]
