@@ -77,7 +77,7 @@ const Header = () => {
         ? 'bg-white/95 dark:bg-gray-900/95 backdrop-blur-md border-b border-gray-200 dark:border-gray-700' 
         : 'bg-transparent'
     }`}>
-      <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <nav className="max-w-[96rem] mx-auto px-4 sm:px-6 lg:px-10">
         <div className="flex justify-between items-center h-16">
       
         <div className="flex-shrink-0 flex items-center space-x-2">
