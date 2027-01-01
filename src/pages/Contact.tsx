@@ -165,11 +165,6 @@ const Contact = () => {
               <p className="text-blue-100 mb-4">
                 Let's discuss how we can secure your digital assets together.
               </p>
-              <div className="flex space-x-2">
-                <div className="w-2 h-2 bg-white rounded-full animate-bounce"></div>
-                <div className="w-2 h-2 bg-white rounded-full animate-bounce" style={{ animationDelay: '0.1s' }}></div>
-                <div className="w-2 h-2 bg-white rounded-full animate-bounce" style={{ animationDelay: '0.2s' }}></div>
-              </div>
             </div>
           </div>
 
