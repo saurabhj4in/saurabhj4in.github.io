@@ -21,8 +21,15 @@ function App() {
       <Router>
         <ScrollToTop />
         <div className="min-h-screen bg-white dark:bg-gray-900 transition-colors duration-300">
+          <button
+            type="button"
+            onClick={() => document.getElementById('main')?.focus()}
+            className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-blue-600 focus:px-4 focus:py-2 focus:text-white"
+          >
+            Skip to content
+          </button>
           <Header />
-          <main>
+          <main id="main" tabIndex={-1}>
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/blog" element={<Blog />} />

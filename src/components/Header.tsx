@@ -48,6 +48,15 @@ const Header = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, [location.pathname]);
 
+  useEffect(() => {
+    if (!isMenuOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setIsMenuOpen(false);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [isMenuOpen]);
+
   const goToSection = (href: string) => {
     setIsMenuOpen(false);
     const id = href.substring(1);
@@ -56,7 +65,9 @@ const Header = () => {
   };
 
   const isActiveLink = (item: { href: string; isRoute: boolean }) => {
-    if (item.isRoute) {
+    if (item.href === '/') {
+      return location.pathname === '/' && activeSection === 'home';
+    } else if (item.isRoute) {
       return location.pathname === item.href;
     } else {
       return location.pathname === '/' && activeSection === item.href.substring(1);
@@ -65,7 +76,7 @@ const Header = () => {
 
   return (
     <header className={`fixed top-0 w-full z-50 transition-all duration-300 ${
-      isScrolled 
+      isScrolled || isMenuOpen
         ? 'bg-white/95 dark:bg-gray-900/95 backdrop-blur-md shadow-lg border-b border-gray-200 dark:border-gray-700' 
         : 'bg-transparent'
     }`}>
@@ -84,7 +95,7 @@ const Header = () => {
         </div>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:block">
+          <div className="hidden lg:block">
             <div className="ml-10 flex items-baseline space-x-8">
               {navItems.map((item) => (
                 item.isRoute ? (
@@ -126,11 +137,12 @@ const Header = () => {
               {isDark ? <Sun size={20} /> : <Moon size={20} />}
             </button>
 
-            <div className="md:hidden">
+            <div className="lg:hidden">
               <button
                 onClick={() => setIsMenuOpen(!isMenuOpen)}
                 className="p-2 rounded-lg bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors duration-200"
                 aria-label="Toggle menu"
+                aria-expanded={isMenuOpen}
               >
                 {isMenuOpen ? <X size={20} /> : <Menu size={20} />}
               </button>
@@ -140,8 +152,8 @@ const Header = () => {
 
         {/* Mobile Navigation */}
         {isMenuOpen && (
-          <div className="md:hidden">
-            <div className="px-2 pt-2 pb-3 space-y-1 bg-white dark:bg-gray-900 border-t border-gray-200 dark:border-gray-700">
+          <div className="lg:hidden">
+            <div className="h-[calc(100vh-4rem)] overflow-y-auto overscroll-contain px-2 pt-2 pb-3 space-y-1 bg-white dark:bg-gray-900 border-t border-gray-200 dark:border-gray-700">
               {navItems.map((item) => (
                 item.isRoute ? (
                   <Link

@@ -1,12 +1,12 @@
-import { Shield, Award, Users, TrendingUp } from 'lucide-react';
+import { Shield, Award, BookOpen, TrendingUp } from 'lucide-react';
 import CountUp from './CountUp';
 
 const About = () => {
   const stats = [
     { icon: TrendingUp, number: 7, suffix: '+', label: 'Years of Experience' },
-    { icon: Shield, number: 450, suffix: '+', label: 'Penetration Testing Projects' },
-    { icon: Award, number: 7, suffix: '', label: 'Certifications' },
-    { icon: Users, number: 50, suffix: '+', label: 'Companies Secured' },
+    { icon: Shield, number: 1000, suffix: '+', label: 'Man-hours Saved at Grab' },
+    { icon: Award, number: 6, suffix: '', label: 'Certifications' },
+    { icon: BookOpen, number: 17, suffix: '', label: 'Security Articles' },
   ];
 
   return (

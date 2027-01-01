@@ -41,13 +41,6 @@ const Certifications = () => {
       image: 'https://images.credly.com/size/220x220/images/fc1352af-87fa-4947-ba54-398a0e63322e/security-compliance-and-identity-fundamentals-600x600.png',
       url: 'https://www.credly.com/badges/9f726062-e942-4115-8183-778923cea9f7',
       description: 'Microsoft Security, Compliance, & Identity Fundamentals'
-    },
-    {
-      name: 'Information Disclosure',
-      id: 'YWH-PGM10866-510',
-      image: 'https://images.credly.com/size/220x220/images/a29fb5c5-0875-497f-97f7-ec444ce289f3/image.png',
-      url: 'https://www.credly.com/badges/528217a3-b2f4-4523-8132-aca87c704f19',
-      description: 'GovTech Singapore'
     }
   ];
 
@@ -80,6 +73,18 @@ const Certifications = () => {
           ))}
         </ul>
       </div>
+
+      <p className="mt-8 px-4 text-center text-sm text-gray-600 dark:text-gray-300">
+        Recognition:{' '}
+        <a
+          href="https://www.credly.com/badges/528217a3-b2f4-4523-8132-aca87c704f19"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-blue-700 dark:text-blue-300 underline"
+        >
+          Information Disclosure badge, GovTech Singapore bug bounty
+        </a>
+      </p>
     </section>
   );
 };
