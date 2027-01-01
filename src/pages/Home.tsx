@@ -2,8 +2,7 @@ import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import { scrollToSection } from '../utils/scrollToSection';
 import About from '../components/About';
-import Projects from '../components/Projects';
-import Certifications from '../components/Certifications';
+import Showcase from '../components/Showcase';
 import Skills from '../components/Skills';
 import Experience from '../components/Experience';
 
@@ -19,8 +18,7 @@ const Home = () => {
   return (
     <>
       <About />
-      <Projects />
-      <Certifications />
+      <Showcase />
       <Skills />
       <Experience />
     </>

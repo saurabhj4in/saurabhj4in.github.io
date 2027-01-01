@@ -43,8 +43,7 @@ const Footer = () => {
   const linkClass = 'py-1.5 text-sm text-gray-300 hover:text-white hover:underline';
   const sections = [
     ['about', 'About'],
-    ['projects', 'Projects'],
-    ['certifications', 'Certifications'],
+    ['projects', 'Projects & Certs'],
     ['skills', 'Skills'],
     ['experience', 'Experience'],
   ];

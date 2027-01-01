@@ -14,8 +14,7 @@ const Header = () => {
 
   const navItems = [
     { href: '#about', label: 'About', isRoute: false },
-    { href: '#projects', label: 'Projects', isRoute: false },
-    { href: '#certifications', label: 'Certifications', isRoute: false },
+    { href: '#projects', label: 'Projects & Certs', isRoute: false },
     { href: '#skills', label: 'Skills', isRoute: false },
     { href: '#experience', label: 'Experience', isRoute: false },
     { href: '/blog', label: 'Blog', isRoute: true },
@@ -28,7 +27,7 @@ const Header = () => {
       
       // Update active section only on home page
       if (location.pathname === '/') {
-        const sections = ['about', 'projects', 'certifications', 'skills', 'experience'];
+        const sections = ['about', 'projects', 'skills', 'experience'];
         const current = sections.find(section => {
           const element = document.getElementById(section);
           if (element) {

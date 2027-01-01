@@ -47,16 +47,13 @@ const Certifications = () => {
   ];
 
   return (
-    <section id="certifications" className="section">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-10">
-          <h2 className="section-title">
-            Certifications
-          </h2>
-        </div>
-        <ul className="flex flex-wrap justify-center gap-4 sm:gap-6">
+    <div id="certifications" className="flex flex-col">
+      <h2 className="section-title mb-6 text-center lg:text-left">Certifications</h2>
+
+      <div className="flex flex-col gap-4 flex-1">
+        <ul className="card grid grid-cols-2 min-[420px]:grid-cols-3 content-center gap-x-2 gap-y-4 p-4 flex-1">
           {certifications.map((cert) => (
-            <li key={cert.id} className="w-32 sm:w-36">
+            <li key={cert.id}>
               <a
                 href={cert.url}
                 target="_blank"
@@ -65,7 +62,7 @@ const Certifications = () => {
                 title={`${cert.description} (ID: ${cert.id})`}
                 className="group flex flex-col items-center"
               >
-                <img src={cert.image} alt="" width={106} height={106} loading="lazy" className="h-[6.6rem] w-[6.6rem] object-contain" />
+                <img src={cert.image} alt="" width={106} height={106} loading="lazy" className="h-[6.6rem] w-[6.6rem] max-w-full object-contain" />
                 <span className="mt-2 text-xs font-medium text-center text-gray-600 dark:text-gray-300 group-hover:underline">
                   {cert.name}
                 </span>
@@ -73,14 +70,12 @@ const Certifications = () => {
             </li>
           ))}
         </ul>
-      </div>
 
-      <div className="mt-10 px-4 flex justify-center">
         <a
           href="https://www.credly.com/badges/528217a3-b2f4-4523-8132-aca87c704f19"
           target="_blank"
           rel="noopener noreferrer"
-          className="card card-link flex items-center gap-4 p-4 sm:pr-6 w-full max-w-md"
+          className="card card-link flex items-center gap-4 p-4"
         >
           <img
             src="https://images.credly.com/size/220x220/images/a29fb5c5-0875-497f-97f7-ec444ce289f3/image.png"
@@ -102,7 +97,7 @@ const Certifications = () => {
           <ExternalLink className="h-4 w-4 flex-shrink-0 text-gray-500 dark:text-gray-400" aria-hidden="true" />
         </a>
       </div>
-    </section>
+    </div>
   );
 };
 
