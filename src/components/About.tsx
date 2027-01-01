@@ -5,7 +5,7 @@ const About = () => {
   const stats = [
     { icon: TrendingUp, number: 7, suffix: '+', label: 'Years of Experience' },
     { icon: Shield, number: 450, suffix: '+', label: 'Penetration Testing Projects' },
-    { icon: Award, number: 6, suffix: '', label: 'Certifications' },
+    { icon: Award, number: 7, suffix: '', label: 'Certifications' },
     { icon: Users, number: 50, suffix: '+', label: 'Companies Secured' },
   ];
 
@@ -51,8 +51,8 @@ const About = () => {
                 the space right now.
               </p>
               <p>
-                On the side, I've built a suite of open-source security tools — including ReconX,
-                Sub-Prober, TruffleHog-Simplifier, commit-analyser, and more — that I use in the
+                On the side, I've built a suite of open-source security tools — including DockProber,
+                Git-Recon, commit-analyser, and email-auth-auditor — that I use in the
                 field and share with the community. I hunt bugs through responsible disclosure and
                 write regularly about what I learn. OSCP certified, and always in the middle of
                 something new.
@@ -73,20 +73,6 @@ const About = () => {
                   </span>
                 ))}
               </div>
-            </div>
-
-            <div className="pt-4">
-              <p className="text-xs font-semibold uppercase tracking-wider text-gray-500 dark:text-gray-400 mb-3">
-                GitHub Activity
-              </p>
-              <a href="https://github.com/saurabhj4in" target="_blank" rel="noopener noreferrer">
-                <img
-                  src="https://github-readme-stats.vercel.app/api?username=saurabhj4in&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=3B82F6&icon_color=3B82F6&text_color=6B7280&hide_title=true"
-                  alt="Saurabh's GitHub stats"
-                  className="rounded-lg w-full"
-                  loading="lazy"
-                />
-              </a>
             </div>
           </div>
 
