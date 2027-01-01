@@ -1,7 +1,8 @@
 import { useState, useEffect } from 'react';
 import { Menu, X, Sun, Moon } from 'lucide-react';
-import { Link, useLocation } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { useTheme } from '../contexts/ThemeContext';
+import { scrollToSection } from '../utils/scrollToSection';
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -9,6 +10,7 @@ const Header = () => {
   const [activeSection, setActiveSection] = useState('home');
   const { isDark, toggleTheme } = useTheme();
   const location = useLocation();
+  const navigate = useNavigate();
 
   const navItems = [
     { href: '/', label: 'Home', isRoute: true },
@@ -46,25 +48,11 @@ const Header = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, [location.pathname]);
 
-  const scrollToSection = (href: string) => {
-    if (location.pathname !== '/') {
-      // If not on home page, navigate to home first
-      window.location.href = '/' + href;
-      return;
-    }
-    
-    const element = document.querySelector(href);
-    if (element) {
-      const headerOffset = 80;
-      const elementPosition = element.getBoundingClientRect().top;
-      const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
-
-      window.scrollTo({
-        top: offsetPosition,
-        behavior: 'smooth'
-      });
-    }
+  const goToSection = (href: string) => {
     setIsMenuOpen(false);
+    const id = href.substring(1);
+    if (location.pathname === '/') scrollToSection(id);
+    else navigate('/', { state: { section: id } });
   };
 
   const isActiveLink = (item: { href: string; isRoute: boolean }) => {
@@ -114,7 +102,7 @@ const Header = () => {
                 ) : (
                   <button
                     key={item.href}
-                    onClick={() => scrollToSection(item.href)}
+                    onClick={() => goToSection(item.href)}
                     className={`px-3 py-2 text-sm font-medium transition-colors duration-200 ${
                       isActiveLink(item)
                         ? 'text-blue-600 dark:text-blue-400'
@@ -171,7 +159,7 @@ const Header = () => {
                 ) : (
                   <button
                     key={item.href}
-                    onClick={() => scrollToSection(item.href)}
+                    onClick={() => goToSection(item.href)}
                     className={`block w-full text-left px-3 py-2 text-base font-medium transition-colors duration-200 ${
                       isActiveLink(item)
                         ? 'text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-900/20'

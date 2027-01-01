@@ -1,5 +1,3 @@
-import { ExternalLink } from 'lucide-react';
-
 const Certifications = () => {
   const certifications = [
     {
@@ -18,10 +16,17 @@ const Certifications = () => {
     },
     {
       name: 'AWS CCP',
-      id: 'CLF-CO2',
+      id: 'CLF-C02',
       image: 'https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png',
-      url: 'https://www.credly.com/earner/earned/badge/b0644b5f-70d9-48a4-9a7e-a2cb18a31060',
+      url: 'https://www.credly.com/badges/b0644b5f-70d9-48a4-9a7e-a2cb18a31060',
       description: 'AWS Certified Cloud Practitioner'
+    },
+    {
+      name: 'AWS SAA',
+      id: 'SAA-C03',
+      image: 'https://images.credly.com/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png',
+      url: 'https://www.credly.com/badges/b4da644d-3f3b-4df1-8945-9ebf22026340',
+      description: 'AWS Certified Solutions Architect - Associate'
     },
     {
       name: 'OSCP',
@@ -46,56 +51,56 @@ const Certifications = () => {
     }
   ];
 
+  // Each half of the track must be wider than the screen, or the loop shows a gap
+  const half = [...certifications, ...certifications];
+  const track = [...half, ...half];
+
   return (
     <section id="certifications" className="py-20 relative z-10">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-4xl font-bold text-gray-900 dark:text-white mb-4">
+        <div className="text-center mb-12">
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-4">
             Certifications
           </h2>
           <div className="w-24 h-1 bg-gradient-to-r from-blue-600 to-purple-600 mx-auto"></div>
         </div>
+      </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {certifications.map((cert, index) => (
-            <div
-              key={index}
-              className="group relative bg-white dark:bg-gray-800 rounded-lg shadow-lg hover:shadow-xl transition-all duration-500 transform hover:scale-105 border border-gray-200 dark:border-gray-700 overflow-hidden"
-            >
-              <div className="aspect-square p-4 flex items-center justify-center bg-gradient-to-br from-blue-50 to-purple-50 dark:from-blue-900/20 dark:to-purple-900/20">
-                <img
-                  src={cert.image}
-                  alt={cert.name}
-                  className="w-30 h-30 object-contain group-hover:scale-110 transition-transform duration-300"
-                />
-              </div>
-              
-              <div className="p-4">
-                <h3 className="text-sm font-semibold text-gray-900 dark:text-white mb-1">
+      <div className="overflow-hidden motion-reduce:overflow-x-auto [mask-image:linear-gradient(to_right,transparent,black_10%,black_90%,transparent)]">
+        <ul className="flex w-max py-2 animate-marquee hover:[animation-play-state:paused] focus-within:[animation-play-state:paused] motion-reduce:animate-none">
+          {track.map((cert, index) => {
+            const isCopy = index >= certifications.length;
+            const logo = (
+              <>
+                <img src={cert.image} alt="" className="h-[5.5rem] w-[5.5rem] object-contain transition-transform duration-300 group-hover:scale-110" />
+                <span className="mt-2 text-xs font-medium text-center text-gray-600 dark:text-gray-300">
                   {cert.name}
-                </h3>
-                <p className="text-xs text-gray-600 dark:text-gray-300 mb-1">
-                  {cert.description}
-                </p>
-                <p className="text-xs text-gray-500 dark:text-gray-400 mb-3">
-                  ID: {cert.id}
-                </p>
-                
-                <a
-                  href={cert.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 font-medium text-xs transition-colors duration-200"
-                >
-                  View Certificate
-                  <ExternalLink className="ml-1 h-3 w-3" />
-                </a>
-              </div>
-
-              <div className="absolute inset-0 bg-gradient-to-r from-blue-600/0 to-purple-600/0 group-hover:from-blue-600/5 group-hover:to-purple-600/5 transition-all duration-300 pointer-events-none"></div>
-            </div>
-          ))}
-        </div>
+                </span>
+              </>
+            );
+            return (
+              <li key={index} aria-hidden={isCopy} className="w-36 flex-shrink-0 px-2">
+                {cert.url ? (
+                  <a
+                    href={cert.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title={`${cert.description} (ID: ${cert.id})`}
+                    aria-label={cert.description}
+                    tabIndex={isCopy ? -1 : undefined}
+                    className="group flex flex-col items-center"
+                  >
+                    {logo}
+                  </a>
+                ) : (
+                  <div title={cert.description} className="group flex flex-col items-center">
+                    {logo}
+                  </div>
+                )}
+              </li>
+            );
+          })}
+        </ul>
       </div>
     </section>
   );

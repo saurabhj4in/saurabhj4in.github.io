@@ -8,7 +8,8 @@ const Contact = () => {
     subject: '',
     message: ''
   });
-  const [isSubmitted, setIsSubmitted] = useState(false);
+  const [status, setStatus] = useState<'idle' | 'sending' | 'success' | 'error'>('idle');
+  const [honeypot, setHoneypot] = useState('');
 
   const handleChange = (e: ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     setFormData({
@@ -17,14 +18,23 @@ const Contact = () => {
     });
   };
 
-  const handleSubmit = (e: FormEvent) => {
+  const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
-    // Simulate form submission
-    setIsSubmitted(true);
-    setTimeout(() => {
-      setIsSubmitted(false);
+    setStatus('sending');
+    try {
+      const res = await fetch('https://formsubmit.co/ajax/saurabhj4in@gmail.com', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({ ...formData, _honey: honeypot, _captcha: 'false' }),
+      });
+      // FormSubmit can answer 200 with success "false", e.g. before the address is activated
+      const data = await res.json();
+      if (!res.ok || String(data.success) !== 'true') throw new Error(data.message);
       setFormData({ name: '', email: '', subject: '', message: '' });
-    }, 3000);
+      setStatus('success');
+    } catch {
+      setStatus('error');
+    }
   };
 
   const socialLinks = [
@@ -165,7 +175,7 @@ const Contact = () => {
 
           {/* Contact Form */}
           <div className="bg-white dark:bg-gray-800 p-8 rounded-xl shadow-lg border border-gray-200 dark:border-gray-700">
-            {isSubmitted ? (
+            {status === 'success' ? (
               <div className="text-center py-12">
                 <CheckCircle className="h-16 w-16 text-green-500 mx-auto mb-4" />
                 <h3 className="text-xl font-semibold text-gray-900 dark:text-white mb-2">
@@ -179,6 +189,10 @@ const Contact = () => {
               <>
                 <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-6">Send a Message</h3>
                 <form onSubmit={handleSubmit} className="space-y-6">
+                  <input
+                    type="text" name="_honey" value={honeypot} onChange={(e) => setHoneypot(e.target.value)}
+                    className="hidden" tabIndex={-1} autoComplete="off" aria-hidden="true"
+                  />
                   <div className="grid md:grid-cols-2 gap-6">
                     <div>
                       <label htmlFor="name" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
@@ -244,12 +258,19 @@ const Contact = () => {
                     />
                   </div>
                   
+                  {status === 'error' && (
+                    <p role="alert" className="text-sm text-red-600 dark:text-red-400">
+                      Your message could not be sent. Please email me at saurabhj4in@gmail.com.
+                    </p>
+                  )}
+
                   <button
                     type="submit"
+                    disabled={status === 'sending'}
                     className="w-full bg-gradient-to-r from-blue-600 to-purple-600 text-white font-semibold py-3 px-6 rounded-lg hover:from-blue-700 hover:to-purple-700 transition-all duration-300 transform hover:scale-105 flex items-center justify-center"
                   >
                     <Send className="h-5 w-5 mr-2" />
-                    Send Message
+                    {status === 'sending' ? 'Sending…' : 'Send Message'}
                   </button>
                 </form>
               </>

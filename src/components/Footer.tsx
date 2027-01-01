@@ -1,5 +1,6 @@
 import { Github, Linkedin, Twitter, ExternalLink } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
+import { scrollToSection } from '../utils/scrollToSection';
 
 const Footer = () => {
   const socialLinks = [
@@ -38,14 +39,12 @@ const Footer = () => {
     }
   ];
 
-  const scrollToSection = (href: string) => {
-    const element = document.getElementById(href);
-    if (element) {
-      const headerOffset = 80;
-      const elementPosition = element.getBoundingClientRect().top;
-      const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
-      window.scrollTo({ top: offsetPosition, behavior: 'smooth' });
-    }
+  const location = useLocation();
+  const navigate = useNavigate();
+
+  const goToSection = (id: string) => {
+    if (location.pathname === '/') scrollToSection(id);
+    else navigate('/', { state: { section: id } });
   };
 
   return (
@@ -68,25 +67,25 @@ const Footer = () => {
             <h4 className="text-lg font-semibold text-white">Quick Links</h4>
             <div className="grid grid-cols-2 gap-2">
               <button
-                onClick={() => scrollToSection('about')}
+                onClick={() => goToSection('about')}
                 className="text-gray-300 hover:text-blue-400 transition-colors duration-200 text-left"
               >
                 About
               </button>
               <button
-                onClick={() => scrollToSection('skills')}
+                onClick={() => goToSection('skills')}
                 className="text-gray-300 hover:text-blue-400 transition-colors duration-200 text-left"
               >
                 Skills
               </button>
               <button
-                onClick={() => scrollToSection('certifications')}
+                onClick={() => goToSection('certifications')}
                 className="text-gray-300 hover:text-blue-400 transition-colors duration-200 text-left"
               >
                 Certifications
               </button>
               <button
-                onClick={() => scrollToSection('experience')}
+                onClick={() => goToSection('experience')}
                 className="text-gray-300 hover:text-blue-400 transition-colors duration-200 text-left"
               >
                 Journey
