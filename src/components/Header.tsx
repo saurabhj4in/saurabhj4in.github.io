@@ -14,9 +14,10 @@ const Header = () => {
 
   const navItems = [
     { href: '#about', label: 'About', isRoute: false },
+    { href: '#projects', label: 'Projects', isRoute: false },
     { href: '#certifications', label: 'Certifications', isRoute: false },
     { href: '#skills', label: 'Skills', isRoute: false },
-    { href: '#experience', label: 'Journey', isRoute: false },
+    { href: '#experience', label: 'Experience', isRoute: false },
     { href: '/blog', label: 'Blog', isRoute: true },
     { href: '/contact', label: 'Contact', isRoute: true },
   ];
@@ -27,7 +28,7 @@ const Header = () => {
       
       // Update active section only on home page
       if (location.pathname === '/') {
-        const sections = ['about', 'certifications', 'skills', 'experience'];
+        const sections = ['about', 'projects', 'certifications', 'skills', 'experience'];
         const current = sections.find(section => {
           const element = document.getElementById(section);
           if (element) {
@@ -96,7 +97,7 @@ const Header = () => {
 
           {/* Desktop Navigation */}
           <div className="hidden lg:block">
-            <div className="ml-10 flex items-baseline space-x-8">
+            <div className="flex items-baseline space-x-1 xl:ml-10 xl:space-x-8">
               {navItems.map((item) => (
                 item.isRoute ? (
                   <Link

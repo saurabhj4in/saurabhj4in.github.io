@@ -10,6 +10,8 @@ import Footer from './components/Footer';
 const ScrollToTop = () => {
   const { pathname } = useLocation();
   useEffect(() => {
+    const page = { '/blog': 'Blog', '/contact': 'Contact' }[pathname];
+    document.title = page ? `${page} — Saurabh Jain` : 'Saurabh Jain — Security Engineer';
     window.scrollTo(0, 0);
   }, [pathname]);
   return null;
