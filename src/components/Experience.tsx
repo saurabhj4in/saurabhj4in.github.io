@@ -193,10 +193,11 @@ responsibilities: [
           <div className="w-24 h-1 bg-gradient-to-r from-blue-600 to-purple-600 mx-auto mb-6"></div>
 
           {/* Toggle Buttons */}
-          <div className="inline-flex space-x-4 bg-gray-100 dark:bg-gray-800 p-1 rounded-full">
+          <div className="inline-flex space-x-1 sm:space-x-4 bg-gray-100 dark:bg-gray-800 p-1 rounded-full">
             <button
               onClick={() => setActiveTab("experience")}
-              className={`px-5 py-2 text-sm font-medium rounded-full ${
+              aria-pressed={activeTab === "experience"}
+              className={`px-3 sm:px-5 py-2 text-sm font-medium rounded-full ${
                 activeTab === "experience"
                   ? "bg-gradient-to-r from-blue-600 to-purple-600 text-white"
                   : "text-gray-700 dark:text-gray-300"
@@ -206,7 +207,8 @@ responsibilities: [
             </button>
             <button
               onClick={() => setActiveTab("education")}
-              className={`px-5 py-2 text-sm font-medium rounded-full ${
+              aria-pressed={activeTab === "education"}
+              className={`px-3 sm:px-5 py-2 text-sm font-medium rounded-full ${
                 activeTab === "education"
                   ? "bg-gradient-to-r from-blue-600 to-purple-600 text-white"
                   : "text-gray-700 dark:text-gray-300"
@@ -216,7 +218,8 @@ responsibilities: [
             </button>
             <button
               onClick={() => setActiveTab("projects")}
-              className={`px-5 py-2 text-sm font-medium rounded-full ${
+              aria-pressed={activeTab === "projects"}
+              className={`px-3 sm:px-5 py-2 text-sm font-medium rounded-full ${
                 activeTab === "projects"
                   ? "bg-gradient-to-r from-blue-600 to-purple-600 text-white"
                   : "text-gray-700 dark:text-gray-300"

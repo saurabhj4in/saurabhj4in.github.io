@@ -187,6 +187,7 @@ const Blog = () => {
             <button
               key={category}
               onClick={() => setSelectedCategory(category)}
+              aria-pressed={selectedCategory === category}
               className={`px-4 py-2 rounded-full text-sm font-medium transition-all duration-200 ${
                 selectedCategory === category
                   ? 'bg-blue-600 text-white shadow-lg'
@@ -217,7 +218,7 @@ const Blog = () => {
                   </div>
                   <div className="md:w-1/2 p-8">
                     <div className="flex items-center mb-4">
-                      <span className="px-3 py-1 bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 text-sm font-medium rounded-full">
+                      <span className="px-3 py-1 bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-400 text-sm font-medium rounded-full">
                         {post.category}
                       </span>
                       <span className="ml-4 text-sm text-gray-500 dark:text-gray-400">Featured</span>
