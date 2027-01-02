@@ -81,3 +81,13 @@ aside .tags span { flex:1 0 auto; text-align:center; margin:0; padding:1.3mm 1.6
 aside h5 { font-size:8.4pt; color:#2F5D46; margin:4.6mm 0 1.8mm; }
 aside h4 + h5 { margin-top:.5mm; }
 aside .key { margin-top:4.5mm; }
+/* page 2 has room, so it is set a little larger */
+.second .job { font-size:10pt; }
+.second .card { padding:2.8mm 3mm; margin-bottom:2.5mm; }
+.second .card p { font-size:9pt; }
+.second .card .url, .second .card p.url { font-size:7.6pt; }
+.second h2 { margin-top:5.5mm; }
+.second main > h2:first-child { margin-top:0; }
+.second aside p { font-size:9pt; }
+.second .two li, .second main li { margin-bottom:1.2mm; }
+.focus { font-size:9.6pt; line-height:1.55; }
