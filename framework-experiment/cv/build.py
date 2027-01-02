@@ -119,22 +119,9 @@ projects = '<div class="grid">' + ''.join(
     f'<div class="card"><h3>{e(p["title"])}</h3><small>{e(p["tags"][0])} · Python</small><p>{e(VALUE[p["title"]])}</p><p class="url">{link(p["links"][0]["url"], bare(p["links"][0]["url"]))}</p></div>'
     for p in tools) + '</div>' + f'<p class="prep"><b>{e(prep["title"])}</b> — {e(prep["description"])}<br>{link(prep["links"][0]["url"], bare(prep["links"][0]["url"]))}</p>'
 
-about = ' '.join(nodes['about']['body'])
-FOCUS = ["I've also been deep in agentic AI security lately, which is one of the more interesting problems in the space right now.",
-         'I hunt bugs through responsible disclosure and write regularly about what I learn.']
-assert all(x in about for x in FOCUS), 'About text changed on the site'
-focus = '<h2>Current focus</h2><p class="focus">' + e(' '.join(FOCUS).replace("I've also been", "I've been")) + '</p>'
 education = side('Education', ''.join(
     f"""<p class="cert"><b>{e(x['title'])}</b><br>{e(x['meta'][0])}<br><small>{e(x['meta'][1])} · {e(x['meta'][3])}</small></p>"""
     for x in nodes['about']['entries']))
-articles = [n for n in nodes.values() if n['id'].startswith('writing/') and n['type'] == 'external']
-PICKS = ['Unauthenticated Access to AWS', '20+ Vulnerabilities', 'Recon to Responsible Disclosure']
-recent = [next(a for a in articles if a['title'].startswith(t)) for t in PICKS]
-# then the newest others, to use the rest of page 2
-recent += sorted((a for a in articles if a not in recent), key=lambda a: a['meta'][0], reverse=True)[:6]
-recent.sort(key=lambda a: a['meta'][0], reverse=True)
-writing = f'<p>{len(articles)} security articles. Selected:</p><ul class="two">' + ''.join(
-    f'<li>{link(a["links"][0]["url"], a["title"])} <small>{a["meta"][0][:4]}</small></li>' for a in recent) + '</ul>'
 
 stats = ''.join(f'<div><b>{e(s["value"])}</b><small>{e(s["label"])}</small></div>' for s in site['stats'] if s['label'] != 'Certifications')
 lines = nodes['me']['description'].split('\n')
@@ -143,8 +130,8 @@ h2 = lambda t: f'<h2>{t}</h2>'
 page1 = f'''<div class="page"><header><img class="photo" src="{e(site['avatar'])}" alt="{e(site['name'])}"><div class="name"><h1>{e(site['name'])}</h1><p>{e(site['headline'])}</p><p class="level">OSCP certified · 7+ years of experience</p></div><div class="stats">{stats}</div></header>
 <div class="summary tagline"><p>{e(lines[0])}</p><strong>{e(lines[1])}</strong><p class="muted">{e(lines[2])}</p></div>{cert_strip}
 <aside>{contact}{skills_side}</aside><main>{h2('Experience')}{jobs(experience[:4])}</main></div>'''
-page2 = f'''<div class="page second"><aside>{education}{honours}</aside>
-<main>{h2('Experience, continued')}{jobs(experience[4:])}{h2('Open-source projects')}{projects}{h2('Writing')}{writing}{focus}</main></div>'''
+page2 = f'''<div class="page second">
+<main>{h2('Experience, continued')}{jobs(experience[4:])}{h2('Open-source projects')}{projects}<div class="pair">{education}{honours}</div></main></div>'''
 
 (here / 'cv.html').write_text(f'<!doctype html><html lang="en"><meta charset="utf-8"><title>{e(site["name"])} — CV</title><link rel="stylesheet" href="cv.css">{page1}{page2}</html>')
 assert used == set(EDITS), f'edits that no longer match: {set(EDITS) - used}'

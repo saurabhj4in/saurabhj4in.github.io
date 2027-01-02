@@ -91,3 +91,16 @@ aside .key { margin-top:4.5mm; }
 .second aside p { font-size:9pt; }
 .second .two li, .second main li { margin-bottom:1.2mm; }
 .focus { font-size:9.6pt; line-height:1.55; }
+/* larger badges */
+.certs { height:30mm; padding-top:2.5mm; }
+.certs img { width:17mm; height:17mm; }
+aside, main { top:86mm; }
+/* page 2: one full-width column */
+.second main { left:0; top:0; padding:10mm 11mm; }
+.second .card p { font-size:9.6pt; }
+.second .job { font-size:10.4pt; }
+.prep { font-size:9.4pt; }
+.pair { display:flex; gap:10mm; margin-top:8mm; }
+.pair section { flex:1; }
+.pair h4 { font-size:13pt; text-transform:none; letter-spacing:0; font-family:Georgia, serif; }
+.pair p { font-size:9.6pt; line-height:1.55; }
