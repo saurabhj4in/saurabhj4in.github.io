@@ -1,5 +1,6 @@
 """Two-page CV from the site's content files, in its Sage & Ivory colours.
 Run from the project root: python3 framework-experiment/cv/build.py   (needs weasyprint)"""
+import base64
 import json, subprocess
 from html import escape as e
 from pathlib import Path
@@ -63,10 +64,24 @@ def side(title, body):
     return f'<section><h4>{title}</h4>{body}</section>'
 
 contacts = {c['label']: c['url'] for c in nodes['contact']['contacts']}
-contact = side('Contact', '<p>' + '<br>'.join([
-    'Email: ' + link(f"mailto:{site['email']}", site['email']),
-    'Portfolio: ' + link('https://saurabhj4in.github.io/', 'saurabhj4in.github.io'),
-    *(f'{k}:<br>' + link(contacts[k], contacts[k].split('://')[1].removeprefix('www.').rstrip('/')) for k in ['LinkedIn', 'GitHub', 'Medium'])]) + '</p>')
+# contact icons, drawn inline so nothing is downloaded
+ICONS = {
+    'Email': '<rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/>',
+    'Portfolio': '<circle cx="12" cy="7" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/>',
+    'LinkedIn': '<path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>',
+    'GitHub': '<path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/>',
+    'Medium': '<g fill="#2F5D46" stroke="none"><ellipse cx="7" cy="12" rx="6" ry="6.500"/><ellipse cx="17" cy="12" rx="3" ry="6"/><ellipse cx="22.300" cy="12" rx="1.100" ry="5.400"/></g>',
+}
+def icon(name):
+    svg = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#2F5D46" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">{ICONS[name]}</svg>'
+    return f'<img class="ico" alt="{name}" src="data:image/svg+xml;base64,{base64.b64encode(svg.encode()).decode()}">'
+short = lambda url: url.split('://')[1].removeprefix('www.').rstrip('/')
+rows = [('Email', f"mailto:{site['email']}", site['email']),
+        ('Portfolio', 'https://saurabhj4in.github.io/', 'saurabhj4in.github.io'),
+        ('LinkedIn', contacts['LinkedIn'], short(contacts['LinkedIn']).removeprefix('linkedin.com/')),
+        ('GitHub', contacts['GitHub'], short(contacts['GitHub'])),
+        ('Medium', contacts['Medium'], short(contacts['Medium']))]
+contact = side('Contact', ''.join(f'<p class="contact">{icon(n)}{link(u, t)}</p>' for n, u, t in rows))
 
 SKILLS = {
     'Offensive & AppSec': ['VAPT', 'Red Teaming', 'Source Code Review', 'Threat Modelling', 'SAST', 'DAST', 'Bug Bounty', 'LLM & AI testing'],
@@ -121,8 +136,6 @@ page1 = f'''<div class="page"><header><img class="photo" src="{e(site['avatar'])
 page2 = f'''<div class="page second"><aside>{education}{honours}</aside>
 <main>{h2('Experience, continued')}{jobs(experience[3:])}{h2('Open-source projects')}{projects}{h2('Writing')}{writing}</main></div>'''
 
-# break the long LinkedIn address after /in/ rather than mid-name
-page1 = page1.replace('>linkedin.com/in/', '>linkedin.com/in/<br>')
 (here / 'cv.html').write_text(f'<!doctype html><html lang="en"><meta charset="utf-8"><title>{e(site["name"])} — CV</title><link rel="stylesheet" href="cv.css">{page1}{page2}</html>')
 assert used == set(EDITS), f'edits that no longer match: {set(EDITS) - used}'
 subprocess.run(['weasyprint', str(here / 'cv.html'), str(here / 'Saurabh_Jain_CV.pdf')], check=True)

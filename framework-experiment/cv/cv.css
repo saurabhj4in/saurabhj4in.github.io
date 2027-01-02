@@ -73,3 +73,5 @@ h1 { font-family:"Arial Rounded MT Bold", "Helvetica Neue", sans-serif; font-wei
 aside, main { top:82.2mm; }
 .second aside, .second main { top:0; }
 .job li { text-align:justify; hyphens:manual; }
+aside p.contact { white-space:nowrap; font-size:8.2pt; margin-bottom:1.4mm; }
+.ico { width:3.4mm; height:3.4mm; vertical-align:-0.7mm; margin-right:1.8mm; }
