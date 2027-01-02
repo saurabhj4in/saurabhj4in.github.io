@@ -75,3 +75,9 @@ aside, main { top:82.2mm; }
 .job li { text-align:justify; hyphens:manual; }
 aside p.contact { white-space:nowrap; font-size:8.2pt; margin-bottom:1.4mm; }
 .ico { width:3.4mm; height:3.4mm; vertical-align:-0.7mm; margin-right:1.8mm; }
+/* skills as an even block: each row of chips fills the column */
+aside p.tags { display:flex; flex-wrap:wrap; gap:1.5mm; }
+aside .tags span { flex:1 0 auto; text-align:center; margin:0; padding:1.3mm 1.6mm; }
+aside h5 { font-size:8.4pt; color:#2F5D46; margin:4.6mm 0 1.8mm; }
+aside h4 + h5 { margin-top:.5mm; }
+aside .key { margin-top:4.5mm; }

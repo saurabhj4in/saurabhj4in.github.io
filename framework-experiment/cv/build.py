@@ -85,14 +85,16 @@ contact = side('Contact', ''.join(f'<p class="contact">{icon(n)}{link(u, t)}</p>
 
 SKILLS = {
     'Offensive & AppSec': ['VAPT', 'Red Teaming', 'Source Code Review', 'Threat Modelling', 'SAST', 'DAST', 'Bug Bounty', 'LLM & AI testing'],
-    'Cloud & DevSecOps': ['AWS', 'GCP', 'Kubernetes', 'Docker', 'CI/CD', 'GitHub Actions'],
+    'Cloud & DevSecOps': ['AWS', 'GCP', 'Kubernetes', 'Docker', 'CI/CD', 'GitHub Actions', 'Trivy', 'TruffleHog'],
     'GRC & Compliance': ['SOC 2', 'ISO 27001', 'Third-party risk'],
-    'Languages & Systems': ['Python', 'Bash', 'Linux'],
+    'Languages & Systems': ['Python', 'Bash', 'Linux', 'Java', 'C/C++', 'JavaScript'],
 }
 known = {n['title']: n.get('level') for n in kids('skills')}
+# listed on the previous résumé but not rated as skills on the site
+known = {**dict.fromkeys(['Trivy', 'TruffleHog', 'Java', 'C/C++', 'JavaScript']), **known}
 assert all(x in known for group in SKILLS.values() for x in group), 'skill renamed on the site'
 skills_side = side('Skills', ''.join(
-    f'<h5>{e(g)}</h5><p class="tags">' + ''.join(f'<span class="{"x" if known[x] == "expert" else ""}">{e(x)}</span> ' for x in items) + '</p>'
+    f'<h5>{e(g)}</h5><p class="tags">' + ''.join(f'<span class="{"x" if known[x] == "expert" else ""}">{e(x)}</span>' for x in items) + '</p>'
     for g, items in SKILLS.items()) + '<p class="key"><span class="x">Shaded</span> = self-rated expert</p>')
 
 certs = [c for c in kids('credentials') if c.get('issuer')]
